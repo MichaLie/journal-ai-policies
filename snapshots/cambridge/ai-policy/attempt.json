@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-11-20",
+  "attempted": "2026-12-02",
   "url": "https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals",
   "method": "http",
-  "status": "fetched",
-  "detail": "200"
+  "status": "failed",
+  "detail": "suspect extract: 4 quoted passage(s) present in the stored extract are missing from the new one, starting \u201cAI use must be declared and clearly explained in publication\u2026\u201d"
 }

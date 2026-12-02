@@ -4,16 +4,21 @@
   "url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-18",
   "final_url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-18",
   "http_status": "200",
-  "fetched": "2026-11-20",
-  "sha256": "2905d0be81a287c49ee5ef95b3534c3afa9d9fbfe273cf40f16dfeb0a9996c3c",
-  "text_sha256": "b78323a4fa26c537fdaa7d02964f03894b976db73e8a2c5a887730bcfeeb8e42",
-  "bytes": 339583,
+  "fetched": "2026-12-02",
+  "sha256": "6869ccc0ab6b34c84db518f2760713e9ad768e022ce8e9ae4ea3357ffae51889",
+  "text_sha256": "1c36d92533e53c551ebee26c4d6f9067afa043ac4003e846f6ab9fe36ec44ed9",
+  "bytes": 340174,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "2905d0be81a287c49ee5ef95b3534c3afa9d9fbfe273cf40f16dfeb0a9996c3c",
       "text_sha256": "b78323a4fa26c537fdaa7d02964f03894b976db73e8a2c5a887730bcfeeb8e42"
+    },
+    {
+      "fetched": "2026-12-02",
+      "sha256": "6869ccc0ab6b34c84db518f2760713e9ad768e022ce8e9ae4ea3357ffae51889",
+      "text_sha256": "1c36d92533e53c551ebee26c4d6f9067afa043ac4003e846f6ab9fe36ec44ed9"
     }
   ]
 }

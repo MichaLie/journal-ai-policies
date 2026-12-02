@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-11-20",
+  "attempted": "2026-12-02",
   "url": "https://www.frontiersin.org/guidelines/policies-and-publication-ethics",
   "method": "http",
-  "status": "fetched",
-  "detail": "200"
+  "status": "failed",
+  "detail": "suspect extract: 31 quoted passage(s) present in the stored extract are missing from the new one, starting \u201cIf AI tools have been used to generate main text, then this \u2026\u201d"
 }

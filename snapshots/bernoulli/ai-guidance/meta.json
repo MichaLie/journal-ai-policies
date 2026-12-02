@@ -4,16 +4,21 @@
   "url": "https://bernoullisociety.org/publications/bernoulli-journal/policy-on-ai-3",
   "final_url": "https://bernoullisociety.org/publications/bernoulli-journal/policy-on-ai-3",
   "http_status": "200",
-  "fetched": "2026-11-20",
-  "sha256": "3f6bd939500222326a93f9b97af4ae8b9b3388e9c14ed9606eb364a20cffd361",
-  "text_sha256": "4d9d4c761835ebba61d26897397c77e1959a830e92770f8dae7ca4828afa0fd4",
-  "bytes": 10323,
+  "fetched": "2026-12-02",
+  "sha256": "92d53e6f06833855f6875106e52dca701867ce397b81e3cf67c6382e61a882e8",
+  "text_sha256": "1ff2993366e30a6c220271b3e51b8bab4028ec35de8fc0b928b11a021c2d55c8",
+  "bytes": 9863,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "3f6bd939500222326a93f9b97af4ae8b9b3388e9c14ed9606eb364a20cffd361",
       "text_sha256": "4d9d4c761835ebba61d26897397c77e1959a830e92770f8dae7ca4828afa0fd4"
+    },
+    {
+      "fetched": "2026-12-02",
+      "sha256": "92d53e6f06833855f6875106e52dca701867ce397b81e3cf67c6382e61a882e8",
+      "text_sha256": "1ff2993366e30a6c220271b3e51b8bab4028ec35de8fc0b928b11a021c2d55c8"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-11-20",
+  "attempted": "2026-12-02",
   "url": "https://council.science/our-work/ai-disclosure-in-research/",
   "method": "http",
-  "status": "fetched",
-  "detail": "200"
+  "status": "failed",
+  "detail": "HTTP 403"
 }

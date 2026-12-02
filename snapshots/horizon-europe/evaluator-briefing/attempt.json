@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-11-20",
+  "attempted": "2026-12-02",
   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/experts/standard-briefing-slides-for-experts_he_en.pdf",
   "method": "http",
-  "status": "fetched",
-  "detail": "200"
+  "status": "failed",
+  "detail": "suspect extract: 2 quoted passage(s) present in the stored extract are missing from the new one, starting \u201cmust review and validate thoroughly any AI-generated content\u2026\u201d"
 }

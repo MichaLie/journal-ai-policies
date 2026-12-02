@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-11-20",
+  "attempted": "2026-12-02",
   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/af/af_he-ria-ia-stage-1_en.pdf",
   "method": "http",
-  "status": "fetched",
-  "detail": "200"
+  "status": "failed",
+  "detail": "suspect extract: 1 quoted passage(s) present in the stored extract are missing from the new one, starting \u201cThe AI -generated content should be thoroughly reviewed and \u2026\u201d"
 }

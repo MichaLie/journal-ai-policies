@@ -4,16 +4,21 @@
   "url": "https://connect.biorxiv.org/news/2026/10/20/approach_to_ai",
   "final_url": "https://connect.biorxiv.org/news/2026/10/20/approach_to_ai",
   "http_status": "200",
-  "fetched": "2026-11-20",
-  "sha256": "d114c683f4d76b3f6aa8652740761e8c075f83ad05787ce48558c497d9a5d342",
-  "text_sha256": "265e4a7f794be77f23de1edd50a2ddc37f047f6382ecf094318f815f396c1083",
-  "bytes": 28778,
+  "fetched": "2026-12-02",
+  "sha256": "e95766f1edecd632496c81292c5e1eb06401bc8b1c0b3ef7bfb144da56bfe168",
+  "text_sha256": "eded8f45b5a47c6393c79d025bcc9543ec9f6d7a6e9c0cffabaa01c280c7342d",
+  "bytes": 28841,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "d114c683f4d76b3f6aa8652740761e8c075f83ad05787ce48558c497d9a5d342",
       "text_sha256": "265e4a7f794be77f23de1edd50a2ddc37f047f6382ecf094318f815f396c1083"
+    },
+    {
+      "fetched": "2026-12-02",
+      "sha256": "e95766f1edecd632496c81292c5e1eb06401bc8b1c0b3ef7bfb144da56bfe168",
+      "text_sha256": "eded8f45b5a47c6393c79d025bcc9543ec9f6d7a6e9c0cffabaa01c280c7342d"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-11-20",
+  "attempted": "2026-12-02",
   "url": "https://taylorandfrancis.com/our-policies/ai-policy/",
   "method": "http",
-  "status": "fetched",
-  "detail": "200"
+  "status": "failed",
+  "detail": "suspect extract: 2 quoted passage(s) present in the stored extract are missing from the new one, starting \u201cTherefore, editors must not upload unpublished manuscripts, \u2026\u201d"
 }
