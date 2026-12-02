@@ -13,22 +13,23 @@ notes: 'The Nature Portfolio page sets one risk framework for authors, reviewers
   wording.'
 sources:
 - id: nature-portfolio-ai
-  url: https://web.archive.org/web/20260804231015/https://www.nature.com/nature-portfolio/editorial-policies/ai
+  url: https://www.nature.com/nature-portfolio/editorial-policies/ai
   role: policy
   audience: all
   status: current
   authoritative: false
-  fetch_method: archive
-  date_source: hash
+  fetch_method: browser
+  date_source: none
   stated_date: null
-  last_verified: '2026-10-15'
-  content_sha256: 9d45cd3f18ec6a88bd37262ab09905ed82cdf90c7ff0226fceec8e1ca4d26528
-  note: A dated Internet Archive copy of the Nature Portfolio framework page from 4 August 2026, used because
-    nature.com blocks automated downloads; its quotes were found on the live page on 20 November 2026. For
-    citing, use the role-specific pages for authors, reviewers and editors.
-  adjudicated_sha256: c37e42eea5b6d4ef5bef504aa6d80f58137f90895d2b2ecc918f50df225ec7fb
-  live_url: https://www.nature.com/nature-portfolio/editorial-policies/ai
-  last_live_verified: '2026-11-20'
+  last_verified: '2026-12-02'
+  content_sha256: null
+  note: Copied from the live page in a browser on 2 December 2026 (page heading and full AI-policy text;
+    the page has no collapsed sections), because nature.com blocks automated downloads. The page was reworded
+    after the earlier dated copy was made, in the sentence on roles and in the peer reviewers section.
+    That earlier copy is the Internet Archive capture of 4 August 2026,
+    https://web.archive.org/web/20260804231015/https://www.nature.com/nature-portfolio/editorial-policies/ai,
+    which holds the previous wording. For citing, use the role-specific pages for authors, reviewers and editors.
+  adjudicated_sha256: e07ed839ca5e069c49f22eaf4f76256289bd76c63ccb22ac67ff9a9ad90841d9
 - id: announcement-2026-09
   url: https://group.springernature.com/de/group/media/press-releases/sn-policy-responsible-ai-use/53209516
   role: announcement
@@ -51,11 +52,11 @@ sources:
   fetch_method: browser
   date_source: none
   stated_date: null
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-02'
   note: Copied from the live page in a browser on 20 November 2026 (full AI-policy text, collapsed sections
     expanded), because direct downloads return a challenge page.
   content_sha256: null
-  adjudicated_sha256: d9af514ed88f51113a79375c391d1066e3b2ad24068fda018075c09bb96e9ee2
+  adjudicated_sha256: 6eb4a695cdf555f2b40155a6cb954d54cd040258b98ba5eb146c659b93e39c18
 - id: manuscript-preparation
   url: https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation
   role: policy
@@ -64,7 +65,7 @@ sources:
   authoritative: true
   fetch_method: browser
   date_source: none
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-02'
   content_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (full AI-policy text, collapsed sections
     expanded).
@@ -76,7 +77,7 @@ sources:
   authoritative: false
   fetch_method: browser
   date_source: none
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-02'
   content_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (full AI-policy text, collapsed sections
     expanded).
@@ -88,7 +89,7 @@ sources:
   authoritative: true
   fetch_method: browser
   date_source: none
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-02'
   content_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (full AI-policy text with its reference
     list, collapsed sections expanded).
@@ -97,33 +98,45 @@ policies:
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - review_report
   rationale: accountability
   conditions: The Nature Portfolio framework applies to reviewers. Green uses are permitted, and amber
     uses are permitted with human oversight, verification and disclosure. Green uses are declared by describing
     the use; amber uses by describing how AI was used and confirming independent judgement. In both
-    cases the reviewer takes accountability for all content in the report. Reviewers must independently
+    cases the reviewer takes accountability for all content in the report. The Nature Portfolio page says
+    reviewers should disclose any AI use in their report. Reviewers must independently
     verify all outputs and ensure conclusions and recommendations are their own. Generating full review reports,
     producing accept/reject recommendations, delegating critique to AI and uploading manuscripts to public
-    or unsecured tools are not permitted. Limited use of manuscript content may be acceptable in secure
+    or unsecured tools are not permitted. The Nature Portfolio page also says that manuscript content, peer
+    review reports and other confidential information must not be uploaded to unsecured or public AI systems.
+    Limited use of manuscript content may be acceptable in secure
     or institutionally approved tools, depending on their data policies.
   evidence:
   - source: nature-portfolio-ai
-    quote: 'The same framework applies across all roles: authors, reviewers and editors.'
-    quote_provenance: raw_bytes
+    quote: 'The same framework applies across all roles: authors; for AI use in research practice and manuscript
+      preparation, reviewers and editors.'
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Permitted. Disclosure enhances trust and transparency and clearly demonstrates human accountability.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Permitted with human oversight, verification, and transparency through disclosure.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
-    quote: May use AI to support peer review but must not upload manuscript content to unsecured or public
-      AI tools
-    quote_provenance: raw_bytes
+    quote: AI may support peer review but must not replace expert scholarly judgement.
+    quote_provenance: browser_dom
+  - source: nature-portfolio-ai
+    quote: Manuscript content, peer review reports and other confidential information must not be uploaded
+      to unsecured or public AI systems, or used in ways that could compromise confidentiality, copyright,
+      privacy or data protection obligations.
+    quote_provenance: browser_dom
+  - source: nature-portfolio-ai
+    quote: Reviewers should disclose any AI use in their report to support transparency and maintain trust
+      in the peer review process.
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Delegating peer review to an LLM
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: peer-review-ai
     quote: Describe use (e.g. language or structure support) and take accountability for all content in
       report
@@ -168,37 +181,38 @@ policies:
     quote: Nature Portfolio journals occasionally use artificial intelligence tools developed or approved
       by Springer Nature to support different tasks in the generation of accessory content or to support
       the editorial process.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
     evidence_role: supports
   - source: nature-portfolio-ai
     quote: 'Accessory content can include (but is not limited to): key points, glossary terms, editorial
       summaries, plain language summaries and social media posts.'
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Accessory content is always edited and fact-checked by the author and/or editor to meet Nature
       Portfolio publication standards.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: In the editorial process, artificial intelligence is only used to summarise, retrieve or highlight
       information. All decisions are made by editors.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Any substantive use of artificial intelligence beyond the above will be declared on an individual
       article basis.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: editor-guidance
     quote: Editors should also not upload manuscripts into public or open AI tools for assistance in evaluation.
     quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Confidentiality and data protection are mandatory Manuscripts, peer review reports, and sensitive
       data must not be shared with unsecured or public AI systems.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
-    quote: 'The same framework applies across all roles: authors, reviewers and editors.'
-    quote_provenance: raw_bytes
+    quote: 'The same framework applies across all roles: authors; for AI use in research practice and manuscript
+      preparation, reviewers and editors.'
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Remain accountable for editorial decisions and oversight
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
 - axis: language_refinement
   permission: permitted_with_conditions
   disclosure: required
@@ -221,10 +235,10 @@ policies:
     quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Extensive copy editing or writing support
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Permitted with human oversight, verification, and transparency through disclosure.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: manuscript-preparation
     quote: It becomes unsafe without adequate human oversight and accountability.
     quote_provenance: browser_dom
@@ -331,7 +345,7 @@ policies:
     quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Creating photorealistic images (deepfakes)
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: manuscript-preparation
     quote: authors remain responsible for ensuring that the use of AI-generated or AI-assisted visual content
       does not infringe copyright, licensing or other intellectual property rights.
@@ -450,10 +464,10 @@ policies:
   evidence:
   - source: nature-portfolio-ai
     quote: Generating hypotheses, analyses or conclusions and presenting them as human-derived
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Fabricating data, citations or results
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: manuscript-preparation
     quote: producing data or figures as if empirical
     quote_provenance: browser_dom
@@ -558,17 +572,17 @@ policies:
   - source: nature-portfolio-ai
     quote: Existing research integrity, ethics, and editorial governance processes apply to all AI‑related
       concerns.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: manuscript-preparation
     quote: Where AI use is not declared, editors may need to investigate or request clarification, which
       can delay the review process and shift attention away from the manuscript’s contribution.
     quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Intervene where accountability or transparency is unclear
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Escalate to their publishing contact where integrity or policy boundaries are breached
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: editor-guidance
     quote: In practice, Springer Nature does not expect editors to identify or investigate undisclosed
       or unsafe uses of AI.

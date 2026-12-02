@@ -27,7 +27,7 @@ sources:
   stated_date: null
   last_verified: '2026-11-20'
   content_sha256: 99ce5280137b1f0a369b071e624ce3a8f7f05e5fe77511c4ab8c028478b3f874
-  adjudicated_sha256: e2b0e8794377ff4f2ed7766f0b00ba689752238f7d1abe97c143491dbc26228d
+  adjudicated_sha256: 4d54ac1ab8c64738ffb4d716115caa2f427dc8965b27f9ca3c4c6d27a1971c44
   note: Formerly at https://www.wiley.com/en-us/publish/article/ai-guidelines/.
 - id: ethics-guidelines
   url: https://authors.wiley.com/ethics-guidelines/index.html

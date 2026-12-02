@@ -4,15 +4,20 @@ type: publisher
 parent: null
 platform: null
 policy_owner: royal-society
-delegates_to_journal: true
-policy_architecture: prose
-notes: 'Policy for all Royal Society journals. All AI use must be disclosed, the published work states
-  which elements were AI-generated, AI must not be listed or cited as an author, and published articles
-  in which AI use is discovered later may be retracted. Journals can ask for more. The policy says:
-  "Journals reserve the right to ask authors who use AI for their corresponding prompts and outputs,
-  which can be supplied as ESM files." Biology Letters announced that from 3 February 2025 it would ask
-  authors who use AI for the tool name, version and date of use in their AI statement, with prompts and
-  outputs as clearly labelled supplementary files.'
+delegates_to_journal: false
+policy_architecture: rule_with_exemptions
+notes: Policy for authors, peer reviewers and editors of Royal Society journals. The page states that
+  it was last updated on 25 November 2026. It focuses on generative AI, including agentic systems. Whenever
+  generative AI tools are used, users must evaluate the veracity of outputs and the risks relating to
+  data sharing and plagiarism, and should weigh the likely resource usage, such as data centre energy
+  and water, against the benefit gained. Authors are asked to disclose generative AI use at submission.
+  The statement gives the elements of the work that involved generative AI, the tool name and version
+  and the dates or months of use, and it is published in the final article if accepted. Prompts and outputs
+  are asked for only where a reader needs them to understand the work. Disclosure is not mandatory for
+  minor copyediting, for translation, or for minor uses such as help with checking code or formatting
+  data. Non-generative AI used in the research, such as applied machine learning, only needs to be described
+  in the main body of the manuscript. AI must not be listed or cited as an author. A suspected or proven
+  breach of the policies can lead to rejection of a manuscript or retraction of a published article.
 sources:
 - id: ai-policy
   url: https://royalsociety.org/journals/ethics-policies/artificial-intelligence/
@@ -21,206 +26,509 @@ sources:
   status: current
   authoritative: true
   fetch_method: http
-  date_source: hash
-  stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: 41fa6c62171b0e7a6a04818cd58b5ee3beff2ccd8be84da7fb8dfa979d5b8a8c
-  adjudicated_sha256: null
-  note: Journal policies page on royalsociety.org. No revision date is stated.
-- id: biology-letters-announcement
-  url: https://royalsociety.org/blog/2025/02/new-ai-policy-to-be-launched-on-biology-letters/
-  role: announcement
-  audience: all
-  status: current
-  authoritative: false
-  fetch_method: http
   date_source: stated
-  stated_date: '2025-02-05'
-  last_verified: '2026-11-20'
-  content_sha256: ccbcdae740c366f7c03ed67946d4f3bf0bcc081300df1a267b888820c5c93fa8
-  adjudicated_sha256: null
-  note: 'Blog post announcing AI statement requirements for Biology Letters only. The current Biology
-    Letters author instructions have not been checked for these requirements.'
+  stated_date: '2026-11-25'
+  last_verified: '2026-12-02'
+  content_sha256: 1a61d5c6fad2bb1457a117a83cc434ff4c7bd52d82874cc0c86515f3714fd201
+  adjudicated_sha256: 74efd8b9626bae768df7d4d521b10c1124ccc2640aa5ac6ae73adebad9a62ebc
+  note: 'Journal policies page on royalsociety.org. The page states ''Last updated: 25 November 2026.'''
 policies:
 - axis: language_refinement
-  permission: permitted
-  disclosure: required
-  disclosure_location:
-  - unspecified
-  rationale: unstated
-  conditions: In writing, AI should only be used to improve readability and language. Language editing
-    must be declared. Use is disclosed in the manuscript, and a statement is required in the published work.
+  permission: permitted_with_conditions
+  disclosure: not_required
+  disclosure_location: []
+  rationale: accountability
+  conditions: 'GenAI tools can assist with minor copyediting, such as fixing grammatical and typographical
+    errors, and disclosure of this level of use is not mandatory. Authors remain responsible for checking
+    any changes a GenAI tool recommends. Substantive edits are treated with drafting: they should be carefully
+    checked and revised by the authors before submission and clearly disclosed within the manuscript.'
   evidence:
   - source: ai-policy
-    quote: Where used in the writing process, these technologies should only be used to improve readability
-      and language of the work.
+    quote: GenAI tools can assist with minor copyediting tasks (eg to fix grammatical and typographical
+      errors).
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Use of AI in language editing must be declared.
+    quote: Disclosure of this level of use is not mandatory.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Authors must disclose in the manuscript their use and a statement will be required in the published
-      work.
+    quote: However, authors remain responsible for checking any changes to their text that have been recommended
+      by a GenAI tool.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI can also assist with drafting text and for making substantive edits.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: This level of input from a GenAI tool should be carefully checked and revised by the authors
+      before submission and should also be clearly disclosed within the manuscript.
     quote_provenance: raw_bytes
 - axis: writing_drafting
-  permission: discouraged
+  permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
+  - submission_field
   - unspecified
   rationale: accountability
-  conditions: In writing, AI should only be used to improve readability and language. The work as a whole
-    must not be primarily the result of the tool's generative capabilities. Use is disclosed in the
-    manuscript. The published statement should give detail of which elements were generated by AI. Authors
-    are responsible for all computer-generated material. Editors and reviewers judge whether the use is
-    appropriate. From 3 February 2025, Biology Letters asks authors who use AI to mention in their AI
-    statement all sections of the manuscript created, edited or influenced by AI.
+  conditions: GenAI can assist with drafting text and with substantive edits. This input should be carefully
+    checked and revised by the authors before submission and clearly disclosed within the manuscript;
+    the policy names no section. Authors remain accountable for the accuracy and originality of the text.
+    Submitted text that is primarily the result of a tool's generative capabilities will not be considered.
+    Authors are also asked to disclose generative AI use in the Details & Comments step of the submission
+    system. That statement says which elements of the work involved GenAI and is published in the final
+    article if accepted.
   evidence:
   - source: ai-policy
-    quote: Where used in the writing process, these technologies should only be used to improve readability
-      and language of the work.
+    quote: GenAI can also assist with drafting text and for making substantive edits.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: This level of input from a GenAI tool should be carefully checked and revised by the authors
+      before submission and should also be clearly disclosed within the manuscript.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors remain accountable for the text’s accuracy and originality.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Submitted text that is primarily the result of a tool’s generative capabilities will not be
+      considered.
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: The resulting work in its totality must be an accurate representation of the authors’ underlying
-      work and novel intellectual contributions and is not primarily the result of the tool’s generative
+      work and novel intellectual contributions and must not be primarily the result of a tool’s generative
       capabilities
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Editors and reviewers will judge if its use is appropriate.
+    quote: In the Details & Comments step of the submission system you will be asked to disclose the use
+      of Generative AI, whether used for conducting your research and/or for preparing your manuscript.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Authors must disclose in the manuscript their use and a statement will be required in the published
-      work.
+    quote: Your statement, and any prompts and outputs supplied, will be available to reviewers and will
+      be published in the final article if accepted.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: The statement should provide detail of which elements of the work were generated by AI and AI-assisted
-      technologies.
+    quote: 'A disclosure statement should include the following: details of which elements of the work
+      involved GenAI (including conducting your research and preparing your manuscript)'
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: the authors accept responsibility for the veracity and correctness of all material in their
-      work, including any computer-generated material
+    quote: the authors have responsibility for the veracity of all material in their work, including any
+      computer-generated material
     quote_provenance: raw_bytes
-  - source: biology-letters-announcement
-    quote: As of 3 February 2025, we will be asking authors who use AI to provide in their AI statement;
+- axis: data_presentation
+  permission: permitted_with_conditions
+  disclosure: not_required
+  disclosure_location: []
+  rationale: accountability
+  conditions: Help with formatting data is named as a minor use whose disclosure is not mandatory; authors
+    remain responsible for checking the accuracy of outputs. GenAI can adjust the presentation of a table
+    or figure, such as layout, colour, labels and font size, provided the underlying data and results
+    are not altered. GenAI must not be used to generate tables of results directly from data. A substantive
+    role for GenAI in data handling should be disclosed.
+  evidence:
+  - source: ai-policy
+    quote: Disclosure of minor use cases such as assistance with checking code or formatting data is not
+      mandatory, but authors remain responsible for checking the accuracy of outputs.
     quote_provenance: raw_bytes
-  - source: biology-letters-announcement
-    quote: details of which elements of the work were generated by AI and AI-assisted technologies (specifically
-      mentioning all sections of the manuscript created/edited/influenced by AI)
+  - source: ai-policy
+    quote: GenAI can be used to adjust the presentation of a figure or table (eg layout, colour, labels,
+      font size), provided the underlying data and results are not altered.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI must not be used to generate figures or tables of results directly from data (eg uploading
+      a dataset to a GenAI tool and using the figure it returns).
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: If GenAI played a substantive role in data handling, coding, analyses, or data visualisation,
+      then authors should ensure transparency for readers by disclosing this use.
+    quote_provenance: raw_bytes
+- axis: illustrative_images
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - submission_field
+  rationale: licensing
+  conditions: GenAI can be used to create and edit diagrams such as flowcharts and schematics. This use
+    should be disclosed, and authors are responsible for verifying the content. Because of uncertainty
+    around copyright and AI-generated images, GenAI tools must not be used to produce images that would
+    typically be achieved by photography, stock images or human artists; such images may be edited with
+    GenAI tools only with appropriate permission. The policy applies the same rule to cover images. Authors
+    are asked to disclose generative AI use in the Details & Comments step of the submission system.
+  evidence:
+  - source: ai-policy
+    quote: GenAI can be used to create and edit diagrams such as flowcharts and schematics.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: This use should be disclosed, and authors are responsible for verifying the content.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Due to the uncertainty around copyright and AI-generated images, GenAI tools must not be used
+      to produce images that would typically be achieved by photography, stock images or human artists
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI tools may be used to edit images in this category, only with appropriate permission.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: As stated in the Illustrative and conceptual images section, GenAI tools must not be used to
+      produce images that would typically be achieved by photography, stock images or human artists.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: In the Details & Comments step of the submission system you will be asked to disclose the use
+      of Generative AI, whether used for conducting your research and/or for preparing your manuscript.
+    quote_provenance: raw_bytes
+- axis: translation
+  permission: permitted
+  disclosure: not_required
+  disclosure_location: []
+  rationale: unstated
+  conditions: The section on writing the manuscript says disclosure of GenAI tools for translation is
+    not mandatory. Authors may choose to disclose the use where a tool played a substantive role, for
+    example in the methodology when survey responses were translated.
+  evidence:
+  - source: ai-policy
+    quote: Disclosure of GenAI tools for translation is not mandatory, although authors may choose to
+      disclose use if a tool played a substantive role, such as within the methodology (eg for translating
+      survey responses).
+    quote_provenance: raw_bytes
+- axis: data_visualisation
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - submission_field
+  rationale: reproducibility
+  conditions: GenAI must not be used to generate figures or tables of results directly from data, for
+    example by uploading a dataset and using the figure the tool returns. The stated reason is that the
+    steps between the data and the output are not visible, so the output cannot be verified or reproduced.
+    GenAI tools can assist with writing the code that produces figures and tables. Authors are responsible
+    for checking this code, and the data and code that generate the final output must be made available.
+    GenAI can adjust the presentation of a figure or table, such as layout, colour, labels and font size,
+    provided the underlying data and results are not altered. A substantive role for GenAI in data visualisation
+    should be disclosed. Authors are asked to disclose generative AI use in the Details & Comments step
+    of the submission system.
+  evidence:
+  - source: ai-policy
+    quote: GenAI must not be used to generate figures or tables of results directly from data (eg uploading
+      a dataset to a GenAI tool and using the figure it returns).
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: In these cases, the steps between the data and the output, such as data cleaning or statistical
+      analysis, are not visible, so the accuracy of the output cannot be verified or reproduced.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI tools can assist with writing the code used to produce figures and tables.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors are responsible for checking this code, and the data and code that generate the final
+      output must be made available so that it can be reproduced independently of the GenAI tool.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI can be used to adjust the presentation of a figure or table (eg layout, colour, labels,
+      font size), provided the underlying data and results are not altered.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: If GenAI played a substantive role in data handling, coding, analyses, or data visualisation,
+      then authors should ensure transparency for readers by disclosing this use.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: In the Details & Comments step of the submission system you will be asked to disclose the use
+      of Generative AI, whether used for conducting your research and/or for preparing your manuscript.
+    quote_provenance: raw_bytes
+- axis: reference_gathering
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: quality
+  conditions: The policy recommends reference management software for preparing the reference list. Authors
+    who use general-purpose GenAI tools to identify, organise or format references should be aware that
+    these tools may introduce errors, including hallucinations. Authors are responsible for verifying
+    reference details, for example against the publisher's record or a citation database, and for making
+    sure the reference list and in-text citations correspond. The References section states no disclosure
+    rule for this use.
+  evidence:
+  - source: ai-policy
+    quote: We recommend using reference management software to prepare your manuscript’s reference list
+      (eg Endnote, Mendeley, Zotero).
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: If authors use general-purpose GenAI tools to identify, organise or format references, they
+      should be aware that these tools may introduce errors, including hallucinations.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors are responsible for verifying reference details, such as by checking the publisher’s
+      record or a citation database, and for ensuring that the reference list and in-text citations correspond
+      correctly.
     quote_provenance: raw_bytes
 - axis: research_process_ai
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - methods
+  - submission_field
   rationale: accountability
-  conditions: Named legitimate uses are AI as a search engine to find suitable code or statistical techniques,
-    and prediction of 3D protein structures. AI must not replace producing scientific insights, analysing
-    and interpreting data, or drawing scientific conclusions. All AI use is disclosed in the manuscript.
-    Editors and reviewers judge whether the use is appropriate. Authors accept responsibility for the
-    veracity and correctness of all material, including any computer-generated material.
+  conditions: Generative AI tools must not replace key researcher tasks such as producing scientific insights,
+    analysing and interpreting data or drawing scientific conclusions. GenAI use in conducting the study
+    should be described in the main body of the manuscript, for example in the methodology, and should
+    also form part of the AI disclosure statement entered in the submission system. A substantive role
+    for GenAI in data handling, coding, analyses or data visualisation should be disclosed; disclosure
+    of minor uses such as help with checking code or formatting data is not mandatory. Where a GenAI tool
+    writes and runs code itself, for example an agentic tool, that code must be kept and shared. Non-generative
+    AI used in the research, such as applied machine learning, only needs to be described in the main
+    body of the manuscript. Authors have responsibility for the veracity of all material, including any
+    computer-generated material.
   evidence:
   - source: ai-policy
-    quote: Editors and reviewers will judge if its use is appropriate.
+    quote: Generative AI tools must not replace key researcher tasks such as producing scientific insights,
+      analysing and interpreting data or drawing scientific conclusions
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: They may be used as a ‘search engine’ eg, to aid identification of suitable code or statistical
-      techniques.
+    quote: This use should be described within the main body of the manuscript (eg methodology) and should
+      also form part of your AI disclosure statement.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Use of AI to predict 3D protein structures is another example of legitimate use.
+    quote: In the Details & Comments step of the submission system you will be asked to disclose the use
+      of Generative AI, whether used for conducting your research and/or for preparing your manuscript.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: They must not replace key researcher tasks such as producing scientific insights, analysing
-      and interpreting data or drawing scientific conclusions.
+    quote: If GenAI played a substantive role in data handling, coding, analyses, or data visualisation,
+      then authors should ensure transparency for readers by disclosing this use.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Authors must disclose in the manuscript their use and a statement will be required in the published
-      work.
+    quote: Disclosure of minor use cases such as assistance with checking code or formatting data is not
+      mandatory, but authors remain responsible for checking the accuracy of outputs.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: the authors accept responsibility for the veracity and correctness of all material in their
-      work, including any computer-generated material
+    quote: Where a GenAI tool writes and runs code itself (eg agentic or using code-execution tools),
+      that code must be retained and shared on the same basis.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Use of non-generative AI technology in your research (eg applied machine learning) only needs
+      to be described within the manuscript’s main body; separate declaration is not necessary.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: the authors have responsibility for the veracity of all material in their work, including any
+      computer-generated material
     quote_provenance: raw_bytes
 - axis: passing_off
   permission: prohibited
   disclosure: not_addressed
   disclosure_location: []
   rationale: accountability
-  conditions: AI systems must not plagiarise, misrepresent or falsify content. The work must accurately
-    represent the authors' underlying work and novel intellectual contributions. Authors accept
-    responsibility for the veracity and correctness of all material, including any computer-generated
-    material.
+  conditions: Authors must ensure that GenAI tools have not plagiarised, misrepresented or falsified content.
+    The work must accurately represent the authors' underlying work and novel intellectual contributions.
+    Images that are a manuscript's results or evidence, such as microscopy and Western blot images, must
+    not be created or edited by GenAI tools; they should be minimally processed and accurately reflect
+    the original data. Authors should retain their unprocessed data and metadata files, as editors may
+    request them to aid in manuscript evaluation. Authors have responsibility for the veracity of all
+    material, including any computer-generated material.
   evidence:
   - source: ai-policy
-    quote: Such systems must not plagiarize, misrepresent, or falsify content
+    quote: Authors must ensure that GenAI tools have not plagiarized, misrepresented, or falsified content
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: The resulting work in its totality must be an accurate representation of the authors’ underlying
       work and novel intellectual contributions
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: the authors accept responsibility for the veracity and correctness of all material in their
-      work, including any computer-generated material
+    quote: Images that are a manuscript’s results or evidence, such as microscopy and Western blot images,
+      must not be created or edited by GenAI tools.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: This category of image should be minimally processed and should accurately reflect the original
+      data.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors should retain their unprocessed data and metadata files, as editors may request them
+      to aid in manuscript evaluation.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: the authors have responsibility for the veracity of all material in their work, including any
+      computer-generated material
+    quote_provenance: raw_bytes
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - review_report
+  rationale: confidentiality
+  conditions: Reviewers must not input manuscript files or information belonging to the authors into GenAI
+    systems or any other website or software. This includes private LLMs that the reviewer or their institution
+    may use. GenAI tools may be used to edit the reviewer's comments to the authors, for example to check
+    grammar and readability, or to ask general questions about the field or methodology. Identifying information
+    about the manuscript and authors should be removed from the comments first. If GenAI helped to formulate
+    the comments, the reviewer acknowledges this in the report form. Reviewers are responsible for checking
+    any changes a GenAI tool recommends and for the content of the report. If the journal office suspects
+    a breach, the reviewer may be contacted for clarification and the report may be withdrawn from the
+    decision-making process.
+  evidence:
+  - source: ai-policy
+    quote: When agreeing to review an article, all reviewers undertake to keep the article and accompanying
+      data and supplementary material confidential, and not to redistribute or reuse it without permission
+      from the Society and the authors.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI tools provide no guarantee of where inputted information is being sent, saved, viewed
+      or how it will be used in the future.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: inputting manuscript files or information belonging to the author(s) to GenAI systems or any
+      other website or software is strictly prohibited
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: This also includes any private LLMs your institution or you may use (as retention and data
+      leaks can still occur).
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI tools may be used in editing your comments to the author(s) (for example, in checking
+      the grammar and readability of your comments), or for asking general questions about the field or
+      methodology, but no manuscript files or information belonging to the author(s) can be uploaded to
+      a GenAI tool
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Please take care to remove any identifying information related to the manuscript and author(s)
+      from your comments before using a GenAI tool.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: If GenAI has been used to help formulate your comments, please acknowledge this in the report
+      form.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Reviewers are responsible for checking any changes recommended by a GenAI tool, and for the
+      content of the submitted report.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: If the journal office suspects that a peer reviewer has breached these policies, the peer reviewer
+      may be contacted for clarification.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: The journal office reserves the right to withdraw a peer review report from the decision-making
+      process where a policy breach is suspected.
+    quote_provenance: raw_bytes
+- axis: publisher_own_use
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: confidentiality
+  conditions: These are the rules for editors. Editors must not input manuscript files or information
+    belonging to the authors into AI systems or any other website or software. This includes private LLMs
+    that the editor or their institution may use. GenAI cannot be used to make a final decision on a manuscript;
+    decisions must be made by the editors. GenAI tools may be used to edit an editor's comments to the
+    authors, for example to check grammar and readability, once identifying information has been removed.
+    Editors are responsible for checking any changes a GenAI tool recommends and for the content of their
+    comments. The policy states no disclosure rule for editors and describes no AI systems used by Royal
+    Society Publishing itself.
+  evidence:
+  - source: ai-policy
+    quote: When assigned to a submitted manuscript, all editors undertake to keep the article and accompanying
+      data and supplementary material confidential, and not to redistribute or reuse it without permission
+      from the Society and the authors.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI tools provide no guarantee of where inputted information is being sent, saved, viewed
+      or how it will be used in the future.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: inputting manuscript files or information belonging to the author(s) to AI systems or any other
+      website or software is strictly prohibited
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: This also includes any private LLMs your institution or you may use (as retention and data
+      leaks can still occur).
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI cannot be used to make a final decision on a manuscript. Decisions must be made by the
+      editors.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: GenAI tools may be used in editing your comments to the author(s) (for example, in checking
+      the grammar and readability of your comments), but no manuscript files or information belonging
+      to the author(s) can be uploaded to a GenAI tool.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Please take care to remove any identifying information related to the manuscript and author(s)
+      from your comments before using a GenAI tool.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Editors are responsible for checking any changes recommended by a GenAI tool, and for the content
+      of their comments.
     quote_provenance: raw_bytes
 - axis: due_process
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: Editors and reviewers judge whether AI use is appropriate. Published articles in which AI
-    use is discovered later may be retracted. At Biology Letters, the editorial office reviews AI statements
-    and supplementary material and notifies authors if something is absent or needs more detail. The Editorial
-    Board is consulted where needed, and manuscripts may be rejected if information is missing without suitable
-    explanation. The stated AI-specific elements are consequences (retraction of published articles;
-    rejection at Biology Letters) and author contact (Biology Letters notifies authors). No appeal route
-    is stated.
+  conditions: 'In the event of a suspected or proven breach of its policies, Royal Society Publishing
+    reserves the right to reject a submitted manuscript or retract a published article. Failure to consider
+    the limitations and risks of GenAI may also result in rejection, delays, or post-publication corrections
+    or retractions. Reviewers and editors who suspect a breach of the policies should report it to the
+    journal office. The stated AI-specific element is a consequence: rejection or retraction. The policy
+    page does not say that authors are contacted about a suspected breach, and it states no appeal route.'
   evidence:
   - source: ai-policy
-    quote: Editors and reviewers will judge if its use is appropriate.
+    quote: In the event of a suspected or proven breach of our policies, Royal Society Publishing reserves
+      the right to reject a submitted manuscript or retract a published article.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Published articles in which the use of such technologies is subsequently discovered may be retracted.
+    quote: Failure to consider these potential limitations and impacts may result in reject decisions,
+      delays to the assessment and publication process, or post-publication corrections or retractions.
     quote_provenance: raw_bytes
-  - source: biology-letters-announcement
-    quote: The Biology Letters editorial office will be reviewing AI statements and supplementary material
-      and will notify authors if something is absent or requires more detail.
+  - source: ai-policy
+    quote: If a peer reviewer suspects that there has been a breach in our GenAI use policies (or any
+      of our editorial policies) by the authors or another peer reviewer, this should be reported to the
+      Journal office.
     quote_provenance: raw_bytes
-  - source: biology-letters-announcement
-    quote: The Editorial Board will also be consulted where needed, and manuscripts may be rejected if information
-      is missing without suitable explanation.
+  - source: ai-policy
+    quote: If an Editor suspects that there has been a breach in our AI use policies (or any of our editorial
+      policies) by authors or reviewers, this should be reported to the Journal office.
     quote_provenance: raw_bytes
 - axis: audit_trail
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
-  rationale: unstated
-  conditions: Publisher-wide, journals may ask authors who use AI for their prompts and outputs, which
-    can be supplied as electronic supplementary material, and may reject submissions that cannot provide
-    them. From 3 February 2025, Biology Letters asks authors
-    who use AI to give the tool name, version and date of use in their AI statement, with the prompts and
-    outputs as labelled supplementary files. The Biology Letters editorial office notifies authors if
-    something is absent or needs more detail, and manuscripts may be rejected if information is missing
-    without suitable explanation.
+  - submission_field
+  rationale: accountability
+  conditions: The AI disclosure statement entered in the submission system gives the name and version
+    of the GenAI tool and the dates or months of use. Where a reader would need the prompts, outputs and
+    verification steps to understand how the research or analysis was performed, these files accompany
+    the submission and the statement says where they are available. They can be uploaded as clearly labelled
+    electronic supplementary material or provided through a data repository. Complete prompt histories
+    do not necessarily need to be provided, and documentation should be proportionate to the use case.
+    The statement and any prompts and outputs supplied are available to reviewers and are published in
+    the final article if accepted. Where a GenAI tool writes and runs code itself, that code must be kept
+    and shared.
   evidence:
   - source: ai-policy
-    quote: Journals reserve the right to ask authors who use AI for their corresponding prompts and outputs,
-      which can be supplied as ESM files.
+    quote: Appropriate disclosure of AI use ensures accountability for the work authors produce, as well
+      as transparency for readers, in keeping with open science practices.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Please note that journals may reject any submissions that are unable to provide these.
+    quote: the name of the GenAI tool and the version used
     quote_provenance: raw_bytes
-  - source: biology-letters-announcement
-    quote: As of 3 February 2025, we will be asking authors who use AI to provide in their AI statement;
+  - source: ai-policy
+    quote: the dates/months the tool was used
     quote_provenance: raw_bytes
-  - source: biology-letters-announcement
-    quote: the name of the AI tool/Large Language Model used and the version used, the date the tool was
-      used, and the list of prompts and outputs generated as a clearly labelled supplementary file(s)
+  - source: ai-policy
+    quote: if access to the documentation of GenAI tool use (prompt and outputs) and the verification
+      steps taken would be necessary for a reader to understand how your research and/or analysis was
+      performed, please ensure that these files accompany your submission, and that their availability
+      is stated within your disclosure statement.
     quote_provenance: raw_bytes
-  - source: biology-letters-announcement
-    quote: The Biology Letters editorial office will be reviewing AI statements and supplementary material
-      and will notify authors if something is absent or requires more detail.
+  - source: ai-policy
+    quote: Documentation of GenAI tool use can be uploaded as a clearly labelled Electronic Supplementary
+      Material file(s) in the File Upload step of the submission system.
     quote_provenance: raw_bytes
-  - source: biology-letters-announcement
-    quote: manuscripts may be rejected if information is missing without suitable explanation
+  - source: ai-policy
+    quote: Alternatively, these files can be provided via a suitable data repository
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Complete prompt histories, which may contain extraneous material, do not necessarily need to
+      be provided.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Documentation should be proportionate to the use case, and should only include the relevant
+      prompts, outputs, and validation steps that would be necessary for a reader to understand your work.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Your statement, and any prompts and outputs supplied, will be available to reviewers and will
+      be published in the final article if accepted.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Where a GenAI tool writes and runs code itself (eg agentic or using code-execution tools),
+      that code must be retained and shared on the same basis.
     quote_provenance: raw_bytes
 coherence: []

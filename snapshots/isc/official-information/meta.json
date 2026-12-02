@@ -4,16 +4,21 @@
   "url": "https://council.science/our-work/ai-disclosure-in-research/",
   "final_url": "https://council.science/our-work/ai-disclosure-in-research/",
   "http_status": "200",
-  "fetched": "2026-11-20",
-  "sha256": "f2a8d303d442e1d371f5135fb76877074f1e8b8e97b8ebe8a95e36537648e5ca",
-  "text_sha256": "2a9141aac517a5a3ad1a115214daa23541ff8ef3309daf9fcc6ac1978dab1347",
-  "bytes": 126388,
+  "fetched": "2026-12-02",
+  "sha256": "cc9e099c57b9c58e1443e0459cf14fe6cc8982cf299fb94ea1c8132bd0cb7e33",
+  "text_sha256": "74f4177580bfdea4abb0438cdfc10a0913872eeb5fbb60653a56ae2256e20178",
+  "bytes": 134087,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "f2a8d303d442e1d371f5135fb76877074f1e8b8e97b8ebe8a95e36537648e5ca",
       "text_sha256": "2a9141aac517a5a3ad1a115214daa23541ff8ef3309daf9fcc6ac1978dab1347"
+    },
+    {
+      "fetched": "2026-12-02",
+      "sha256": "cc9e099c57b9c58e1443e0459cf14fe6cc8982cf299fb94ea1c8132bd0cb7e33",
+      "text_sha256": "74f4177580bfdea4abb0438cdfc10a0913872eeb5fbb60653a56ae2256e20178"
     }
   ]
 }

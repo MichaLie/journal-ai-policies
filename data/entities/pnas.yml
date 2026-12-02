@@ -20,7 +20,7 @@ sources:
   authoritative: true
   fetch_method: browser
   date_source: none
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-02'
   content_sha256: null
   note: 'Selected AI passages copied from the live page in a browser on 11 November 2026; no direct
     download or full-page copy is held.'

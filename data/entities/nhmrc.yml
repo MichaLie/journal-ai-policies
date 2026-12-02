@@ -22,7 +22,7 @@ sources:
   fetch_method: browser
   date_source: stated
   stated_date: '2026-04-28'
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-02'
   content_sha256: null
   adjudicated_sha256: null
   note: 'Full policy text copied from the live page in a browser on 20 November 2026; no direct download

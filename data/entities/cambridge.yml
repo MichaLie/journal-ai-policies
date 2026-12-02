@@ -8,9 +8,9 @@ delegates_to_journal: true
 policy_architecture: prose
 homepage: null
 notes: 'Cambridge sets one general rule for any AI use: it must be declared and explained, authors are accountable
-  for it, and it must not breach Cambridge''s plagiarism policy. AI does not meet Cambridge''s requirements
-  for authorship, and AI and LLM tools may not be listed as an author. Individual journals may add their
-  own requirements. The policy says: "Please note, individual journals may have more specific requirements
+  for it, it should not replace human critical thinking, judgement and oversight, and it must not breach
+  Cambridge''s plagiarism policy. AI does not meet Cambridge''s requirements for authorship, and AI and
+  LLM tools may not be listed as an author. Individual journals may add their own requirements. The policy says: "Please note, individual journals may have more specific requirements
   or guidelines for upholding this policy."'
 sources:
 - id: ai-policy
@@ -21,9 +21,10 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-11-20'
-  content_sha256: 018b18a54a56d42bf5fef95c170ce06f74d192029ea1300291f572e891a00769
+  last_verified: '2026-12-02'
+  content_sha256: 93f96ad7220372b5783d74311f15caf61a7f7d58f254fc714533f28a5eff33f9
   note: null
+  adjudicated_sha256: 0c55f8682822670bb10d9a0f60b5175adf415709c08636d13c84e53f6a33a960
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -31,17 +32,24 @@ policies:
   disclosure_location:
   - unspecified
   rationale: accountability
-  conditions: AI use must be declared and explained in the publication. Authors are accountable for any
-    use of AI. AI use must not breach Cambridge’s plagiarism policy, and the work must be the author’s
-    own. Individual journals may set more specific requirements.
+  conditions: AI use must be declared and explained in the publication. AI tools should not be used in
+    a way or to an extent that can be judged to have replaced human critical thinking, judgement and
+    oversight, such that the author could no longer reasonably be described as fully accountable for
+    the research. Authors are accountable for any use of AI. AI use must not breach Cambridge’s plagiarism
+    policy, and the work must be the author’s own. Individual journals may set more specific requirements.
   evidence:
   - source: ai-policy
-    quote: AI use must be declared and clearly explained in publications such as research papers, just
-      as we expect scholars to do with other software, tools and methodologies.
+    quote: AI use must be declared and clearly explained in publications, just as we expect scholars
+      to do with other software, tools and methodologies.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Authors are accountable for the accuracy, integrity and originality of their research papers,
-      including for any use of AI.
+    quote: AI tools should not have been used in a way or to an extent that they can be judged to have
+      replaced the role of human critical thinking, judgement and oversight, such that the author could
+      no longer reasonably be described as fully accountable for the research.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors are accountable for the accuracy, integrity and originality of their manuscript, including
+      for any use of AI.
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: Any use of AI must not breach Cambridge’s plagiarism policy .
@@ -61,16 +69,23 @@ policies:
   - unspecified
   rationale: accountability
   conditions: AI use must be declared and explained in the publication, as for other software, tools and
-    methodologies. Authors are accountable for any use of AI. AI use must not breach Cambridge’s plagiarism
-    policy. Individual journals may set more specific requirements.
+    methodologies. AI tools should not be used in a way or to an extent that can be judged to have replaced
+    human critical thinking, judgement and oversight, such that the author could no longer reasonably
+    be described as fully accountable for the research. Authors are accountable for any use of AI. AI
+    use must not breach Cambridge’s plagiarism policy. Individual journals may set more specific requirements.
   evidence:
   - source: ai-policy
-    quote: AI use must be declared and clearly explained in publications such as research papers, just
-      as we expect scholars to do with other software, tools and methodologies.
+    quote: AI use must be declared and clearly explained in publications, just as we expect scholars
+      to do with other software, tools and methodologies.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Authors are accountable for the accuracy, integrity and originality of their research papers,
-      including for any use of AI.
+    quote: AI tools should not have been used in a way or to an extent that they can be judged to have
+      replaced the role of human critical thinking, judgement and oversight, such that the author could
+      no longer reasonably be described as fully accountable for the research.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors are accountable for the accuracy, integrity and originality of their manuscript, including
+      for any use of AI.
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: Any use of AI must not breach Cambridge’s plagiarism policy .

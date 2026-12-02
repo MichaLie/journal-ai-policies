@@ -2,6 +2,6 @@
   "attempted": "2026-12-02",
   "url": "https://royalsociety.org/journals/ethics-policies/artificial-intelligence/",
   "method": "http",
-  "status": "failed",
-  "detail": "suspect extract: 21 quoted passage(s) present in the stored extract are missing from the new one, starting \u201cWhere used in the writing process, these technologies should\u2026\u201d"
+  "status": "fetched",
+  "detail": "200"
 }

@@ -2,6 +2,6 @@
   "attempted": "2026-12-02",
   "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en",
   "method": "http",
-  "status": "failed",
-  "detail": "suspect extract: 2 quoted passage(s) present in the stored extract are missing from the new one, starting \u201cConfidentiality is non-negotiable: unpublished materials sho\u2026\u201d"
+  "status": "fetched",
+  "detail": "200"
 }

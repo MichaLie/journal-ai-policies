@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21",
+  "generated": "2026-12-02",
   "rights": "Records CC0. Quoted policy text remains the property of the publishers named and is reproduced as short excerpts for comparison and criticism.",
   "consensus": {
     "min_confident": 4,
@@ -17,8 +17,8 @@
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "required": 12,
-          "not_required": 8
+          "required": 11,
+          "not_required": 9
         },
         "disclosure_varies": true,
         "dissenters": [],
@@ -27,8 +27,8 @@
         "override": false,
         "conditions_vary": true,
         "locations": [
-          "acknowledgements",
           "dedicated_section",
+          "acknowledgements",
           "methods"
         ],
         "provisional": false,
@@ -46,18 +46,17 @@
         "n": 27,
         "total": 28,
         "rule": "Using AI to draft manuscript text is permitted under conditions and disclosure requirements vary",
-        "agree": 0.89,
+        "agree": 0.93,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "required": 23,
+          "required": 24,
           "not_required": 1
         },
         "disclosure_varies": true,
         "dissenters": [
           "ASM Journals",
-          "EMBO Press",
-          "Royal Society Publishing"
+          "EMBO Press"
         ],
         "silent": [],
         "stance": "allows",
@@ -71,8 +70,8 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "allows": 24,
-          "discourages": 3
+          "allows": 25,
+          "discourages": 2
         },
         "group": "stm"
       },
@@ -80,19 +79,22 @@
         "axis": "data_presentation",
         "plain": "Using AI to format the data you report",
         "title": "Refining or formatting of data reported in the manuscript",
-        "band": "universal",
-        "n": 4,
+        "band": "strong",
+        "n": 6,
         "total": 28,
-        "rule": "Using AI to format the data you report is permitted under conditions and must be declared",
-        "agree": 1.0,
+        "rule": "Using AI to format the data you report is permitted under conditions and disclosure requirements vary",
+        "agree": 0.83,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "required": 4
+          "required": 4,
+          "not_required": 1
         },
-        "disclosure_varies": false,
+        "disclosure_varies": true,
         "dissenters": [],
-        "silent": [],
+        "silent": [
+          "Frontiers"
+        ],
         "stance": "allows",
         "override": false,
         "conditions_vary": false,
@@ -104,7 +106,8 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "allows": 4
+          "allows": 5,
+          "silent": 1
         },
         "group": "stm"
       },
@@ -113,14 +116,14 @@
         "plain": "Using AI for illustrative figures",
         "title": "Generation, refinement, correction, editing or formatting of images, diagrams or other figures for illustrative purposes only",
         "band": "strong",
-        "n": 23,
+        "n": 24,
         "total": 28,
         "rule": "Using AI for illustrative figures is permitted under conditions and must be declared",
         "agree": 0.83,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "required": 19
+          "required": 20
         },
         "disclosure_varies": false,
         "dissenters": [
@@ -141,7 +144,7 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "allows": 19,
+          "allows": 20,
           "forbids": 3,
           "discourages": 1
         },
@@ -152,19 +155,21 @@
         "plain": "Using AI to translate your manuscript",
         "title": "Translation of manuscript text for the purpose of publishing",
         "band": "strong",
-        "n": 11,
+        "n": 13,
         "total": 28,
         "rule": "Using AI to translate your manuscript is permitted under conditions and disclosure requirements vary",
-        "agree": 0.91,
+        "agree": 0.85,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
           "required": 9,
-          "encouraged": 1
+          "encouraged": 1,
+          "not_required": 1
         },
         "disclosure_varies": true,
         "dissenters": [],
         "silent": [
+          "Frontiers",
           "Sage"
         ],
         "stance": "allows",
@@ -178,8 +183,8 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "allows": 10,
-          "silent": 1
+          "allows": 11,
+          "silent": 2
         },
         "group": "stm"
       },
@@ -188,14 +193,14 @@
         "plain": "Using AI to visualise your research data",
         "title": "Generation, refinement, correction, editing or formatting of visualisations of research data or results",
         "band": "strong",
-        "n": 17,
+        "n": 18,
         "total": 28,
         "rule": "Using AI to visualise your research data is permitted under conditions and must be declared",
-        "agree": 0.88,
+        "agree": 0.89,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "required": 15
+          "required": 16
         },
         "disclosure_varies": false,
         "dissenters": [
@@ -215,7 +220,7 @@
         "tied": false,
         "stance_counts": {
           "forbids": 2,
-          "allows": 15
+          "allows": 16
         },
         "group": "stm"
       },
@@ -224,14 +229,14 @@
         "plain": "Using AI to tidy code you report",
         "title": "Refinement or formatting of code reported in the submitted manuscript",
         "band": "universal",
-        "n": 4,
+        "n": 5,
         "total": 28,
         "rule": "Using AI to tidy code you report is permitted under conditions and disclosure requirements vary",
         "agree": 1.0,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "required": 3,
+          "required": 4,
           "not_required": 1
         },
         "disclosure_varies": true,
@@ -248,7 +253,7 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "allows": 4
+          "allows": 5
         },
         "group": "stm"
       },
@@ -257,21 +262,23 @@
         "plain": "Using AI to find references",
         "title": "Assisting with gathering references",
         "band": "strong",
-        "n": 11,
+        "n": 12,
         "total": 28,
         "rule": "Using AI to find references is permitted under conditions and disclosure requirements vary",
-        "agree": 0.91,
+        "agree": 0.83,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "not_addressed": 1,
-          "required": 9
+          "not_addressed": 2,
+          "required": 8
         },
         "disclosure_varies": true,
         "dissenters": [
           "JAMA Network"
         ],
-        "silent": [],
+        "silent": [
+          "Frontiers"
+        ],
         "stance": "allows",
         "override": false,
         "conditions_vary": false,
@@ -284,6 +291,7 @@
         "tied": false,
         "stance_counts": {
           "allows": 10,
+          "silent": 1,
           "discourages": 1
         },
         "group": "stm"
@@ -293,7 +301,7 @@
         "plain": "Presenting AI output as original data",
         "title": "Presentation of any kind of content generated by AI tools as though it were original research data/results from non-machine sources",
         "band": "universal",
-        "n": 15,
+        "n": 16,
         "total": 28,
         "rule": "Presenting AI output as original data is prohibited",
         "agree": 1.0,
@@ -310,7 +318,7 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "forbids": 15
+          "forbids": 16
         },
         "group": "stm"
       },
@@ -319,14 +327,14 @@
         "plain": "Using AI to run the research itself",
         "title": "AI used in the research process itself — analysis, code execution, agentic workflows",
         "band": "universal",
-        "n": 25,
+        "n": 26,
         "total": 28,
         "rule": "Using AI to run the research itself is permitted under conditions and must be declared",
         "agree": 1.0,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "required": 25
+          "required": 26
         },
         "disclosure_varies": false,
         "dissenters": [],
@@ -342,7 +350,7 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "allows": 25
+          "allows": 26
         },
         "group": "extended"
       },
@@ -351,14 +359,14 @@
         "plain": "Using AI when you peer-review",
         "title": "Use of AI by peer reviewers",
         "band": "strong",
-        "n": 16,
+        "n": 17,
         "total": 28,
         "rule": "Using AI when you peer-review is permitted under conditions and disclosure requirements vary",
         "agree": 0.94,
         "modal": "permitted_with_conditions",
         "disclosure": "required",
         "disclosure_counts": {
-          "not_addressed": 4,
+          "not_addressed": 5,
           "required": 10,
           "not_required": 1
         },
@@ -377,7 +385,7 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "allows": 15,
+          "allows": 16,
           "forbids": 1
         },
         "group": "extended"
@@ -387,14 +395,14 @@
         "plain": "The publisher or its editors using AI on your manuscript",
         "title": "The publisher's or editor's own AI use on submitted manuscripts",
         "band": "strong",
-        "n": 16,
+        "n": 17,
         "total": 28,
         "rule": "The publisher or its editors using AI on your manuscript is permitted under conditions and disclosure requirements vary",
         "agree": 0.88,
         "modal": "permitted_with_conditions",
         "disclosure": "not_addressed",
         "disclosure_counts": {
-          "not_addressed": 10,
+          "not_addressed": 11,
           "required": 4
         },
         "disclosure_varies": true,
@@ -412,7 +420,7 @@
         "provisional": false,
         "tied": false,
         "stance_counts": {
-          "allows": 14,
+          "allows": 15,
           "forbids": 2
         },
         "group": "extended"
@@ -499,7 +507,8 @@
         "conditions_vary": false,
         "locations": [
           "methods",
-          "acknowledgements"
+          "acknowledgements",
+          "submission_field"
         ],
         "provisional": false,
         "tied": false,
@@ -541,8 +550,8 @@
       }
     ],
     "counts": {
-      "universal": 7,
-      "strong": 8,
+      "universal": 6,
+      "strong": 9,
       "thin": 1
     }
   },
@@ -1108,7 +1117,7 @@
           "authoritative": true,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (full main content of the AI Policy page). It is a browser copy and was not downloaded directly."
         }
@@ -1495,7 +1504,7 @@
           "fetch_method": "browser",
           "date_source": "none",
           "stated_date": null,
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "adjudicated_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (full body text of the page). It is a browser copy and was not downloaded directly."
@@ -2253,7 +2262,7 @@
       "delegates_to_journal": true,
       "policy_architecture": "prose",
       "homepage": null,
-      "notes": "Cambridge sets one general rule for any AI use: it must be declared and explained, authors are accountable for it, and it must not breach Cambridge's plagiarism policy. AI does not meet Cambridge's requirements for authorship, and AI and LLM tools may not be listed as an author. Individual journals may add their own requirements. The policy says: \"Please note, individual journals may have more specific requirements or guidelines for upholding this policy.\"",
+      "notes": "Cambridge sets one general rule for any AI use: it must be declared and explained, authors are accountable for it, it should not replace human critical thinking, judgement and oversight, and it must not breach Cambridge's plagiarism policy. AI does not meet Cambridge's requirements for authorship, and AI and LLM tools may not be listed as an author. Individual journals may add their own requirements. The policy says: \"Please note, individual journals may have more specific requirements or guidelines for upholding this policy.\"",
       "sources": [
         {
           "id": "ai-policy",
@@ -2264,9 +2273,10 @@
           "authoritative": true,
           "fetch_method": "http",
           "date_source": "none",
-          "last_verified": "2026-11-20",
-          "content_sha256": "018b18a54a56d42bf5fef95c170ce06f74d192029ea1300291f572e891a00769",
-          "note": null
+          "last_verified": "2026-12-02",
+          "content_sha256": "93f96ad7220372b5783d74311f15caf61a7f7d58f254fc714533f28a5eff33f9",
+          "note": null,
+          "adjudicated_sha256": "0c55f8682822670bb10d9a0f60b5175adf415709c08636d13c84e53f6a33a960"
         }
       ],
       "policies": [
@@ -2278,16 +2288,21 @@
             "unspecified"
           ],
           "rationale": "accountability",
-          "conditions": "AI use must be declared and explained in the publication. Authors are accountable for any use of AI. AI use must not breach Cambridge’s plagiarism policy, and the work must be the author’s own. Individual journals may set more specific requirements.",
+          "conditions": "AI use must be declared and explained in the publication. AI tools should not be used in a way or to an extent that can be judged to have replaced human critical thinking, judgement and oversight, such that the author could no longer reasonably be described as fully accountable for the research. Authors are accountable for any use of AI. AI use must not breach Cambridge’s plagiarism policy, and the work must be the author’s own. Individual journals may set more specific requirements.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "AI use must be declared and clearly explained in publications such as research papers, just as we expect scholars to do with other software, tools and methodologies.",
+              "quote": "AI use must be declared and clearly explained in publications, just as we expect scholars to do with other software, tools and methodologies.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Authors are accountable for the accuracy, integrity and originality of their research papers, including for any use of AI.",
+              "quote": "AI tools should not have been used in a way or to an extent that they can be judged to have replaced the role of human critical thinking, judgement and oversight, such that the author could no longer reasonably be described as fully accountable for the research.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors are accountable for the accuracy, integrity and originality of their manuscript, including for any use of AI.",
               "quote_provenance": "raw_bytes"
             },
             {
@@ -2315,16 +2330,21 @@
             "unspecified"
           ],
           "rationale": "accountability",
-          "conditions": "AI use must be declared and explained in the publication, as for other software, tools and methodologies. Authors are accountable for any use of AI. AI use must not breach Cambridge’s plagiarism policy. Individual journals may set more specific requirements.",
+          "conditions": "AI use must be declared and explained in the publication, as for other software, tools and methodologies. AI tools should not be used in a way or to an extent that can be judged to have replaced human critical thinking, judgement and oversight, such that the author could no longer reasonably be described as fully accountable for the research. Authors are accountable for any use of AI. AI use must not breach Cambridge’s plagiarism policy. Individual journals may set more specific requirements.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "AI use must be declared and clearly explained in publications such as research papers, just as we expect scholars to do with other software, tools and methodologies.",
+              "quote": "AI use must be declared and clearly explained in publications, just as we expect scholars to do with other software, tools and methodologies.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Authors are accountable for the accuracy, integrity and originality of their research papers, including for any use of AI.",
+              "quote": "AI tools should not have been used in a way or to an extent that they can be judged to have replaced the role of human critical thinking, judgement and oversight, such that the author could no longer reasonably be described as fully accountable for the research.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors are accountable for the accuracy, integrity and originality of their manuscript, including for any use of AI.",
               "quote_provenance": "raw_bytes"
             },
             {
@@ -2363,7 +2383,7 @@
           "authoritative": true,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (only the two AI sections of a longer page). It is a browser copy and was not downloaded directly."
         }
@@ -2646,7 +2666,7 @@
           "note": "A dated Internet Archive copy from 8 February 2026; the live page was last checked on 20 November 2026.",
           "adjudicated_sha256": "d0fbfe374dd619a3e749fcf515428e8a93f7534c64c44ad1015949e218682b90",
           "live_url": "https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools",
-          "last_live_verified": "2026-11-20"
+          "last_live_verified": "2026-12-02"
         }
       ],
       "policies": [
@@ -3346,7 +3366,7 @@
           "stated_date": "2026-06",
           "last_verified": "2026-11-20",
           "content_sha256": "211ed59e7c3ee1a42d951142622e9c17f3b19499b4534d7453e2b6fe98d61641",
-          "adjudicated_sha256": "8977f5de13470c625364eca1e5089b9014fa3ea50dfca04e67b1a7746c959e8c"
+          "adjudicated_sha256": "089404563935f8e1d25fe5d5a23defa0d68e77d309bc6cd2f60b774d74e0a632"
         },
         {
           "id": "books-policy",
@@ -3361,7 +3381,7 @@
           "last_verified": "2026-11-20",
           "content_sha256": "96b4d2ef6b699b5025e918a4c05983c7c244e3600f7d661b8d3a8255865f97e6",
           "note": "Elsevier's separate AI policy for books and commissioned content.",
-          "adjudicated_sha256": "93c6664ac466dc44dc26cd3fd5e2b43096293c50274dc8a0adb8117915a66509"
+          "adjudicated_sha256": "62a2906f7f73c96d7189c20ddff464d06e1940a324195f031c697e7941b77275"
         },
         {
           "id": "announcement-2026-08",
@@ -3376,7 +3396,7 @@
           "last_verified": "2026-11-20",
           "content_sha256": "e4b5df8244a82ede458b49c80e5cd49233aad35e2b7dc4650133e0695610c79a",
           "note": "Elsevier Connect post of 18 August 2026 announcing the updated journals policy; the policy page itself says 'Policy updated June 2026'.",
-          "adjudicated_sha256": "2215164be27a3784450582d18c57b7f4242ab598af8ba2bd00835aaf53378acb"
+          "adjudicated_sha256": "49adea7c30f0e22d698c75f921a827032dac4a2c6cc5d12134216a1583be3f7a"
         }
       ],
       "policies": [
@@ -3930,7 +3950,7 @@
           "authoritative": true,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Copied from the live page in a browser on 11 November 2026 (selected AI policy passages only); this is a browser copy and not a direct download of the full page."
         }
@@ -4564,7 +4584,7 @@
       "delegates_to_journal": false,
       "policy_architecture": "prose",
       "homepage": null,
-      "notes": "Frontiers' AI policy covers authors, editors and reviewers. Authors must disclose AI use in the acknowledgments, and in the methods where applicable, giving the tool's name, version, model and source. Editors and reviewers must not upload manuscript content to external generative AI tools; Frontiers provides its own AI tool for reviewers inside the review forum. The policy page also asks that clinical trials with AI components follow the CONSORT-AI extension and that clinical study protocols with an AI component follow the SPIRIT-AI extension.",
+      "notes": "Frontiers' AI policy applies to the use of AI in conducting research, preparing manuscripts and evaluating manuscripts, with separate guidance for authors and for editors and reviewers. Authors are asked during submission to disclose any use of AI in their research or manuscript preparation, and any disclosed use is published with the final article. Authors should describe uses affecting the research methods, analysis or interpretation in the methods section, and should protect confidential, sensitive and unpublished information. As a general rule, editors and reviewers should not use external AI tools; Frontiers provides internal AI tools in a secure, closed and monitored environment. The policy refers authors, editors and reviewers to the Frontiers AI Playbook and the Frontiers BE WISE framework, which are separate pages linked from the policy page and are not recorded here. The policy page also asks that clinical trials with AI components follow the CONSORT-AI extension and that clinical study protocols with an AI component follow the SPIRIT-AI extension.",
       "sources": [
         {
           "id": "ai-policy",
@@ -4575,9 +4595,10 @@
           "authoritative": true,
           "fetch_method": "http",
           "date_source": "none",
-          "last_verified": "2026-11-20",
-          "content_sha256": "72ca73957a1f766634312059bd1fdf159ca4c649b9b8dbcb5a4b50f1138d6382",
-          "note": null
+          "last_verified": "2026-12-02",
+          "content_sha256": "dda157cfb2e72fb38e2435917859b52d9436ba9f032cd538cd99260c38cda882",
+          "note": null,
+          "adjudicated_sha256": "74bbdd1b1cc11f515e276c02a43b45eadeb1dd8ce57e42259d9bcd4a46614f79"
         }
       ],
       "policies": [
@@ -4586,45 +4607,54 @@
           "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
-            "acknowledgements",
-            "methods"
+            "unspecified"
           ],
           "rationale": "accountability",
-          "conditions": "Authors should not list a generative AI technology as an author or co-author, because it cannot be held accountable for all aspects of a manuscript. Authors remain responsible for checking the factual accuracy of AI-generated content and must check it is free from plagiarism. Disclosure goes in the Acknowledgements and, where applicable, the Methods, and must give the tool’s name, version, model and source.",
+          "conditions": "AI tools may support the work of authors but must not replace human judgement or oversight. AI tools cannot be listed as authors, because they cannot take responsibility for the work or meet authorship criteria. Authors remain fully responsible for the accuracy, integrity and content of their manuscript, including content generated or refined using AI, and should independently verify all AI-assisted content. Authors should disclose the tool, version, purpose and verification undertaken. Separately, authors are asked during submission to disclose any use of AI in their research or manuscript preparation; the policy does not say whether the submission question asks for those details. Any disclosed use is published with the final article. The policy names no place in the manuscript for the disclosure, other than the methods section for uses affecting the research methods, analysis or interpretation.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "If AI tools have been used to generate main text, then this must be clearly disclosed in the acknowledgments.",
+              "quote": "It covers tools used to generate or edit text, images, figures, code, or analyses.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgments section of the manuscript and the methods section, if applicable.",
+              "quote": "Subject to the role-specific guidance below, AI tools may support the work of authors, Editors and Reviewers, but must not replace human judgement or oversight.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "This explanation must list the name, version, model, and source of the generative AI technology.",
+              "quote": "AI tools cannot be listed as authors because they cannot take responsibility for the work or meet authorship criteria.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Authors should not list a generative AI technology as a co-author or author of any submitted manuscript.",
+              "quote": "Authors remain fully responsible for the accuracy, integrity, and content of their manuscript, including any content generated or refined using AI.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Generative AI technologies cannot be held accountable for all aspects of a manuscript and consequently do not meet the ICMJE criteria required for authorship.",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices: independently verify all AI-assisted content",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "the author remains responsible for checking the factual accuracy of all content created using generative AI technology. This includes, but is not limited to, any quotes, citations, or references.",
+              "quote": "disclose the tool, version, purpose and verification undertaken",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Authors must also check that any written or visual content produced by or edited using a generative AI technology is free from plagiarism.",
+              "quote": "describe uses affecting the research methods, analysis or interpretation in the methods section",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Any disclosed use is published with the final article.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -4632,41 +4662,44 @@
         {
           "axis": "reviewer_use",
           "permission": "permitted_with_conditions",
-          "disclosure": "required",
-          "disclosure_location": [
-            "review_report"
-          ],
+          "disclosure": "not_addressed",
+          "disclosure_location": [],
           "rationale": "confidentiality",
-          "conditions": "Frontiers states that it adheres to WAME, EASE and COPE guidelines on the use of AI in peer review. Manuscript content must not be uploaded to external generative AI tools. Any use of external AI tools must be discussed with the editorial team in advance and, if approved, disclosed to authors in the review. Frontiers provides an internal AI tool in a secure, closed environment; it should not be used for editorial decision-making. Reviewers and editors remain solely responsible for their reports and decisions.",
+          "conditions": "As a general rule, editors and reviewers should not use external AI tools to support their peer review responsibilities, because Frontiers cannot guarantee their safety, confidentiality or effectiveness. Frontiers provides internal AI tools in a secure, closed and monitored environment; they must not be used to make editorial decisions. Any AI use in peer review must comply with Frontiers’ BE WISE framework. Before selecting a tool, editors and reviewers are told to consult the playbook guidance and assess the tool’s suitability, reliability and data-protection safeguards. Editors and reviewers remain responsible for their reports and decisions. The policy page states no rule on disclosing AI use in a review; it says the BE WISE framework covers transparency.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Frontiers adheres to WAME , EASE , and COPE guidelines on the use of AI in peer review.",
+              "quote": "As a general rule, Editors and Reviewers should not use external AI tools to support their peer review responsibilities, as Frontiers cannot guarantee their safety, confidentiality or effectiveness.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "To protect confidentiality and intellectual property, manuscript content must not be uploaded to external generative AI tools.",
+              "quote": "Frontiers provides internal AI tools in a secure, closed and monitored environment.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Any use of external AI tools must be discussed with the editorial team in advance, and - if approved - clearly disclosed to authors in the review.",
+              "quote": "They do not make editorial decisions and must not be used for that purpose.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "To support peer reviewers, we provide an internal AI tool within the review forum, operating in a secure, closed environment.",
+              "quote": "Editors and reviewers remain responsible for the accuracy, integrity and relevance of their reports and editorial decisions.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Importantly, this AI tool does not participate in editorial decision-making, and should not be used for that purpose.",
+              "quote": "Any AI use in peer review must comply with Frontiers’ BE WISE framework",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Academic editors and invited community reviewers remain solely responsible for the accuracy, integrity, and relevance of their peer review reports and editorial decisions.",
+              "quote": "Before selecting a tool, consult the playbook guidance on working with the right tools and assess its suitability, reliability, and data-protection safeguards.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Any AI use should be guided by the Frontiers BE WISE framework , which covers transparency, human accountability, appropriate tool selection, informed use, traceability, and consideration of equity.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -4676,25 +4709,34 @@
           "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
-            "acknowledgements",
-            "methods"
+            "unspecified"
           ],
           "rationale": "unstated",
-          "conditions": "The tool’s name, version, model and source must be listed in the Acknowledgements and, where applicable, the Methods. Uploading all input prompts and outputs as supplementary files is encouraged.",
+          "conditions": "Authors should disclose the tool, version, purpose and verification undertaken. Separately, authors are asked during submission to disclose any use of AI in their research or manuscript preparation; the policy does not say whether the submission question asks for those details. The policy names no place in the manuscript for the disclosure, other than the methods section for uses affecting the research methods, analysis or interpretation. Authors should retain relevant prompts, outputs, original files and verification records, which may be requested if concerns arise during peer review or after publication. The AI policy does not ask authors to submit prompts or outputs with the manuscript.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "This explanation must list the name, version, model, and source of the generative AI technology.",
+              "quote": "disclose the tool, version, purpose and verification undertaken",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgments section of the manuscript and the methods section, if applicable.",
+              "quote": "retain relevant prompts, outputs, original files and verification records. These records may be requested if concerns arise during peer review or after publication.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "describe uses affecting the research methods, analysis or interpretation in the methods section",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -4704,30 +4746,44 @@
           "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
-            "acknowledgements",
-            "methods"
+            "unspecified"
           ],
-          "rationale": "unstated",
-          "conditions": "The policy covers AI use in writing or editing manuscripts and has no exemption for language editing. Content edited using generative AI must comply with all Frontiers guidelines and policies, be checked for plagiarism, and be acknowledged in the Acknowledgements and, where applicable, the Methods.",
+          "rationale": "accountability",
+          "conditions": "The policy covers tools used to generate or edit text and has no exemption for language editing. AI tools may support the work of authors but must not replace human judgement or oversight. Authors should disclose the tool, version, purpose and verification undertaken. Separately, authors are asked during submission to disclose any use of AI in their research or manuscript preparation; the policy does not say whether the submission question asks for those details. Any disclosed use is published with the final article. The policy names no place in the manuscript for the disclosure. Authors remain fully responsible for the accuracy, integrity and content of their manuscript, including content generated or refined using AI.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "This policy covers acceptable uses of generative AI technologies such as Large Language Models (ChatGPT, Jasper) and text-to-image generators (DALL-E 2, Midjourney, Stable Diffusion) in the writing or editing of manuscripts submitted to Frontiers.",
+              "quote": "It covers tools used to generate or edit text, images, figures, code, or analyses.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgments section of the manuscript and the methods section, if applicable.",
+              "quote": "Subject to the role-specific guidance below, AI tools may support the work of authors, Editors and Reviewers, but must not replace human judgement or oversight.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, this use must comply to all Frontiers guidelines and policies.",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Authors must also check that any written or visual content produced by or edited using a generative AI technology is free from plagiarism.",
+              "quote": "disclose the tool, version, purpose and verification undertaken",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Any disclosed use is published with the final article.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors remain fully responsible for the accuracy, integrity, and content of their manuscript, including any content generated or refined using AI.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -4737,20 +4793,44 @@
           "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
-            "acknowledgements",
-            "methods"
+            "unspecified"
           ],
-          "rationale": "unstated",
-          "conditions": "Visual content produced or edited with generative AI must be checked for plagiarism and acknowledged in the Acknowledgements and, where applicable, the Methods.",
+          "rationale": "accountability",
+          "conditions": "The policy covers tools used to generate or edit images and figures. AI tools may support the work of authors but must not replace human judgement or oversight. AI must not be used to fabricate or misrepresent images. Authors should disclose the tool, version, purpose and verification undertaken. Separately, authors are asked during submission to disclose any use of AI in their research or manuscript preparation; the policy does not say whether the submission question asks for those details. The policy names no place in the manuscript for the disclosure. Authors remain fully responsible for the accuracy, integrity and content of their manuscript, including content generated or refined using AI.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Authors must also check that any written or visual content produced by or edited using a generative AI technology is free from plagiarism.",
+              "quote": "It covers tools used to generate or edit text, images, figures, code, or analyses.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgments section of the manuscript and the methods section, if applicable.",
+              "quote": "Subject to the role-specific guidance below, AI tools may support the work of authors, Editors and Reviewers, but must not replace human judgement or oversight.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "AI must not be used to fabricate or misrepresent data, evidence or images.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "disclose the tool, version, purpose and verification undertaken",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors remain fully responsible for the accuracy, integrity, and content of their manuscript, including any content generated or refined using AI.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -4760,44 +4840,72 @@
           "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
-            "acknowledgements",
-            "methods"
+            "unspecified"
           ],
-          "rationale": "unstated",
-          "conditions": "Figures produced or edited with generative AI must be checked to ensure they accurately reflect the data, and acknowledged in the Acknowledgements and, where applicable, the Methods.",
+          "rationale": "accountability",
+          "conditions": "AI tools may support the work of authors but must not replace human judgement or oversight. Authors should ensure that AI-generated or edited figures accurately represent the underlying data. AI must not be used to fabricate or misrepresent data, evidence or images. Authors should disclose the tool, version, purpose and verification undertaken. Separately, authors are asked during submission to disclose any use of AI in their research or manuscript preparation; the policy does not say whether the submission question asks for those details. The policy names no place in the manuscript for the disclosure, other than the methods section for uses affecting the research methods, analysis or interpretation. Authors remain fully responsible for the accuracy, integrity and content of their manuscript, including content generated or refined using AI.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Figures produced by or edited using a generative AI technology must be checked to ensure they accurately reflect the data presented in the manuscript.",
+              "quote": "Subject to the role-specific guidance below, AI tools may support the work of authors, Editors and Reviewers, but must not replace human judgement or oversight.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgments section of the manuscript and the methods section, if applicable.",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "ensure that AI-generated or edited figures accurately represent the underlying data",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "AI must not be used to fabricate or misrepresent data, evidence or images.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "disclose the tool, version, purpose and verification undertaken",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "describe uses affecting the research methods, analysis or interpretation in the methods section",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors remain fully responsible for the accuracy, integrity, and content of their manuscript, including any content generated or refined using AI.",
               "quote_provenance": "raw_bytes"
             }
           ]
         },
         {
           "axis": "reference_gathering",
-          "permission": "permitted_with_conditions",
-          "disclosure": "required",
-          "disclosure_location": [
-            "acknowledgements",
-            "methods"
-          ],
-          "rationale": "accountability",
-          "conditions": "The author remains responsible for checking the factual accuracy of any quotes, citations or references produced with generative AI. Such use must be acknowledged in the Acknowledgements and, where applicable, the Methods.",
+          "permission": "not_addressed",
+          "disclosure": "not_addressed",
+          "disclosure_location": [],
+          "rationale": "unstated",
+          "conditions": "The AI policy does not mention references, citations or literature searches. The general rules of the AI policy cover any use of AI in research or manuscript preparation: authors should independently verify all AI-assisted content and are asked during submission to disclose any use of AI.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "the author remains responsible for checking the factual accuracy of all content created using generative AI technology. This includes, but is not limited to, any quotes, citations, or references.",
-              "quote_provenance": "raw_bytes"
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices: independently verify all AI-assisted content",
+              "quote_provenance": "raw_bytes",
+              "evidence_role": "documents_absence"
             },
             {
               "source": "ai-policy",
-              "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgments section of the manuscript and the methods section, if applicable.",
-              "quote_provenance": "raw_bytes"
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes",
+              "evidence_role": "documents_absence"
             }
           ]
         },
@@ -4807,31 +4915,31 @@
           "disclosure": "not_addressed",
           "disclosure_location": [],
           "rationale": "confidentiality",
-          "conditions": "The policy page describes two Frontiers AI systems. An internal AI tool in the review forum, operating in a secure, closed environment, summarises manuscript content, highlights areas for analysis and helps reviewers draft feedback; it does not take part in editorial decision-making and should not be used for that purpose. Under the image-manipulation policy, Frontiers’ AI review assistant (AIRA) is trained to detect specific types of recycling, modification and manipulation. Under the heading on AI use by editors and reviewers, manuscript content must not be uploaded to external generative AI tools, to protect confidentiality and intellectual property, and academic editors remain solely responsible for their editorial decisions. The policy does not say whether authors are told that these Frontiers tools were used on their manuscript.",
+          "conditions": "The policy page describes Frontiers’ own AI systems. Internal AI tools, operating in a secure, closed and monitored environment, can summarise manuscript content, highlight areas for analysis and help draft feedback; they do not make editorial decisions and must not be used for that purpose. Under the image-manipulation policy, Frontiers’ AI review assistant (AIRA) is trained to detect specific types of recycling, modification and manipulation. Under the heading on AI use by editors and reviewers, editors should, as a general rule, not use external AI tools, because Frontiers cannot guarantee their safety, confidentiality or effectiveness, and editors remain responsible for their editorial decisions. The policy does not say whether authors are told that these Frontiers tools were used on their manuscript.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "To support peer reviewers, we provide an internal AI tool within the review forum, operating in a secure, closed environment.",
+              "quote": "Frontiers provides internal AI tools in a secure, closed and monitored environment.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "It helps by summarizing manuscript content, highlighting areas for analysis, and assisting in drafting constructive feedback - while fully preserving author privacy.",
+              "quote": "These tools can summarize manuscript content, highlight areas for analysis, and help draft constructive feedback while preserving author privacy.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Importantly, this AI tool does not participate in editorial decision-making, and should not be used for that purpose.",
+              "quote": "They do not make editorial decisions and must not be used for that purpose.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "To protect confidentiality and intellectual property, manuscript content must not be uploaded to external generative AI tools.",
+              "quote": "As a general rule, Editors and Reviewers should not use external AI tools to support their peer review responsibilities, as Frontiers cannot guarantee their safety, confidentiality or effectiveness.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Academic editors and invited community reviewers remain solely responsible for the accuracy, integrity, and relevance of their peer review reports and editorial decisions.",
+              "quote": "Editors and reviewers remain responsible for the accuracy, integrity and relevance of their reports and editorial decisions.",
               "quote_provenance": "raw_bytes"
             },
             {
@@ -4847,11 +4955,16 @@
           "disclosure": "not_addressed",
           "disclosure_location": [],
           "rationale": "unstated",
-          "conditions": "Frontiers’ AI review assistant (AIRA) is described in the image-manipulation policy as trained to detect specific types of recycling, modification and manipulation. The policy does not mention AI-text detection and does not say whether authors are told when AIRA screens their manuscript.",
+          "conditions": "Frontiers’ AI review assistant (AIRA) is described in the image-manipulation policy as trained to detect specific types of recycling, modification and manipulation. Under the plagiarism policy, every submitted manuscript is screened for textual overlap by the software CrossCheck, powered by iThenticate; the page does not say whether this screening uses AI. The policy does not mention AI-text detection and does not say whether authors are told when AIRA screens their manuscript.",
           "evidence": [
             {
               "source": "ai-policy",
               "quote": "Our artificial intelligence review assistant (AIRA) is trained to detect specific types of recycling, modifications, and manipulation.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Every manuscript submitted to Frontiers is screened for textual overlap by the software CrossCheck, powered by iThenticate.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -4862,8 +4975,18 @@
           "disclosure": "not_addressed",
           "disclosure_location": [],
           "rationale": "unstated",
-          "conditions": "Trigger and consequence: stated for image concerns. Frontiers’ AI review assistant (AIRA) is trained to detect specific types of image recycling, modification and manipulation, and concerns over undeclared image modifications are investigated. Failure to address the concerns leads to rejection, and the issue may be raised with the authors' institutions; after publication, failure to provide the original images may result in retraction. No threshold beyond a raised concern is stated. Author contact: stated; authors are asked to provide the original images and data. Appeal route: the image-manipulation guidance does not refer to one; the general rebuttals and appeals policy lets authors appeal a rejection they believe misapplied a journal policy, considers one appeal or rebuttal per manuscript, and treats all decisions as final. The AI fair use and disclosure policy states no consequence for undisclosed AI use.",
+          "conditions": "Author contact about AI use: stated; authors’ retained prompts, outputs, original files and verification records may be requested if concerns arise during peer review or after publication. Consequence for undisclosed AI use: not stated; the AI policy says only that failure to apply appropriate oversight may constitute a serious breach of publication ethics. Appeal route tied to AI concerns: not stated. Threshold: none stated beyond concerns arising. General procedures on the same page, which are not specific to AI use: Frontiers’ AI review assistant (AIRA) is trained to detect specific types of image recycling, modification and manipulation; concerns over undeclared image modifications are investigated and authors are asked to provide the original images and data; failure to address the concerns leads to rejection, and the issue may be raised with the authors' institutions; after publication, failure to provide the original images may result in retraction. The general rebuttals and appeals policy lets authors appeal a rejection they believe misapplied a journal policy, considers one appeal or rebuttal per manuscript, and treats all decisions as final.",
           "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "retain relevant prompts, outputs, original files and verification records. These records may be requested if concerns arise during peer review or after publication.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Failure to apply appropriate oversight may constitute a serious breach of publication ethics, particularly if it results in fabricated, inaccurate, misleading, or improperly attributed content.",
+              "quote_provenance": "raw_bytes"
+            },
             {
               "source": "ai-policy",
               "quote": "Our artificial intelligence review assistant (AIRA) is trained to detect specific types of recycling, modifications, and manipulation.",
@@ -4900,6 +5023,170 @@
               "quote_provenance": "raw_bytes"
             }
           ]
+        },
+        {
+          "axis": "passing_off",
+          "permission": "prohibited",
+          "disclosure": "not_addressed",
+          "disclosure_location": [],
+          "rationale": "unstated",
+          "conditions": "AI must not be used to fabricate or misrepresent data, evidence or images. Failure to apply appropriate oversight may constitute a serious breach of publication ethics, particularly if it results in fabricated, inaccurate, misleading or improperly attributed content.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "AI must not be used to fabricate or misrepresent data, evidence or images.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Failure to apply appropriate oversight may constitute a serious breach of publication ethics, particularly if it results in fabricated, inaccurate, misleading, or improperly attributed content.",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "research_process_ai",
+          "permission": "permitted_with_conditions",
+          "disclosure": "required",
+          "disclosure_location": [
+            "methods",
+            "unspecified"
+          ],
+          "rationale": "accountability",
+          "conditions": "The policy applies to the use of AI in conducting research and covers tools used to generate or edit code or analyses. AI tools may support the work of authors but must not replace human judgement or oversight, and people using AI remain responsible for the accuracy, originality and integrity of their work. Authors should describe uses affecting the research methods, analysis or interpretation in the methods section. Authors are also asked during submission to disclose any use of AI in their research, and any disclosed use is published with the final article.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "This policy applies to the use of artificial intelligence (AI) in conducting research, preparing manuscripts, and evaluating manuscripts.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "It covers tools used to generate or edit text, images, figures, code, or analyses.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Subject to the role-specific guidance below, AI tools may support the work of authors, Editors and Reviewers, but must not replace human judgement or oversight.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "People using AI remain responsible for the accuracy, originality, and integrity of their work and decisions.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "describe uses affecting the research methods, analysis or interpretation in the methods section",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Any disclosed use is published with the final article.",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "translation",
+          "permission": "not_addressed",
+          "disclosure": "not_addressed",
+          "disclosure_location": [],
+          "rationale": "unstated",
+          "conditions": "The AI policy does not mention translation. The page's section on translations concerns manuscripts that are translations of previously published work and does not mention AI. The general rules of the AI policy cover any use of AI in research or manuscript preparation: authors should independently verify all AI-assisted content and are asked during submission to disclose any use of AI.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices: independently verify all AI-assisted content",
+              "quote_provenance": "raw_bytes",
+              "evidence_role": "documents_absence"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes",
+              "evidence_role": "documents_absence"
+            }
+          ]
+        },
+        {
+          "axis": "data_presentation",
+          "permission": "not_addressed",
+          "disclosure": "not_addressed",
+          "disclosure_location": [],
+          "rationale": "unstated",
+          "conditions": "The AI policy does not mention refining or formatting the data reported in a manuscript. The general rules of the AI policy cover any use of AI in research or manuscript preparation: authors should independently verify all AI-assisted content and are asked during submission to disclose any use of AI.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices: independently verify all AI-assisted content",
+              "quote_provenance": "raw_bytes",
+              "evidence_role": "documents_absence"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes",
+              "evidence_role": "documents_absence"
+            }
+          ]
+        },
+        {
+          "axis": "code_presentation",
+          "permission": "permitted_with_conditions",
+          "disclosure": "required",
+          "disclosure_location": [
+            "unspecified"
+          ],
+          "rationale": "accountability",
+          "conditions": "The policy covers tools used to generate or edit code. It does not distinguish code reported in the manuscript from code used in the research. AI tools may support the work of authors but must not replace human judgement or oversight. Authors should disclose the tool, version, purpose and verification undertaken. Separately, authors are asked during submission to disclose any use of AI in their research or manuscript preparation; the policy does not say whether the submission question asks for those details. The policy names no place in the manuscript for the disclosure, other than the methods section for uses affecting the research methods, analysis or interpretation. Authors remain fully responsible for the accuracy, integrity and content of their manuscript, including content generated or refined using AI.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "It covers tools used to generate or edit text, images, figures, code, or analyses.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Subject to the role-specific guidance below, AI tools may support the work of authors, Editors and Reviewers, but must not replace human judgement or oversight.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors should follow the guidance in the Frontiers AI Playbook , including the following practices",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "disclose the tool, version, purpose and verification undertaken",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "describe uses affecting the research methods, analysis or interpretation in the methods section",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors will be asked during submission to disclose any use of AI in their research or manuscript preparation.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors remain fully responsible for the accuracy, integrity, and content of their manuscript, including any content generated or refined using AI.",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
         }
       ],
       "coherence": []
@@ -4913,7 +5200,7 @@
       "policy_owner": "horizon-europe",
       "delegates_to_journal": false,
       "policy_architecture": "prose",
-      "notes": "Covers applicants and expert evaluators of Horizon Europe funding proposals. Applicants may use generative AI to prepare a proposal but must disclose which tools they used and how, and remain fully responsible for the content; evaluators must not delegate the evaluation to AI tools. The applicant guidance is in Part B of the application form template (version 5.0, 5 November 2025), and the evaluator rules are in the standard briefing for experts (version 14.0, 15 April 2026). In relevant topics, evaluators also answer whether the project itself uses or develops AI-based systems; that question concerns the funded research.",
+      "notes": "Covers applicants and expert evaluators of Horizon Europe funding proposals. Applicants may use generative AI to prepare a proposal but must disclose which tools they used and how, and remain fully responsible for the content; evaluators must not delegate the evaluation to AI tools. The applicant guidance is in Part B of the application form template (version 5.0, 5 November 2025), and the evaluator rules are in the standard briefing for experts (version 15.0, 1 December 2026). In relevant topics, evaluators also answer whether the project itself uses or develops AI-based systems; that question concerns the funded research.",
       "sources": [
         {
           "id": "evaluator-briefing",
@@ -4924,7 +5211,7 @@
           "authoritative": true,
           "fetch_method": "http",
           "date_source": "stated",
-          "stated_date": "2026-04-15",
+          "stated_date": "2026-12-01",
           "last_verified": "2026-11-20",
           "content_sha256": "9af85191d7fb11e07c424b3b8fa6a6dda361038629fd923794dd4d3d0e858264",
           "adjudicated_sha256": null,
@@ -6553,7 +6840,7 @@
           "note": "Dated Internet Archive copy of 19 August 2026, which states 'Last Updated: July 29, 2026'; the live page was last checked on 20 November 2026.",
           "adjudicated_sha256": "1b016f4853977c20c81486235f5eca17eb4d2c2147eed6afe8f841fc345e7d32",
           "live_url": "https://jamanetwork.com/journals/jama/pages/instructions-for-authors",
-          "last_live_verified": "2026-11-20"
+          "last_live_verified": "2026-12-02"
         },
         {
           "id": "editorial-2026-08",
@@ -6570,7 +6857,7 @@
           "note": "Dated Internet Archive copy of 12 August 2026 of the editorial (Flanagin A, Perlis RH, Bibbins-Domingo K. Updated Guidance for Author Use of AI in Medical Publication. JAMA, published online 10 August 2026, doi:10.1001/jama.2026.16613); the live page was last checked on 20 November 2026.",
           "adjudicated_sha256": "6675f00f71eb78680233c5c34262a033ae41f4e9ce0d0c8a9246d55cd589ad32",
           "live_url": "https://jamanetwork.com/journals/jama/fullarticle/2852772",
-          "last_live_verified": "2026-11-20"
+          "last_live_verified": "2026-12-02"
         }
       ],
       "policies": [
@@ -7633,7 +7920,7 @@
           "authoritative": true,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (the full generative-AI section of the Research and Publication Ethics page); no direct download is held."
         }
@@ -8020,7 +8307,7 @@
           "fetch_method": "browser",
           "date_source": "none",
           "stated_date": null,
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "adjudicated_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (the two AI sections only: author use and NEJM's own use); no direct download or full-page copy is held."
@@ -8143,7 +8430,7 @@
           "fetch_method": "browser",
           "date_source": "stated",
           "stated_date": "2026-04-28",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "adjudicated_sha256": null,
           "note": "Full policy text copied from the live page in a browser on 20 November 2026; no direct download is held."
@@ -8316,7 +8603,7 @@
           "fetch_method": "browser",
           "date_source": "stated",
           "stated_date": "2025-07-17",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "adjudicated_sha256": null,
           "note": "Full notice text copied from the live page in a browser on 20 November 2026; no direct download is held."
@@ -8331,7 +8618,7 @@
           "fetch_method": "browser",
           "date_source": "stated",
           "stated_date": "2023-06-23",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "adjudicated_sha256": null,
           "note": "Full notice text copied from the live page in a browser on 20 November 2026; no direct download is held."
@@ -8786,7 +9073,7 @@
           "fetch_method": "browser",
           "date_source": "stated",
           "stated_date": "2026-07-13",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "adjudicated_sha256": null,
           "note": "Browser DOM capture of the full policy text, captured 20 November 2026. Not a raw HTTP response."
@@ -9559,7 +9846,7 @@
           "authoritative": true,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Selected AI passages copied from the live page in a browser on 11 November 2026; no direct download or full-page copy is held."
         }
@@ -9650,9 +9937,9 @@
       "parent": null,
       "platform": null,
       "policy_owner": "royal-society",
-      "delegates_to_journal": true,
-      "policy_architecture": "prose",
-      "notes": "Policy for all Royal Society journals. All AI use must be disclosed, the published work states which elements were AI-generated, AI must not be listed or cited as an author, and published articles in which AI use is discovered later may be retracted. Journals can ask for more. The policy says: \"Journals reserve the right to ask authors who use AI for their corresponding prompts and outputs, which can be supplied as ESM files.\" Biology Letters announced that from 3 February 2025 it would ask authors who use AI for the tool name, version and date of use in their AI statement, with prompts and outputs as clearly labelled supplementary files.",
+      "delegates_to_journal": false,
+      "policy_architecture": "rule_with_exemptions",
+      "notes": "Policy for authors, peer reviewers and editors of Royal Society journals. The page states that it was last updated on 25 November 2026. It focuses on generative AI, including agentic systems. Whenever generative AI tools are used, users must evaluate the veracity of outputs and the risks relating to data sharing and plagiarism, and should weigh the likely resource usage, such as data centre energy and water, against the benefit gained. Authors are asked to disclose generative AI use at submission. The statement gives the elements of the work that involved generative AI, the tool name and version and the dates or months of use, and it is published in the final article if accepted. Prompts and outputs are asked for only where a reader needs them to understand the work. Disclosure is not mandatory for minor copyediting, for translation, or for minor uses such as help with checking code or formatting data. Non-generative AI used in the research, such as applied machine learning, only needs to be described in the main body of the manuscript. AI must not be listed or cited as an author. A suspected or proven breach of the policies can lead to rejection of a manuscript or retraction of a published article.",
       "sources": [
         {
           "id": "ai-policy",
@@ -9662,105 +9949,263 @@
           "status": "current",
           "authoritative": true,
           "fetch_method": "http",
-          "date_source": "hash",
-          "stated_date": null,
-          "last_verified": "2026-11-20",
-          "content_sha256": "41fa6c62171b0e7a6a04818cd58b5ee3beff2ccd8be84da7fb8dfa979d5b8a8c",
-          "adjudicated_sha256": null,
-          "note": "Journal policies page on royalsociety.org. No revision date is stated."
-        },
-        {
-          "id": "biology-letters-announcement",
-          "url": "https://royalsociety.org/blog/2025/02/new-ai-policy-to-be-launched-on-biology-letters/",
-          "role": "announcement",
-          "audience": "all",
-          "status": "current",
-          "authoritative": false,
-          "fetch_method": "http",
           "date_source": "stated",
-          "stated_date": "2025-02-05",
-          "last_verified": "2026-11-20",
-          "content_sha256": "ccbcdae740c366f7c03ed67946d4f3bf0bcc081300df1a267b888820c5c93fa8",
-          "adjudicated_sha256": null,
-          "note": "Blog post announcing AI statement requirements for Biology Letters only. The current Biology Letters author instructions have not been checked for these requirements."
+          "stated_date": "2026-11-25",
+          "last_verified": "2026-12-02",
+          "content_sha256": "1a61d5c6fad2bb1457a117a83cc434ff4c7bd52d82874cc0c86515f3714fd201",
+          "adjudicated_sha256": "74efd8b9626bae768df7d4d521b10c1124ccc2640aa5ac6ae73adebad9a62ebc",
+          "note": "Journal policies page on royalsociety.org. The page states 'Last updated: 25 November 2026.'"
         }
       ],
       "policies": [
         {
           "axis": "language_refinement",
-          "permission": "permitted",
-          "disclosure": "required",
-          "disclosure_location": [
-            "unspecified"
-          ],
-          "rationale": "unstated",
-          "conditions": "In writing, AI should only be used to improve readability and language. Language editing must be declared. Use is disclosed in the manuscript, and a statement is required in the published work.",
+          "permission": "permitted_with_conditions",
+          "disclosure": "not_required",
+          "disclosure_location": [],
+          "rationale": "accountability",
+          "conditions": "GenAI tools can assist with minor copyediting, such as fixing grammatical and typographical errors, and disclosure of this level of use is not mandatory. Authors remain responsible for checking any changes a GenAI tool recommends. Substantive edits are treated with drafting: they should be carefully checked and revised by the authors before submission and clearly disclosed within the manuscript.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Where used in the writing process, these technologies should only be used to improve readability and language of the work.",
+              "quote": "GenAI tools can assist with minor copyediting tasks (eg to fix grammatical and typographical errors).",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Use of AI in language editing must be declared.",
+              "quote": "Disclosure of this level of use is not mandatory.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Authors must disclose in the manuscript their use and a statement will be required in the published work.",
+              "quote": "However, authors remain responsible for checking any changes to their text that have been recommended by a GenAI tool.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI can also assist with drafting text and for making substantive edits.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "This level of input from a GenAI tool should be carefully checked and revised by the authors before submission and should also be clearly disclosed within the manuscript.",
               "quote_provenance": "raw_bytes"
             }
           ]
         },
         {
           "axis": "writing_drafting",
-          "permission": "discouraged",
+          "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
+            "submission_field",
             "unspecified"
           ],
           "rationale": "accountability",
-          "conditions": "In writing, AI should only be used to improve readability and language. The work as a whole must not be primarily the result of the tool's generative capabilities. Use is disclosed in the manuscript. The published statement should give detail of which elements were generated by AI. Authors are responsible for all computer-generated material. Editors and reviewers judge whether the use is appropriate. From 3 February 2025, Biology Letters asks authors who use AI to mention in their AI statement all sections of the manuscript created, edited or influenced by AI.",
+          "conditions": "GenAI can assist with drafting text and with substantive edits. This input should be carefully checked and revised by the authors before submission and clearly disclosed within the manuscript; the policy names no section. Authors remain accountable for the accuracy and originality of the text. Submitted text that is primarily the result of a tool's generative capabilities will not be considered. Authors are also asked to disclose generative AI use in the Details & Comments step of the submission system. That statement says which elements of the work involved GenAI and is published in the final article if accepted.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Where used in the writing process, these technologies should only be used to improve readability and language of the work.",
+              "quote": "GenAI can also assist with drafting text and for making substantive edits.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "The resulting work in its totality must be an accurate representation of the authors’ underlying work and novel intellectual contributions and is not primarily the result of the tool’s generative capabilities",
+              "quote": "This level of input from a GenAI tool should be carefully checked and revised by the authors before submission and should also be clearly disclosed within the manuscript.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Editors and reviewers will judge if its use is appropriate.",
+              "quote": "Authors remain accountable for the text’s accuracy and originality.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Authors must disclose in the manuscript their use and a statement will be required in the published work.",
+              "quote": "Submitted text that is primarily the result of a tool’s generative capabilities will not be considered.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "The statement should provide detail of which elements of the work were generated by AI and AI-assisted technologies.",
+              "quote": "The resulting work in its totality must be an accurate representation of the authors’ underlying work and novel intellectual contributions and must not be primarily the result of a tool’s generative capabilities",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "the authors accept responsibility for the veracity and correctness of all material in their work, including any computer-generated material",
+              "quote": "In the Details & Comments step of the submission system you will be asked to disclose the use of Generative AI, whether used for conducting your research and/or for preparing your manuscript.",
               "quote_provenance": "raw_bytes"
             },
             {
-              "source": "biology-letters-announcement",
-              "quote": "As of 3 February 2025, we will be asking authors who use AI to provide in their AI statement;",
+              "source": "ai-policy",
+              "quote": "Your statement, and any prompts and outputs supplied, will be available to reviewers and will be published in the final article if accepted.",
               "quote_provenance": "raw_bytes"
             },
             {
-              "source": "biology-letters-announcement",
-              "quote": "details of which elements of the work were generated by AI and AI-assisted technologies (specifically mentioning all sections of the manuscript created/edited/influenced by AI)",
+              "source": "ai-policy",
+              "quote": "A disclosure statement should include the following: details of which elements of the work involved GenAI (including conducting your research and preparing your manuscript)",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "the authors have responsibility for the veracity of all material in their work, including any computer-generated material",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "data_presentation",
+          "permission": "permitted_with_conditions",
+          "disclosure": "not_required",
+          "disclosure_location": [],
+          "rationale": "accountability",
+          "conditions": "Help with formatting data is named as a minor use whose disclosure is not mandatory; authors remain responsible for checking the accuracy of outputs. GenAI can adjust the presentation of a table or figure, such as layout, colour, labels and font size, provided the underlying data and results are not altered. GenAI must not be used to generate tables of results directly from data. A substantive role for GenAI in data handling should be disclosed.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "Disclosure of minor use cases such as assistance with checking code or formatting data is not mandatory, but authors remain responsible for checking the accuracy of outputs.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI can be used to adjust the presentation of a figure or table (eg layout, colour, labels, font size), provided the underlying data and results are not altered.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI must not be used to generate figures or tables of results directly from data (eg uploading a dataset to a GenAI tool and using the figure it returns).",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "If GenAI played a substantive role in data handling, coding, analyses, or data visualisation, then authors should ensure transparency for readers by disclosing this use.",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "illustrative_images",
+          "permission": "permitted_with_conditions",
+          "disclosure": "required",
+          "disclosure_location": [
+            "submission_field"
+          ],
+          "rationale": "licensing",
+          "conditions": "GenAI can be used to create and edit diagrams such as flowcharts and schematics. This use should be disclosed, and authors are responsible for verifying the content. Because of uncertainty around copyright and AI-generated images, GenAI tools must not be used to produce images that would typically be achieved by photography, stock images or human artists; such images may be edited with GenAI tools only with appropriate permission. The policy applies the same rule to cover images. Authors are asked to disclose generative AI use in the Details & Comments step of the submission system.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "GenAI can be used to create and edit diagrams such as flowcharts and schematics.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "This use should be disclosed, and authors are responsible for verifying the content.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Due to the uncertainty around copyright and AI-generated images, GenAI tools must not be used to produce images that would typically be achieved by photography, stock images or human artists",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI tools may be used to edit images in this category, only with appropriate permission.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "As stated in the Illustrative and conceptual images section, GenAI tools must not be used to produce images that would typically be achieved by photography, stock images or human artists.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "In the Details & Comments step of the submission system you will be asked to disclose the use of Generative AI, whether used for conducting your research and/or for preparing your manuscript.",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "translation",
+          "permission": "permitted",
+          "disclosure": "not_required",
+          "disclosure_location": [],
+          "rationale": "unstated",
+          "conditions": "The section on writing the manuscript says disclosure of GenAI tools for translation is not mandatory. Authors may choose to disclose the use where a tool played a substantive role, for example in the methodology when survey responses were translated.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "Disclosure of GenAI tools for translation is not mandatory, although authors may choose to disclose use if a tool played a substantive role, such as within the methodology (eg for translating survey responses).",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "data_visualisation",
+          "permission": "permitted_with_conditions",
+          "disclosure": "required",
+          "disclosure_location": [
+            "submission_field"
+          ],
+          "rationale": "reproducibility",
+          "conditions": "GenAI must not be used to generate figures or tables of results directly from data, for example by uploading a dataset and using the figure the tool returns. The stated reason is that the steps between the data and the output are not visible, so the output cannot be verified or reproduced. GenAI tools can assist with writing the code that produces figures and tables. Authors are responsible for checking this code, and the data and code that generate the final output must be made available. GenAI can adjust the presentation of a figure or table, such as layout, colour, labels and font size, provided the underlying data and results are not altered. A substantive role for GenAI in data visualisation should be disclosed. Authors are asked to disclose generative AI use in the Details & Comments step of the submission system.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "GenAI must not be used to generate figures or tables of results directly from data (eg uploading a dataset to a GenAI tool and using the figure it returns).",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "In these cases, the steps between the data and the output, such as data cleaning or statistical analysis, are not visible, so the accuracy of the output cannot be verified or reproduced.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI tools can assist with writing the code used to produce figures and tables.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors are responsible for checking this code, and the data and code that generate the final output must be made available so that it can be reproduced independently of the GenAI tool.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI can be used to adjust the presentation of a figure or table (eg layout, colour, labels, font size), provided the underlying data and results are not altered.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "If GenAI played a substantive role in data handling, coding, analyses, or data visualisation, then authors should ensure transparency for readers by disclosing this use.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "In the Details & Comments step of the submission system you will be asked to disclose the use of Generative AI, whether used for conducting your research and/or for preparing your manuscript.",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "reference_gathering",
+          "permission": "permitted_with_conditions",
+          "disclosure": "not_addressed",
+          "disclosure_location": [],
+          "rationale": "quality",
+          "conditions": "The policy recommends reference management software for preparing the reference list. Authors who use general-purpose GenAI tools to identify, organise or format references should be aware that these tools may introduce errors, including hallucinations. Authors are responsible for verifying reference details, for example against the publisher's record or a citation database, and for making sure the reference list and in-text citations correspond. The References section states no disclosure rule for this use.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "We recommend using reference management software to prepare your manuscript’s reference list (eg Endnote, Mendeley, Zotero).",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "If authors use general-purpose GenAI tools to identify, organise or format references, they should be aware that these tools may introduce errors, including hallucinations.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors are responsible for verifying reference details, such as by checking the publisher’s record or a citation database, and for ensuring that the reference list and in-text citations correspond correctly.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -9770,39 +10215,50 @@
           "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
-            "unspecified"
+            "methods",
+            "submission_field"
           ],
           "rationale": "accountability",
-          "conditions": "Named legitimate uses are AI as a search engine to find suitable code or statistical techniques, and prediction of 3D protein structures. AI must not replace producing scientific insights, analysing and interpreting data, or drawing scientific conclusions. All AI use is disclosed in the manuscript. Editors and reviewers judge whether the use is appropriate. Authors accept responsibility for the veracity and correctness of all material, including any computer-generated material.",
+          "conditions": "Generative AI tools must not replace key researcher tasks such as producing scientific insights, analysing and interpreting data or drawing scientific conclusions. GenAI use in conducting the study should be described in the main body of the manuscript, for example in the methodology, and should also form part of the AI disclosure statement entered in the submission system. A substantive role for GenAI in data handling, coding, analyses or data visualisation should be disclosed; disclosure of minor uses such as help with checking code or formatting data is not mandatory. Where a GenAI tool writes and runs code itself, for example an agentic tool, that code must be kept and shared. Non-generative AI used in the research, such as applied machine learning, only needs to be described in the main body of the manuscript. Authors have responsibility for the veracity of all material, including any computer-generated material.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Editors and reviewers will judge if its use is appropriate.",
+              "quote": "Generative AI tools must not replace key researcher tasks such as producing scientific insights, analysing and interpreting data or drawing scientific conclusions",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "They may be used as a ‘search engine’ eg, to aid identification of suitable code or statistical techniques.",
+              "quote": "This use should be described within the main body of the manuscript (eg methodology) and should also form part of your AI disclosure statement.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Use of AI to predict 3D protein structures is another example of legitimate use.",
+              "quote": "In the Details & Comments step of the submission system you will be asked to disclose the use of Generative AI, whether used for conducting your research and/or for preparing your manuscript.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "They must not replace key researcher tasks such as producing scientific insights, analysing and interpreting data or drawing scientific conclusions.",
+              "quote": "If GenAI played a substantive role in data handling, coding, analyses, or data visualisation, then authors should ensure transparency for readers by disclosing this use.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Authors must disclose in the manuscript their use and a statement will be required in the published work.",
+              "quote": "Disclosure of minor use cases such as assistance with checking code or formatting data is not mandatory, but authors remain responsible for checking the accuracy of outputs.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "the authors accept responsibility for the veracity and correctness of all material in their work, including any computer-generated material",
+              "quote": "Where a GenAI tool writes and runs code itself (eg agentic or using code-execution tools), that code must be retained and shared on the same basis.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Use of non-generative AI technology in your research (eg applied machine learning) only needs to be described within the manuscript’s main body; separate declaration is not necessary.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "the authors have responsibility for the veracity of all material in their work, including any computer-generated material",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -9813,11 +10269,11 @@
           "disclosure": "not_addressed",
           "disclosure_location": [],
           "rationale": "accountability",
-          "conditions": "AI systems must not plagiarise, misrepresent or falsify content. The work must accurately represent the authors' underlying work and novel intellectual contributions. Authors accept responsibility for the veracity and correctness of all material, including any computer-generated material.",
+          "conditions": "Authors must ensure that GenAI tools have not plagiarised, misrepresented or falsified content. The work must accurately represent the authors' underlying work and novel intellectual contributions. Images that are a manuscript's results or evidence, such as microscopy and Western blot images, must not be created or edited by GenAI tools; they should be minimally processed and accurately reflect the original data. Authors should retain their unprocessed data and metadata files, as editors may request them to aid in manuscript evaluation. Authors have responsibility for the veracity of all material, including any computer-generated material.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Such systems must not plagiarize, misrepresent, or falsify content",
+              "quote": "Authors must ensure that GenAI tools have not plagiarized, misrepresented, or falsified content",
               "quote_provenance": "raw_bytes"
             },
             {
@@ -9827,7 +10283,134 @@
             },
             {
               "source": "ai-policy",
-              "quote": "the authors accept responsibility for the veracity and correctness of all material in their work, including any computer-generated material",
+              "quote": "Images that are a manuscript’s results or evidence, such as microscopy and Western blot images, must not be created or edited by GenAI tools.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "This category of image should be minimally processed and should accurately reflect the original data.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Authors should retain their unprocessed data and metadata files, as editors may request them to aid in manuscript evaluation.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "the authors have responsibility for the veracity of all material in their work, including any computer-generated material",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "reviewer_use",
+          "permission": "permitted_with_conditions",
+          "disclosure": "required",
+          "disclosure_location": [
+            "review_report"
+          ],
+          "rationale": "confidentiality",
+          "conditions": "Reviewers must not input manuscript files or information belonging to the authors into GenAI systems or any other website or software. This includes private LLMs that the reviewer or their institution may use. GenAI tools may be used to edit the reviewer's comments to the authors, for example to check grammar and readability, or to ask general questions about the field or methodology. Identifying information about the manuscript and authors should be removed from the comments first. If GenAI helped to formulate the comments, the reviewer acknowledges this in the report form. Reviewers are responsible for checking any changes a GenAI tool recommends and for the content of the report. If the journal office suspects a breach, the reviewer may be contacted for clarification and the report may be withdrawn from the decision-making process.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "When agreeing to review an article, all reviewers undertake to keep the article and accompanying data and supplementary material confidential, and not to redistribute or reuse it without permission from the Society and the authors.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI tools provide no guarantee of where inputted information is being sent, saved, viewed or how it will be used in the future.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "inputting manuscript files or information belonging to the author(s) to GenAI systems or any other website or software is strictly prohibited",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "This also includes any private LLMs your institution or you may use (as retention and data leaks can still occur).",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI tools may be used in editing your comments to the author(s) (for example, in checking the grammar and readability of your comments), or for asking general questions about the field or methodology, but no manuscript files or information belonging to the author(s) can be uploaded to a GenAI tool",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Please take care to remove any identifying information related to the manuscript and author(s) from your comments before using a GenAI tool.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "If GenAI has been used to help formulate your comments, please acknowledge this in the report form.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Reviewers are responsible for checking any changes recommended by a GenAI tool, and for the content of the submitted report.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "If the journal office suspects that a peer reviewer has breached these policies, the peer reviewer may be contacted for clarification.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "The journal office reserves the right to withdraw a peer review report from the decision-making process where a policy breach is suspected.",
+              "quote_provenance": "raw_bytes"
+            }
+          ]
+        },
+        {
+          "axis": "publisher_own_use",
+          "permission": "permitted_with_conditions",
+          "disclosure": "not_addressed",
+          "disclosure_location": [],
+          "rationale": "confidentiality",
+          "conditions": "These are the rules for editors. Editors must not input manuscript files or information belonging to the authors into AI systems or any other website or software. This includes private LLMs that the editor or their institution may use. GenAI cannot be used to make a final decision on a manuscript; decisions must be made by the editors. GenAI tools may be used to edit an editor's comments to the authors, for example to check grammar and readability, once identifying information has been removed. Editors are responsible for checking any changes a GenAI tool recommends and for the content of their comments. The policy states no disclosure rule for editors and describes no AI systems used by Royal Society Publishing itself.",
+          "evidence": [
+            {
+              "source": "ai-policy",
+              "quote": "When assigned to a submitted manuscript, all editors undertake to keep the article and accompanying data and supplementary material confidential, and not to redistribute or reuse it without permission from the Society and the authors.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI tools provide no guarantee of where inputted information is being sent, saved, viewed or how it will be used in the future.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "inputting manuscript files or information belonging to the author(s) to AI systems or any other website or software is strictly prohibited",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "This also includes any private LLMs your institution or you may use (as retention and data leaks can still occur).",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI cannot be used to make a final decision on a manuscript. Decisions must be made by the editors.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "GenAI tools may be used in editing your comments to the author(s) (for example, in checking the grammar and readability of your comments), but no manuscript files or information belonging to the author(s) can be uploaded to a GenAI tool.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Please take care to remove any identifying information related to the manuscript and author(s) from your comments before using a GenAI tool.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Editors are responsible for checking any changes recommended by a GenAI tool, and for the content of their comments.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -9838,26 +10421,26 @@
           "disclosure": "not_addressed",
           "disclosure_location": [],
           "rationale": "unstated",
-          "conditions": "Editors and reviewers judge whether AI use is appropriate. Published articles in which AI use is discovered later may be retracted. At Biology Letters, the editorial office reviews AI statements and supplementary material and notifies authors if something is absent or needs more detail. The Editorial Board is consulted where needed, and manuscripts may be rejected if information is missing without suitable explanation. The stated AI-specific elements are consequences (retraction of published articles; rejection at Biology Letters) and author contact (Biology Letters notifies authors). No appeal route is stated.",
+          "conditions": "In the event of a suspected or proven breach of its policies, Royal Society Publishing reserves the right to reject a submitted manuscript or retract a published article. Failure to consider the limitations and risks of GenAI may also result in rejection, delays, or post-publication corrections or retractions. Reviewers and editors who suspect a breach of the policies should report it to the journal office. The stated AI-specific element is a consequence: rejection or retraction. The policy page does not say that authors are contacted about a suspected breach, and it states no appeal route.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Editors and reviewers will judge if its use is appropriate.",
+              "quote": "In the event of a suspected or proven breach of our policies, Royal Society Publishing reserves the right to reject a submitted manuscript or retract a published article.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Published articles in which the use of such technologies is subsequently discovered may be retracted.",
+              "quote": "Failure to consider these potential limitations and impacts may result in reject decisions, delays to the assessment and publication process, or post-publication corrections or retractions.",
               "quote_provenance": "raw_bytes"
             },
             {
-              "source": "biology-letters-announcement",
-              "quote": "The Biology Letters editorial office will be reviewing AI statements and supplementary material and will notify authors if something is absent or requires more detail.",
+              "source": "ai-policy",
+              "quote": "If a peer reviewer suspects that there has been a breach in our GenAI use policies (or any of our editorial policies) by the authors or another peer reviewer, this should be reported to the Journal office.",
               "quote_provenance": "raw_bytes"
             },
             {
-              "source": "biology-letters-announcement",
-              "quote": "The Editorial Board will also be consulted where needed, and manuscripts may be rejected if information is missing without suitable explanation.",
+              "source": "ai-policy",
+              "quote": "If an Editor suspects that there has been a breach in our AI use policies (or any of our editorial policies) by authors or reviewers, this should be reported to the Journal office.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -9867,39 +10450,59 @@
           "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
-            "unspecified"
+            "submission_field"
           ],
-          "rationale": "unstated",
-          "conditions": "Publisher-wide, journals may ask authors who use AI for their prompts and outputs, which can be supplied as electronic supplementary material, and may reject submissions that cannot provide them. From 3 February 2025, Biology Letters asks authors who use AI to give the tool name, version and date of use in their AI statement, with the prompts and outputs as labelled supplementary files. The Biology Letters editorial office notifies authors if something is absent or needs more detail, and manuscripts may be rejected if information is missing without suitable explanation.",
+          "rationale": "accountability",
+          "conditions": "The AI disclosure statement entered in the submission system gives the name and version of the GenAI tool and the dates or months of use. Where a reader would need the prompts, outputs and verification steps to understand how the research or analysis was performed, these files accompany the submission and the statement says where they are available. They can be uploaded as clearly labelled electronic supplementary material or provided through a data repository. Complete prompt histories do not necessarily need to be provided, and documentation should be proportionate to the use case. The statement and any prompts and outputs supplied are available to reviewers and are published in the final article if accepted. Where a GenAI tool writes and runs code itself, that code must be kept and shared.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Journals reserve the right to ask authors who use AI for their corresponding prompts and outputs, which can be supplied as ESM files.",
+              "quote": "Appropriate disclosure of AI use ensures accountability for the work authors produce, as well as transparency for readers, in keeping with open science practices.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Please note that journals may reject any submissions that are unable to provide these.",
+              "quote": "the name of the GenAI tool and the version used",
               "quote_provenance": "raw_bytes"
             },
             {
-              "source": "biology-letters-announcement",
-              "quote": "As of 3 February 2025, we will be asking authors who use AI to provide in their AI statement;",
+              "source": "ai-policy",
+              "quote": "the dates/months the tool was used",
               "quote_provenance": "raw_bytes"
             },
             {
-              "source": "biology-letters-announcement",
-              "quote": "the name of the AI tool/Large Language Model used and the version used, the date the tool was used, and the list of prompts and outputs generated as a clearly labelled supplementary file(s)",
+              "source": "ai-policy",
+              "quote": "if access to the documentation of GenAI tool use (prompt and outputs) and the verification steps taken would be necessary for a reader to understand how your research and/or analysis was performed, please ensure that these files accompany your submission, and that their availability is stated within your disclosure statement.",
               "quote_provenance": "raw_bytes"
             },
             {
-              "source": "biology-letters-announcement",
-              "quote": "The Biology Letters editorial office will be reviewing AI statements and supplementary material and will notify authors if something is absent or requires more detail.",
+              "source": "ai-policy",
+              "quote": "Documentation of GenAI tool use can be uploaded as a clearly labelled Electronic Supplementary Material file(s) in the File Upload step of the submission system.",
               "quote_provenance": "raw_bytes"
             },
             {
-              "source": "biology-letters-announcement",
-              "quote": "manuscripts may be rejected if information is missing without suitable explanation",
+              "source": "ai-policy",
+              "quote": "Alternatively, these files can be provided via a suitable data repository",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Complete prompt histories, which may contain extraneous material, do not necessarily need to be provided.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Documentation should be proportionate to the use case, and should only include the relevant prompts, outputs, and validation steps that would be necessary for a reader to understand your work.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Your statement, and any prompts and outputs supplied, will be available to reviewers and will be published in the final article if accepted.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Where a GenAI tool writes and runs code itself (eg agentic or using code-execution tools), that code must be retained and shared on the same basis.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -9928,7 +10531,7 @@
           "authoritative": true,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (the three Artificial Intelligence sections only)."
         }
@@ -10891,7 +11494,7 @@
           "note": "A dated Internet Archive copy of the page from 14 June 2026; the live page was last checked on 20 November 2026.",
           "adjudicated_sha256": "71b0012bd7fc6c12a7ced1ca183b3ddddee5dc5d845fae74c7583f88c0dadc52",
           "live_url": "https://www.science.org/content/page/science-journals-editorial-policies",
-          "last_live_verified": "2026-11-20"
+          "last_live_verified": "2026-12-02"
         }
       ],
       "policies": [
@@ -11069,20 +11672,18 @@
       "sources": [
         {
           "id": "nature-portfolio-ai",
-          "url": "https://web.archive.org/web/20260804231015/https://www.nature.com/nature-portfolio/editorial-policies/ai",
+          "url": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
           "role": "policy",
           "audience": "all",
           "status": "current",
           "authoritative": false,
-          "fetch_method": "archive",
-          "date_source": "hash",
+          "fetch_method": "browser",
+          "date_source": "none",
           "stated_date": null,
-          "last_verified": "2026-10-15",
-          "content_sha256": "9d45cd3f18ec6a88bd37262ab09905ed82cdf90c7ff0226fceec8e1ca4d26528",
-          "note": "A dated Internet Archive copy of the Nature Portfolio framework page from 4 August 2026, used because nature.com blocks automated downloads; its quotes were found on the live page on 20 November 2026. For citing, use the role-specific pages for authors, reviewers and editors.",
-          "adjudicated_sha256": "c37e42eea5b6d4ef5bef504aa6d80f58137f90895d2b2ecc918f50df225ec7fb",
-          "live_url": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
-          "last_live_verified": "2026-11-20"
+          "last_verified": "2026-12-02",
+          "content_sha256": null,
+          "note": "Copied from the live page in a browser on 2 December 2026 (page heading and full AI-policy text; the page has no collapsed sections), because nature.com blocks automated downloads. The page was reworded after the earlier dated copy was made, in the sentence on roles and in the peer reviewers section. That earlier copy is the Internet Archive capture of 4 August 2026, https://web.archive.org/web/20260804231015/https://www.nature.com/nature-portfolio/editorial-policies/ai, which holds the previous wording. For citing, use the role-specific pages for authors, reviewers and editors.",
+          "adjudicated_sha256": "e07ed839ca5e069c49f22eaf4f76256289bd76c63ccb22ac67ff9a9ad90841d9"
         },
         {
           "id": "announcement-2026-09",
@@ -11109,10 +11710,10 @@
           "fetch_method": "browser",
           "date_source": "none",
           "stated_date": null,
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "note": "Copied from the live page in a browser on 20 November 2026 (full AI-policy text, collapsed sections expanded), because direct downloads return a challenge page.",
           "content_sha256": null,
-          "adjudicated_sha256": "d9af514ed88f51113a79375c391d1066e3b2ad24068fda018075c09bb96e9ee2"
+          "adjudicated_sha256": "6eb4a695cdf555f2b40155a6cb954d54cd040258b98ba5eb146c659b93e39c18"
         },
         {
           "id": "manuscript-preparation",
@@ -11123,7 +11724,7 @@
           "authoritative": true,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (full AI-policy text, collapsed sections expanded)."
         },
@@ -11136,7 +11737,7 @@
           "authoritative": false,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (full AI-policy text, collapsed sections expanded)."
         },
@@ -11149,7 +11750,7 @@
           "authoritative": true,
           "fetch_method": "browser",
           "date_source": "none",
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (full AI-policy text with its reference list, collapsed sections expanded)."
         }
@@ -11160,35 +11761,45 @@
           "permission": "permitted_with_conditions",
           "disclosure": "required",
           "disclosure_location": [
-            "unspecified"
+            "review_report"
           ],
           "rationale": "accountability",
-          "conditions": "The Nature Portfolio framework applies to reviewers. Green uses are permitted, and amber uses are permitted with human oversight, verification and disclosure. Green uses are declared by describing the use; amber uses by describing how AI was used and confirming independent judgement. In both cases the reviewer takes accountability for all content in the report. Reviewers must independently verify all outputs and ensure conclusions and recommendations are their own. Generating full review reports, producing accept/reject recommendations, delegating critique to AI and uploading manuscripts to public or unsecured tools are not permitted. Limited use of manuscript content may be acceptable in secure or institutionally approved tools, depending on their data policies.",
+          "conditions": "The Nature Portfolio framework applies to reviewers. Green uses are permitted, and amber uses are permitted with human oversight, verification and disclosure. Green uses are declared by describing the use; amber uses by describing how AI was used and confirming independent judgement. In both cases the reviewer takes accountability for all content in the report. The Nature Portfolio page says reviewers should disclose any AI use in their report. Reviewers must independently verify all outputs and ensure conclusions and recommendations are their own. Generating full review reports, producing accept/reject recommendations, delegating critique to AI and uploading manuscripts to public or unsecured tools are not permitted. The Nature Portfolio page also says that manuscript content, peer review reports and other confidential information must not be uploaded to unsecured or public AI systems. Limited use of manuscript content may be acceptable in secure or institutionally approved tools, depending on their data policies.",
           "evidence": [
             {
               "source": "nature-portfolio-ai",
-              "quote": "The same framework applies across all roles: authors, reviewers and editors.",
-              "quote_provenance": "raw_bytes"
+              "quote": "The same framework applies across all roles: authors; for AI use in research practice and manuscript preparation, reviewers and editors.",
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Permitted. Disclosure enhances trust and transparency and clearly demonstrates human accountability.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Permitted with human oversight, verification, and transparency through disclosure.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
-              "quote": "May use AI to support peer review but must not upload manuscript content to unsecured or public AI tools",
-              "quote_provenance": "raw_bytes"
+              "quote": "AI may support peer review but must not replace expert scholarly judgement.",
+              "quote_provenance": "browser_dom"
+            },
+            {
+              "source": "nature-portfolio-ai",
+              "quote": "Manuscript content, peer review reports and other confidential information must not be uploaded to unsecured or public AI systems, or used in ways that could compromise confidentiality, copyright, privacy or data protection obligations.",
+              "quote_provenance": "browser_dom"
+            },
+            {
+              "source": "nature-portfolio-ai",
+              "quote": "Reviewers should disclose any AI use in their report to support transparency and maintain trust in the peer review process.",
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Delegating peer review to an LLM",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "peer-review-ai",
@@ -11240,28 +11851,28 @@
             {
               "source": "nature-portfolio-ai",
               "quote": "Nature Portfolio journals occasionally use artificial intelligence tools developed or approved by Springer Nature to support different tasks in the generation of accessory content or to support the editorial process.",
-              "quote_provenance": "raw_bytes",
+              "quote_provenance": "browser_dom",
               "evidence_role": "supports"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Accessory content can include (but is not limited to): key points, glossary terms, editorial summaries, plain language summaries and social media posts.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Accessory content is always edited and fact-checked by the author and/or editor to meet Nature Portfolio publication standards.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "In the editorial process, artificial intelligence is only used to summarise, retrieve or highlight information. All decisions are made by editors.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Any substantive use of artificial intelligence beyond the above will be declared on an individual article basis.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "editor-guidance",
@@ -11271,17 +11882,17 @@
             {
               "source": "nature-portfolio-ai",
               "quote": "Confidentiality and data protection are mandatory Manuscripts, peer review reports, and sensitive data must not be shared with unsecured or public AI systems.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
-              "quote": "The same framework applies across all roles: authors, reviewers and editors.",
-              "quote_provenance": "raw_bytes"
+              "quote": "The same framework applies across all roles: authors; for AI use in research practice and manuscript preparation, reviewers and editors.",
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Remain accountable for editorial decisions and oversight",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             }
           ]
         },
@@ -11313,12 +11924,12 @@
             {
               "source": "nature-portfolio-ai",
               "quote": "Extensive copy editing or writing support",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Permitted with human oversight, verification, and transparency through disclosure.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "manuscript-preparation",
@@ -11470,7 +12081,7 @@
             {
               "source": "nature-portfolio-ai",
               "quote": "Creating photorealistic images (deepfakes)",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "manuscript-preparation",
@@ -11630,12 +12241,12 @@
             {
               "source": "nature-portfolio-ai",
               "quote": "Generating hypotheses, analyses or conclusions and presenting them as human-derived",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Fabricating data, citations or results",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "manuscript-preparation",
@@ -11752,7 +12363,7 @@
             {
               "source": "nature-portfolio-ai",
               "quote": "Existing research integrity, ethics, and editorial governance processes apply to all AI‑related concerns.",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "manuscript-preparation",
@@ -11762,12 +12373,12 @@
             {
               "source": "nature-portfolio-ai",
               "quote": "Intervene where accountability or transparency is unclear",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "nature-portfolio-ai",
               "quote": "Escalate to their publishing contact where integrity or policy boundaries are breached",
-              "quote_provenance": "raw_bytes"
+              "quote_provenance": "browser_dom"
             },
             {
               "source": "editor-guidance",
@@ -12108,9 +12719,10 @@
           "authoritative": true,
           "fetch_method": "http",
           "date_source": "none",
-          "last_verified": "2026-11-20",
-          "content_sha256": "6fe8a9af585634f85b35c10c048b2f7c5836be5820634c5a54a6112625bbe49d",
-          "note": null
+          "last_verified": "2026-12-02",
+          "content_sha256": "7f1c4fc962b7571dcd57676de8a58b098486c0b5e5554901e4c5a4c24d6eff41",
+          "note": null,
+          "adjudicated_sha256": "4e7a915e74b31dc25d6a51f9d0d48af6f96cb5db2ca3f93eb581d7de7b3c3a26"
         }
       ],
       "policies": [
@@ -12164,7 +12776,7 @@
             "dedicated_section"
           ],
           "rationale": "accountability",
-          "conditions": "Supported with tools that respect data security, confidentiality and copyright protection. Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals may not allow AI use beyond language improvement.",
+          "conditions": "Supported with tools that respect data security, confidentiality and copyright protection. Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals may not allow use of Generative AI tools beyond language improvement.",
           "evidence": [
             {
               "source": "ai-policy",
@@ -12211,7 +12823,7 @@
             "dedicated_section"
           ],
           "rationale": "accountability",
-          "conditions": "Generated text must be rigorously revised and checked for accuracy. Authors should not submit AI-generated content that is inaccurate, including abstracts or supplemental materials. Authors are responsible for ensuring that submitted content is created by the author. Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals may not allow AI use beyond language improvement.",
+          "conditions": "Generated text must be rigorously revised and checked for accuracy. Authors should not submit AI-generated content that is inaccurate, including abstracts or supplemental materials. Authors are responsible for ensuring that submitted content is created by the author. Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals may not allow use of Generative AI tools beyond language improvement.",
           "evidence": [
             {
               "source": "ai-policy",
@@ -12263,7 +12875,7 @@
             "dedicated_section"
           ],
           "rationale": "accountability",
-          "conditions": "Permitted for conceptual illustrations of processes, flow diagrams and teaching illustrations. Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals may not allow AI use beyond language improvement.",
+          "conditions": "Permitted for conceptual illustrations of processes, flow diagrams and teaching illustrations. Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals may not allow use of Generative AI tools beyond language improvement.",
           "evidence": [
             {
               "source": "ai-policy",
@@ -12305,7 +12917,7 @@
             "dedicated_section"
           ],
           "rationale": "accountability",
-          "conditions": "AI may assist research data visualisations. It must not be used to create or manipulate research results, clinical samples or diagnostic images. Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals may not allow AI use beyond language improvement.",
+          "conditions": "Generative AI tools may assist research data visualisations. Generative AI must not be used to create or manipulate research results, clinical samples or diagnostic images. Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals may not allow use of Generative AI tools beyond language improvement.",
           "evidence": [
             {
               "source": "ai-policy",
@@ -12387,7 +12999,7 @@
             "dedicated_section"
           ],
           "rationale": "accountability",
-          "conditions": "Supported uses include idea generation, literature classification and coding assistance. Use in the research process needs human oversight and transparency. Articles need an AI usage statement. Some journals may not allow AI use beyond language improvement.",
+          "conditions": "Supported uses include idea generation, literature classification and coding assistance. Use in the research process needs human oversight and transparency. Articles need an AI usage statement. Some journals may not allow use of Generative AI tools beyond language improvement.",
           "evidence": [
             {
               "source": "ai-policy",
@@ -12442,7 +13054,7 @@
           "disclosure": "not_addressed",
           "disclosure_location": [],
           "rationale": "confidentiality",
-          "conditions": "Reviewers may use generative AI to improve review language. They must not upload unpublished manuscripts or associated files into AI tools or use AI to generate review reports. They should not use generative AI for analysis or to summarise submitted articles.",
+          "conditions": "Reviewers may use generative AI to improve review language. They must not upload unpublished manuscripts or associated files into Generative AI tools or use AI to generate review reports. They should not use generative AI for analysis or to summarise submitted articles.",
           "evidence": [
             {
               "source": "ai-policy",
@@ -12477,21 +13089,26 @@
           "disclosure": "not_addressed",
           "disclosure_location": [],
           "rationale": "confidentiality",
-          "conditions": "Editors may use generative AI tools where they have been informed that the tool and the proposed use are authorised. Otherwise they should check with their Taylor & Francis contact first. Editors must not upload unpublished manuscripts or associated files into generative AI tools. The source does not describe Taylor & Francis's own AI systems or tools.",
+          "conditions": "Editors may use AI tools where they have been informed that the tool and the proposed use are authorised. Otherwise they should check with their Taylor & Francis contact first. Editors must not upload unpublished manuscripts or associated files into AI tools. The editors' section says \"AI tools\" in these rules. The joint section for editors and peer reviewers words its upload ban as \"Generative AI tools\". The page does not define \"AI tools\". The source does not describe Taylor & Francis's own AI systems or tools.",
           "evidence": [
             {
               "source": "ai-policy",
-              "quote": "Therefore, editors must not upload unpublished manuscripts, including any associated files, images, or information into Generative AI tools.",
+              "quote": "Therefore, editors must not upload unpublished manuscripts, including any associated files, images, or information into AI tools.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Editors should check with their Taylor & Francis contact prior to using any Generative AI tools, unless they have already been informed that the tool and proposed use of the tool is authorised.",
+              "quote": "Editors should check with their Taylor & Francis contact prior to using any AI tools, unless they have already been informed that the tool and proposed use of the tool is authorised.",
               "quote_provenance": "raw_bytes"
             },
             {
               "source": "ai-policy",
-              "quote": "Use of manuscripts in Generative AI systems may give rise to risks around confidentiality, infringement of proprietary rights and data and other risks.",
+              "quote": "Use of manuscripts in AI systems may give rise to risks around confidentiality, infringement of proprietary rights and data and other risks.",
+              "quote_provenance": "raw_bytes"
+            },
+            {
+              "source": "ai-policy",
+              "quote": "Therefore, editors and peer reviewers must not upload files, images, or information from unpublished manuscripts into Generative AI tools.",
               "quote_provenance": "raw_bytes"
             }
           ]
@@ -13347,7 +13964,7 @@
           "stated_date": null,
           "last_verified": "2026-11-20",
           "content_sha256": "99ce5280137b1f0a369b071e624ce3a8f7f05e5fe77511c4ab8c028478b3f874",
-          "adjudicated_sha256": "e2b0e8794377ff4f2ed7766f0b00ba689752238f7d1abe97c143491dbc26228d",
+          "adjudicated_sha256": "4d54ac1ab8c64738ffb4d716115caa2f427dc8965b27f9ca3c4c6d27a1971c44",
           "note": "Formerly at https://www.wiley.com/en-us/publish/article/ai-guidelines/."
         },
         {
@@ -13963,7 +14580,7 @@
           "fetch_method": "browser",
           "date_source": "none",
           "stated_date": null,
-          "last_verified": "2026-11-20",
+          "last_verified": "2026-12-02",
           "content_sha256": null,
           "adjudicated_sha256": null,
           "note": "Copied from the live page in a browser on 20 November 2026 (the two generative AI sections only)."

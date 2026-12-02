@@ -10,7 +10,7 @@ notes: Covers applicants and expert evaluators of Horizon Europe funding proposa
   generative AI to prepare a proposal but must disclose which tools they used and how, and remain fully
   responsible for the content; evaluators must not delegate the evaluation to AI tools. The applicant
   guidance is in Part B of the application form template (version 5.0, 5 November 2025), and the evaluator
-  rules are in the standard briefing for experts (version 14.0, 15 April 2026). In relevant topics, evaluators
+  rules are in the standard briefing for experts (version 15.0, 1 December 2026). In relevant topics, evaluators
   also answer whether the project itself uses or develops AI-based systems; that question concerns the
   funded research.
 sources:
@@ -22,7 +22,7 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: stated
-  stated_date: '2026-04-15'
+  stated_date: '2026-12-01'
   last_verified: '2026-11-20'
   content_sha256: 9af85191d7fb11e07c424b3b8fa6a6dda361038629fd923794dd4d3d0e858264
   adjudicated_sha256: null

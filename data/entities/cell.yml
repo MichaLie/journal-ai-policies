@@ -22,7 +22,7 @@ sources:
   authoritative: true
   fetch_method: browser
   date_source: none
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-02'
   content_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (only the two AI sections of a longer page).
     It is a browser copy and was not downloaded directly.

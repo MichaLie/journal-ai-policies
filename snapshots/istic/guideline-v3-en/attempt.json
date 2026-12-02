@@ -2,6 +2,6 @@
   "attempted": "2026-12-02",
   "url": "https://files.sciengine.com/gridfs/2001556325267406848/%E9%99%84%E4%BB%B61-%E5%AD%A6%E6%9C%AF%E5%87%BA%E7%89%88%E4%B8%ADAIGC%E4%BD%BF%E7%94%A8%E8%BE%B9.pdf",
   "method": "http",
-  "status": "failed",
-  "detail": "suspect extract: 1 quoted passage(s) present in the stored extract are missing from the new one, starting \u201cIt is also advisable to avoid submitting sensitive informa -\u2026\u201d"
+  "status": "fetched",
+  "detail": "200"
 }

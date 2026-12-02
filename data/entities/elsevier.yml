@@ -31,7 +31,7 @@ sources:
   stated_date: 2026-06
   last_verified: '2026-11-20'
   content_sha256: 211ed59e7c3ee1a42d951142622e9c17f3b19499b4534d7453e2b6fe98d61641
-  adjudicated_sha256: 8977f5de13470c625364eca1e5089b9014fa3ea50dfca04e67b1a7746c959e8c
+  adjudicated_sha256: 089404563935f8e1d25fe5d5a23defa0d68e77d309bc6cd2f60b774d74e0a632
 - id: books-policy
   url: https://www.elsevier.com/about/policies-and-standards/publishing-ethics-books/generative-ai-policies
   role: policy
@@ -44,7 +44,7 @@ sources:
   last_verified: '2026-11-20'
   content_sha256: 96b4d2ef6b699b5025e918a4c05983c7c244e3600f7d661b8d3a8255865f97e6
   note: Elsevier's separate AI policy for books and commissioned content.
-  adjudicated_sha256: 93c6664ac466dc44dc26cd3fd5e2b43096293c50274dc8a0adb8117915a66509
+  adjudicated_sha256: 62a2906f7f73c96d7189c20ddff464d06e1940a324195f031c697e7941b77275
 - id: announcement-2026-08
   url: https://www.elsevier.com/connect/updated-generative-ai-policies-for-journals-supporting-responsible-use-while-protecting-trust
   role: announcement
@@ -58,7 +58,7 @@ sources:
   content_sha256: e4b5df8244a82ede458b49c80e5cd49233aad35e2b7dc4650133e0695610c79a
   note: Elsevier Connect post of 18 August 2026 announcing the updated journals policy; the policy page
     itself says 'Policy updated June 2026'.
-  adjudicated_sha256: 2215164be27a3784450582d18c57b7f4242ab598af8ba2bd00835aaf53378acb
+  adjudicated_sha256: 49adea7c30f0e22d698c75f921a827032dac4a2c6cc5d12134216a1583be3f7a
 policies:
 - axis: language_refinement
   permission: permitted_with_conditions

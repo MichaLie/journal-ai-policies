@@ -4,16 +4,21 @@
   "url": "https://www.frontiersin.org/guidelines/policies-and-publication-ethics",
   "final_url": "https://www.frontiersin.org/guidelines/policies-and-publication-ethics",
   "http_status": "200",
-  "fetched": "2026-11-20",
-  "sha256": "72ca73957a1f766634312059bd1fdf159ca4c649b9b8dbcb5a4b50f1138d6382",
-  "text_sha256": "571f0b19a31803f3666ba732887af93302f690b8b986e715265b6bbe1536b10e",
-  "bytes": 408029,
+  "fetched": "2026-12-02",
+  "sha256": "dda157cfb2e72fb38e2435917859b52d9436ba9f032cd538cd99260c38cda882",
+  "text_sha256": "74bbdd1b1cc11f515e276c02a43b45eadeb1dd8ce57e42259d9bcd4a46614f79",
+  "bytes": 412508,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "72ca73957a1f766634312059bd1fdf159ca4c649b9b8dbcb5a4b50f1138d6382",
       "text_sha256": "571f0b19a31803f3666ba732887af93302f690b8b986e715265b6bbe1536b10e"
+    },
+    {
+      "fetched": "2026-12-02",
+      "sha256": "dda157cfb2e72fb38e2435917859b52d9436ba9f032cd538cd99260c38cda882",
+      "text_sha256": "74bbdd1b1cc11f515e276c02a43b45eadeb1dd8ce57e42259d9bcd4a46614f79"
     }
   ]
 }

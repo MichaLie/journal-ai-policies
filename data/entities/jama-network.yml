@@ -30,7 +30,7 @@ sources:
     live page was last checked on 20 November 2026.'
   adjudicated_sha256: 1b016f4853977c20c81486235f5eca17eb4d2c2147eed6afe8f841fc345e7d32
   live_url: https://jamanetwork.com/journals/jama/pages/instructions-for-authors
-  last_live_verified: '2026-11-20'
+  last_live_verified: '2026-12-02'
 - id: editorial-2026-08
   url: https://web.archive.org/web/20260812121424/https://jamanetwork.com/journals/jama/fullarticle/2852772
   role: guidance
@@ -47,7 +47,7 @@ sources:
     doi:10.1001/jama.2026.16613); the live page was last checked on 20 November 2026.
   adjudicated_sha256: 6675f00f71eb78680233c5c34262a033ae41f4e9ce0d0c8a9246d55cd589ad32
   live_url: https://jamanetwork.com/journals/jama/fullarticle/2852772
-  last_live_verified: '2026-11-20'
+  last_live_verified: '2026-12-02'
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions

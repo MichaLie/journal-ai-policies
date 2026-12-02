@@ -22,9 +22,10 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-11-20'
-  content_sha256: 6fe8a9af585634f85b35c10c048b2f7c5836be5820634c5a54a6112625bbe49d
+  last_verified: '2026-12-02'
+  content_sha256: 7f1c4fc962b7571dcd57676de8a58b098486c0b5e5554901e4c5a4c24d6eff41
   note: null
+  adjudicated_sha256: 4e7a915e74b31dc25d6a51f9d0d48af6f96cb5db2ca3f93eb581d7de7b3c3a26
 policies:
 - axis: language_refinement
   permission: permitted_with_conditions
@@ -65,7 +66,7 @@ policies:
   rationale: accountability
   conditions: Supported with tools that respect data security, confidentiality and copyright protection.
     Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals
-    may not allow AI use beyond language improvement.
+    may not allow use of Generative AI tools beyond language improvement.
   evidence:
   - source: ai-policy
     quote: Taylor & Francis supports the responsible use of Generative AI tools that respect high standards
@@ -101,7 +102,7 @@ policies:
   conditions: Generated text must be rigorously revised and checked for accuracy. Authors should not submit
     AI-generated content that is inaccurate, including abstracts or supplemental materials. Authors are responsible
     for ensuring that submitted content is created by the author. Articles need an AI usage statement
-    naming the tool and version, how it was used and why. Some journals may not allow AI use beyond
+    naming the tool and version, how it was used and why. Some journals may not allow use of Generative AI tools beyond
     language improvement.
   evidence:
   - source: ai-policy
@@ -143,7 +144,7 @@ policies:
   rationale: accountability
   conditions: Permitted for conceptual illustrations of processes, flow diagrams and teaching illustrations.
     Articles need an AI usage statement naming the tool and version, how it was used and why. Some journals
-    may not allow AI use beyond language improvement.
+    may not allow use of Generative AI tools beyond language improvement.
   evidence:
   - source: ai-policy
     quote: Taylor & Francis does permit use of Generative AI tools to assist research data visualisations
@@ -173,9 +174,9 @@ policies:
   disclosure_location:
   - dedicated_section
   rationale: accountability
-  conditions: AI may assist research data visualisations. It must not be used to create or manipulate
+  conditions: Generative AI tools may assist research data visualisations. Generative AI must not be used to create or manipulate
     research results, clinical samples or diagnostic images. Articles need an AI usage statement naming
-    the tool and version, how it was used and why. Some journals may not allow AI use beyond language
+    the tool and version, how it was used and why. Some journals may not allow use of Generative AI tools beyond language
     improvement.
   evidence:
   - source: ai-policy
@@ -241,7 +242,7 @@ policies:
   rationale: accountability
   conditions: Supported uses include idea generation, literature classification and coding assistance.
     Use in the research process needs human oversight and transparency. Articles need an AI usage statement.
-    Some journals may not allow AI use beyond language improvement.
+    Some journals may not allow use of Generative AI tools beyond language improvement.
   evidence:
   - source: ai-policy
     quote: Idea generation and idea exploration
@@ -279,7 +280,7 @@ policies:
   disclosure_location: []
   rationale: confidentiality
   conditions: Reviewers may use generative AI to improve review language. They must not upload unpublished
-    manuscripts or associated files into AI tools or use AI to generate review reports. They should not
+    manuscripts or associated files into Generative AI tools or use AI to generate review reports. They should not
     use generative AI for analysis or to summarise submitted articles.
   evidence:
   - source: ai-policy
@@ -306,22 +307,28 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: Editors may use generative AI tools where they have been informed that the tool and the
-    proposed use are authorised. Otherwise they should check with their Taylor & Francis contact first.
-    Editors must not upload unpublished manuscripts or associated files into generative AI tools. The source
-    does not describe Taylor & Francis's own AI systems or tools.
+  conditions: Editors may use AI tools where they have been informed that the tool and the proposed use
+    are authorised. Otherwise they should check with their Taylor & Francis contact first. Editors must
+    not upload unpublished manuscripts or associated files into AI tools. The editors' section says "AI
+    tools" in these rules. The joint section for editors and peer reviewers words its upload ban as
+    "Generative AI tools". The page does not define "AI tools". The source does not describe Taylor &
+    Francis's own AI systems or tools.
   evidence:
   - source: ai-policy
     quote: Therefore, editors must not upload unpublished manuscripts, including any associated files, images,
-      or information into Generative AI tools.
+      or information into AI tools.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Editors should check with their Taylor & Francis contact prior to using any Generative AI tools,
+    quote: Editors should check with their Taylor & Francis contact prior to using any AI tools,
       unless they have already been informed that the tool and proposed use of the tool is authorised.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Use of manuscripts in Generative AI systems may give rise to risks around confidentiality,
+    quote: Use of manuscripts in AI systems may give rise to risks around confidentiality,
       infringement of proprietary rights and data and other risks.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Therefore, editors and peer reviewers must not upload files, images, or information from unpublished
+      manuscripts into Generative AI tools.
     quote_provenance: raw_bytes
 - axis: due_process
   permission: permitted_with_conditions

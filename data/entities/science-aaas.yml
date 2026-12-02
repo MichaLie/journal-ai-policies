@@ -28,7 +28,7 @@ sources:
     November 2026.
   adjudicated_sha256: 71b0012bd7fc6c12a7ced1ca183b3ddddee5dc5d845fae74c7583f88c0dadc52
   live_url: https://www.science.org/content/page/science-journals-editorial-policies
-  last_live_verified: '2026-11-20'
+  last_live_verified: '2026-12-02'
 policies:
 - axis: reviewer_use
   permission: permitted_with_conditions

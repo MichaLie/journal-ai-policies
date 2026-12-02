@@ -22,7 +22,7 @@ sources:
   fetch_method: browser
   date_source: none
   stated_date: null
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-02'
   content_sha256: null
   adjudicated_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (full body text of the page). It is a browser

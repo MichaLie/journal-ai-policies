@@ -4,16 +4,21 @@
   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/experts/standard-briefing-slides-for-experts_he_en.pdf",
   "final_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/experts/standard-briefing-slides-for-experts_he_en.pdf",
   "http_status": "200",
-  "fetched": "2026-11-20",
-  "sha256": "9af85191d7fb11e07c424b3b8fa6a6dda361038629fd923794dd4d3d0e858264",
-  "text_sha256": "9af85191d7fb11e07c424b3b8fa6a6dda361038629fd923794dd4d3d0e858264",
-  "bytes": 2937601,
+  "fetched": "2026-12-02",
+  "sha256": "a88ec92af53873f18b8563407ba6fb5088f9b43c1a01399125f208d4259e3e4b",
+  "text_sha256": "a88ec92af53873f18b8563407ba6fb5088f9b43c1a01399125f208d4259e3e4b",
+  "bytes": 3038674,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "9af85191d7fb11e07c424b3b8fa6a6dda361038629fd923794dd4d3d0e858264",
       "text_sha256": "9af85191d7fb11e07c424b3b8fa6a6dda361038629fd923794dd4d3d0e858264"
+    },
+    {
+      "fetched": "2026-12-02",
+      "sha256": "a88ec92af53873f18b8563407ba6fb5088f9b43c1a01399125f208d4259e3e4b",
+      "text_sha256": "a88ec92af53873f18b8563407ba6fb5088f9b43c1a01399125f208d4259e3e4b"
     }
   ]
 }

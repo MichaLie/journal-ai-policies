@@ -4,16 +4,21 @@
   "url": "https://taylorandfrancis.com/our-policies/ai-policy/",
   "final_url": "https://taylorandfrancis.com/our-policies/ai-policy/",
   "http_status": "200",
-  "fetched": "2026-11-20",
-  "sha256": "6fe8a9af585634f85b35c10c048b2f7c5836be5820634c5a54a6112625bbe49d",
-  "text_sha256": "23be2a6323e376d08d694e3bf1be42ef1b8885d1b718b6715ddfabb43133fdf3",
-  "bytes": 112322,
+  "fetched": "2026-12-02",
+  "sha256": "7f1c4fc962b7571dcd57676de8a58b098486c0b5e5554901e4c5a4c24d6eff41",
+  "text_sha256": "4e7a915e74b31dc25d6a51f9d0d48af6f96cb5db2ca3f93eb581d7de7b3c3a26",
+  "bytes": 112302,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "6fe8a9af585634f85b35c10c048b2f7c5836be5820634c5a54a6112625bbe49d",
       "text_sha256": "23be2a6323e376d08d694e3bf1be42ef1b8885d1b718b6715ddfabb43133fdf3"
+    },
+    {
+      "fetched": "2026-12-02",
+      "sha256": "7f1c4fc962b7571dcd57676de8a58b098486c0b5e5554901e4c5a4c24d6eff41",
+      "text_sha256": "4e7a915e74b31dc25d6a51f9d0d48af6f96cb5db2ca3f93eb581d7de7b3c3a26"
     }
   ]
 }

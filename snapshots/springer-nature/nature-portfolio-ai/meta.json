@@ -1,13 +1,13 @@
 {
   "entity": "springer-nature",
   "source": "nature-portfolio-ai",
-  "url": "https://web.archive.org/web/20260804231015/https://www.nature.com/nature-portfolio/editorial-policies/ai",
-  "final_url": "https://web.archive.org/web/20260804231015/https://www.nature.com/nature-portfolio/editorial-policies/ai",
-  "http_status": "200",
-  "fetched": "2026-09-11",
-  "sha256": "9d45cd3f18ec6a88bd37262ab09905ed82cdf90c7ff0226fceec8e1ca4d26528",
-  "text_sha256": "c37e42eea5b6d4ef5bef504aa6d80f58137f90895d2b2ecc918f50df225ec7fb",
-  "bytes": 114408,
+  "url": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
+  "fetched": "2026-12-02",
+  "capture_method": "browser_dom",
+  "capture_scope": "Full AI-policy text of the rendered page (page heading and policy body: the element div.grid.grid-9.last inside #content, role=main), captured from the browser DOM on 2 December 2026; the element had no collapsed or hidden text; whitespace normalised to single spaces. Left out: site header, advertisement slot, breadcrumb, the 'Editorial policies' section menu, search box and footer. Not a raw HTTP response and not a full-page capture.",
+  "sha256": null,
+  "text_sha256": "e07ed839ca5e069c49f22eaf4f76256289bd76c63ccb22ac67ff9a9ad90841d9",
+  "bytes": 7863,
   "adjudicated_sha256": "c37e42eea5b6d4ef5bef504aa6d80f58137f90895d2b2ecc918f50df225ec7fb",
   "history": [
     {
@@ -29,6 +29,11 @@
       "fetched": "2026-09-11",
       "sha256": "9d45cd3f18ec6a88bd37262ab09905ed82cdf90c7ff0226fceec8e1ca4d26528",
       "text_sha256": "c37e42eea5b6d4ef5bef504aa6d80f58137f90895d2b2ecc918f50df225ec7fb"
+    },
+    {
+      "fetched": "2026-12-02",
+      "text_sha256": "e07ed839ca5e069c49f22eaf4f76256289bd76c63ccb22ac67ff9a9ad90841d9",
+      "capture_method": "browser_dom"
     }
   ]
 }

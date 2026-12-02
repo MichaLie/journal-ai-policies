@@ -29,7 +29,7 @@ sources:
   note: A dated Internet Archive copy from 8 February 2026; the live page was last checked on 20 November 2026.
   adjudicated_sha256: d0fbfe374dd619a3e749fcf515428e8a93f7534c64c44ad1015949e218682b90
   live_url: https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools
-  last_live_verified: '2026-11-20'
+  last_live_verified: '2026-12-02'
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
