@@ -1,0 +1,19 @@
+{
+  "entity": "frontiers",
+  "source": "ai-playbook",
+  "url": "https://www.frontiersin.org/ai-playbook/home",
+  "final_url": "https://www.frontiersin.org/ai-playbook/home",
+  "http_status": "200",
+  "fetched": "2026-12-31",
+  "sha256": "197948290004ead872446a7b8bdd21f7e5df4aae46337227ed3a75035fe1b1f5",
+  "text_sha256": "eba9ea559f3527abd199a8efb6b18da53ccc4a8428ff667a3712ba79eed78664",
+  "bytes": 224383,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": "197948290004ead872446a7b8bdd21f7e5df4aae46337227ed3a75035fe1b1f5",
+      "text_sha256": "eba9ea559f3527abd199a8efb6b18da53ccc4a8428ff667a3712ba79eed78664"
+    }
+  ]
+}

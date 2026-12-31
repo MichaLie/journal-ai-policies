@@ -1,0 +1,3 @@
+In the TOC upload box, please provide the link to DALL-E page, describe in the caption what the original text was, and select "Public Domain/CC0" as copyright license.
+
+For JMIR XR and Spatial Computing , authors should not submit AI-generated images for the Table of Contents image.

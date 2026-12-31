@@ -7,10 +7,12 @@ policy_owner: pnas
 delegates_to_journal: false
 policy_architecture: prose
 homepage: null
-notes: 'PNAS requires authors to disclose AI use in the research process in the Materials and Methods
-  section, and says limited AI use for illustrative images may be acceptable if the figure legend
-  describes it. It names the software that may use AI in its editorial assessment and peer review, including Pangram to detect
-  AI-generated content. Only selected AI passages of the policy page are covered here.'
+notes: PNAS requires authors to disclose AI use in the research process in the Materials and Methods section,
+  and says limited AI use for illustrative images may be acceptable if the figure legend describes it.
+  It names the software that may use AI in its editorial assessment and peer review, including Pangram
+  to detect AI-generated content. The illustration exception excludes the generation or material alteration
+  of visual research evidence. See Survey and Experimental Research Transparency Requirements on the policy
+  page for the additional survey workflow declaration.
 sources:
 - id: ai-policy
   url: https://www.pnas.org/author-center/editorial-and-journal-policies
@@ -20,10 +22,23 @@ sources:
   authoritative: true
   fetch_method: browser
   date_source: none
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
-  note: 'Selected AI passages copied from the live page in a browser on 11 November 2026; no direct
-    download or full-page copy is held.'
+  note: Browser text captured on 31 December 2026. The editorial screening and AI paragraphs through the
+    prohibition on altering research images. Also includes the opening survey reporting requirements through
+    the AI workflow clause. Other sections omitted. Whitespace normalised. No raw HTTP response is claimed.
+- id: reviewer-guidance
+  url: https://www.pnas.org/reviewer
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: PNAS instructions for reviewers, confidentiality and revising one’s own writing.
+  label: Instructions for reviewers
 policies:
 - axis: research_process_ai
   permission: permitted_with_conditions
@@ -31,15 +46,38 @@ policies:
   disclosure_location:
   - methods
   - acknowledgements
-  rationale: unstated
-  conditions: Disclose AI use in the research process in the Materials and Methods section, or in Acknowledgments
-    if there is no Materials and Methods section.
+  - main_manuscript
+  - supplement
+  rationale: accountability
+  conditions: Disclose the tool name and model or version in Materials and Methods, or Acknowledgments
+    if that section is absent. Check the output. For surveys, experiments or survey experiments, describe
+    any survey workflow use, human oversight and validation in plain language in the text or supplement
+    at submission.
   evidence:
   - source: ai-policy
     quote: Use of AI and generative AI software, such as large language models (e.g., ChatGPT), during
       the research process must be disclosed in the Materials and Methods section (or Acknowledgments,
       if no Materials and Methods section is available) of the manuscript.
     quote_provenance: browser_dom
+  - source: ai-policy
+    quote: 'Both kinds of samples should include the following information in the text or supplemental
+      material upon submission:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: A plain-language description of how AI was used in the survey workflow, if at all, including
+      documentation of human oversight and validation.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: The name and specific model or version (e.g., GPT-4 or Claude 3.5 Sonnet) of any AI tool should
+      be provided. Authors are solely accountable for, and must thoroughly fact-check, outputs created
+      with the help of generative AI software.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Survey and Experimental Research Transparency Requirements Manuscripts reporting on research
+      involving surveys, experiments, or survey experiments
+    quote_provenance: browser_dom
+  location_note: Materials and Methods, or Acknowledgments if absent. Add survey workflow details in the
+    text or supplement
 - axis: illustrative_images
   permission: permitted_with_conditions
   disclosure: required
@@ -48,16 +86,23 @@ policies:
   rationale: unstated
   conditions: Limited use to generate, edit or enhance illustrative images that convey concepts or explain
     processes may be acceptable. The figure legend must briefly describe the creative process, name the
-    tool(s) and say whether AI generated, edited or enhanced any visual elements.
+    tool(s) and say whether AI generated, edited or enhanced any visual elements. Do not generate, add,
+    remove, reconstruct or materially alter visual information in photographs, microscopy, diagnostic
+    images or other research evidence.
   evidence:
   - source: ai-policy
-    quote: Limited use of generative AI to generate, edit, or enhance illustrative images that convey concepts
-      or explain processes may be acceptable.
+    quote: Limited use of generative AI to generate, edit, or enhance illustrative images that convey
+      concepts or explain processes may be acceptable.
     quote_provenance: browser_dom
   - source: ai-policy
     quote: A brief description of the creative process must be provided in the figure legend, identifying
-      the generative AI tool(s) used and explaining whether AI was used to generate, edit, or enhance any
-      visual elements.
+      the generative AI tool(s) used and explaining whether AI was used to generate, edit, or enhance
+      any visual elements.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: For photographs, microscopy images, diagnostic images, or other images that represent research
+      data or scientific evidence, generative AI may not be used to generate, add, remove, reconstruct,
+      or materially alter the visual information within.
     quote_provenance: browser_dom
 - axis: detection_screening
   permission: permitted
@@ -69,17 +114,17 @@ policies:
   evidence:
   - source: ai-policy
     quote: As part of the journal's editorial assessment and peer review process, PNAS uses software that
-      may leverage artificial intelligence (AI), such as iThenticate to screen for text similarity to published
-      works, Pangram to detect content generated by AI
+      may leverage artificial intelligence (AI), such as iThenticate to screen for text similarity to
+      published works, Pangram to detect content generated by AI
     quote_provenance: browser_dom
 - axis: publisher_own_use
   permission: permitted
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: 'PNAS names Prophy for matching submissions to editors and potential reviewers, and Web of
-    Science Reviewer Locator for identifying potential reviewers, as software that may leverage AI.
-    These passages describe the publisher''s systems and set no rules for editors'' own use of AI tools.'
+  conditions: PNAS names Prophy for matching submissions to editors and potential reviewers, and Web of
+    Science Reviewer Locator for identifying potential reviewers, as software that may leverage AI. These
+    passages describe the publisher's systems and set no rules for editors' own use of AI tools.
   evidence:
   - source: ai-policy
     quote: As part of the journal's editorial assessment and peer review process, PNAS uses software that
@@ -88,5 +133,26 @@ policies:
   - source: ai-policy
     quote: Prophy to assist matching submissions to editors and potential reviewers, and Web of Science
       Reviewer Locator to identify potential reviewers.
+    quote_provenance: browser_dom
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: accountability
+  conditions: Never submit the manuscript or related materials to generative AI. You may revise your own
+    writing if the system neither saves your input nor uses it to train the model. Check all outputs.
+    You remain responsible for them. The clause gives no general permission to generate an evaluation.
+  evidence:
+  - source: reviewer-guidance
+    quote: Reviewers may not submit any submitted manuscript or related materials to any generative artificial
+      intelligence (AI) software, such as Large Language Models or ChatGPT.
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: Using an AI tool to help revise your own writing is permitted if the system does not save or
+      use your inputs to train the model.
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: Reviewers are solely accountable for, and must thoroughly fact-check, outputs created with
+      the help of generative AI software.
     quote_provenance: browser_dom
 coherence: []

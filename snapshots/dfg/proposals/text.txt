@@ -1,0 +1,15 @@
+The use of artificial intelligence (AI) is generally permitted when preparing a funding proposal.
+
+If, in preparing your proposal, you used AI in the form of generative models for text and image creation, please disclose this fact in a scientifically appropriate manner in your proposal.
+
+AI systems may provide support at the following stages of the process: formal checks on incoming proposals; assistance with the selection of reviewers; summarising reviews and preparing funding recommendations.
+
+Texts and results generated with the assistance of AI are always checked by DFG Head Office staff before being used in the subsequent procedure. Decisions on funding proposals are not made automatically by AI systems.
+
+No indication is provided on a case-by-case basis of whether, or to what extent, AI-assisted tools were used to process a specific proposal.
+
+“Disclosure” currently means specifying which generative models were used, for what purpose and to what extent, for example in summarising the state of research, developing a research method, analysing data or generating hypotheses.
+
+AI tools that do not affect the content of the proposal (e.g. grammar, style or spell checks, translation tools) need not be disclosed.
+
+Specific marking of the passages in question in the proposal is not required.

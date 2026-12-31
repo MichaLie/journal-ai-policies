@@ -11,7 +11,7 @@ notes: 'Summary of JMIR Publications'' generative AI policy for authors, applyin
   Publications journal. Authors declare AI use through a dedicated question at submission and at each
   resubmission, and generative AI should never be listed as an author. The page names a 2023 editorial
   in the Journal of Medical Internet Research, written for authors, peer reviewers and editors, as the
-  full policy. That editorial''s rules for reviewers and editors are not covered here.'
+  full policy. The reviewer entry draws on JMIR’s separate review form and reviewer guidance.'
 sources:
 - id: ai-policy
   url: https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
@@ -21,21 +21,68 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: stated
-  last_verified: '2026-11-20'
-  content_sha256: 7e84fd977a79d8d86f06c9c96e626ad70474a8108e8dfdd346e55ebc42e2f7ae
+  last_verified: '2026-12-31'
+  content_sha256: 29135d0617f15f0d6fdb660e9798c0a7dbbae58792f77784ed4a261a8eac67d3
   stated_date: '2026-10-23'
+- id: figures
+  url: https://support.jmir.org/hc/en-us/articles/115002199367
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Supplementary files and figure instructions, including AI-generated images.
+  label: Supplementary files and images
+- id: toc-images
+  url: https://support.jmir.org/hc/en-us/articles/115001352988-Where-to-find-and-how-to-generate-a-TOC-image
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Instructions for table of contents images, including the exception for JMIR XR and Spatial Computing.
+  label: Table of contents images
+- id: review-form
+  url: https://support.jmir.org/hc/en-us/articles/115001364048-What-does-the-review-form-look-like-for-JMIR-Publications-journals
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: true
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: The reviewer form requires a response to the AI-use question.
+  label: Peer-review form
+- id: review-guidance
+  url: https://support.jmir.org/hc/en-us/articles/16470162812827-How-to-write-a-high-quality-peer-review
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Guidance on responsibility, confidentiality and disclosure by reviewers.
+  label: Writing a high-quality review
 policies:
 - axis: audit_trail
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - supplement
   rationale: accountability
-  conditions: Authors are asked to keep the complete original prompts, responses and transcripts on file.
-    They are asked to submit all generative AI conversations used in preparing the manuscript as a Multimedia
-    Appendix, so reviewers and readers can assess the extent of AI-generated content. Editors or JMIR
-    Publications staff may, at their discretion, ask for prompts and responses when this is necessary
-    and relevant to the editorial or peer review process.
+  conditions: Keep complete original prompts, responses and transcripts. JMIR asks for the conversations
+    used in preparation as a published Multimedia Appendix so reviewers and readers can assess them. Editors
+    or staff may request records separately. The mandatory disclosure question at submission and resubmission
+    is a distinct step.
   evidence:
   - source: ai-policy
     quote: We ask authors to keep the complete original prompts, responses, and transcripts on file and
@@ -57,6 +104,16 @@ policies:
   - source: ai-policy
     quote: Authors are required to adhere to the policies with regards to author accountability
     quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors must disclose their use of generative AI by answering the dedicated generative AI disclosure
+      question during manuscript submission.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors are asked this question again at each resubmission, so any additional generative AI
+      use during revision can be declared.
+    quote_provenance: raw_bytes
+  disclosure_label: JMIR requests complete records
+  location_note: Multimedia Appendix for conversations. Separate submission and resubmission question
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
@@ -64,14 +121,10 @@ policies:
   - submission_field
   - dedicated_section
   rationale: accountability
-  conditions: AI-generated text used in the manuscript should be presented as a blockquote, textbox or
-    figure that shows it comes from the AI tool. Use is declared through the generative AI question at
-    submission and again at each resubmission. It is published in a dedicated AI disclosure statement
-    at the end of the article. It should not be disclosed in the Acknowledgments section. The disclosure
-    should state which tasks were given to generative AI in manuscript preparation and which tools were
-    used. The policy warns against taking statements from generative AI output at face value. Authors
-    must fact-check statements made and are accountable for the whole submitted article. Submitting a
-    manuscript written solely or largely by AI without proper disclosure is academic misconduct.
+  conditions: Present generated text as a labelled block quotation, text box or figure. Check all claims.
+    Submitting largely or entirely generated text without proper disclosure is misconduct. Answer the
+    disclosure question at submission and each resubmission. Identify tools and tasks. A dedicated disclosure
+    is published. Omit duplicate mentions in Acknowledgments. Authors remain responsible for the article.
   evidence:
   - source: ai-policy
     quote: We do allow the use of generative AI in ideation, but ask for full disclosure on the extent
@@ -121,8 +174,10 @@ policies:
   - submission_field
   - dedicated_section
   rationale: quality
-  conditions: Authors must check any reference suggested by generative AI and ensure its relevance. The
-    policy warns that AI has been seen making up references.
+  conditions: Check suggested references against the original and confirm relevance. Tools can invent
+    references. Answer the disclosure question at submission and each resubmission. Identify tools and
+    tasks. A dedicated disclosure is published. Omit duplicate mentions in Acknowledgments. Authors remain
+    responsible for the article.
   evidence:
   - source: ai-policy
     quote: We warn against taking statements or references from any generative AI output at face value
@@ -141,6 +196,13 @@ policies:
     quote: The information provided is compiled into a dedicated AI disclosure statement that appears
       in its own section at the end of the published article.
     quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors are asked this question again at each resubmission, so any additional generative AI
+      use during revision can be declared.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Generative AI use should not be disclosed in the Acknowledgments section to avoid duplication.
+    quote_provenance: raw_bytes
 - axis: research_process_ai
   permission: permitted_with_conditions
   disclosure: required
@@ -148,9 +210,10 @@ policies:
   - submission_field
   - dedicated_section
   rationale: accountability
-  conditions: Generative AI may be used in ideation. Disclosure should state precisely which tasks were
-    outsourced to generative AI during the scientific work and in manuscript preparation, and which tools
-    were used.
+  conditions: Generative AI may help with ideation. Specify exactly which scientific and writing tasks
+    the tools performed. Answer the disclosure question at submission and each resubmission. Identify
+    tools and tasks. A dedicated disclosure is published. Omit duplicate mentions in Acknowledgments.
+    Authors remain responsible for the article.
   evidence:
   - source: ai-policy
     quote: Disclosure should be precise about the task(s) outsourced to generative AI during scientific
@@ -175,6 +238,13 @@ policies:
     quote: Authors must fact-check statements made and are ultimately accountable for the entirety of
       their submitted article.
     quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors are asked this question again at each resubmission, so any additional generative AI
+      use during revision can be declared.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Generative AI use should not be disclosed in the Acknowledgments section to avoid duplication.
+    quote_provenance: raw_bytes
 - axis: due_process
   permission: permitted_with_conditions
   disclosure: not_addressed
@@ -193,5 +263,74 @@ policies:
   - source: ai-policy
     quote: Editors or JMIR Publications staff may, at their discretion, ask authors to supply prompts/responses
       used, if this is determined to be necessary and relevant to the editorial/peer review process.
+    quote_provenance: raw_bytes
+- axis: illustrative_images
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - submission_field
+  - dedicated_section
+  - figure_caption
+  - references
+  rationale: accountability
+  conditions: For AI-generated figures, disclose use in the caption, cite the prompt and provide a link
+    to the source image. Table of contents images follow separate upload and attribution instructions.
+    JMIR XR and Spatial Computing asks authors to avoid generated table of contents images. Answer the
+    disclosure question at submission and each resubmission. Identify tools and tasks. A dedicated disclosure
+    is published. Omit duplicate mentions in Acknowledgments. Authors remain responsible for the article.
+  evidence:
+  - source: figures
+    quote: Use of artificial intelligence tools for generating figures should be disclosed in the figure
+      caption, in addition to appropriate citation of the prompt used and a link (citation) to the source
+      image
+    quote_provenance: browser_dom
+  - source: toc-images
+    quote: In the TOC upload box, please provide the link to DALL-E page, describe in the caption what
+      the original text was, and select "Public Domain/CC0" as copyright license.
+    quote_provenance: raw_bytes
+  - source: toc-images
+    quote: For JMIR XR and Spatial Computing , authors should not submit AI-generated images for the Table
+      of Contents image.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors must disclose their use of generative AI by answering the dedicated generative AI disclosure
+      question during manuscript submission.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: The information provided is compiled into a dedicated AI disclosure statement that appears
+      in its own section at the end of the published article.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors are asked this question again at each resubmission, so any additional generative AI
+      use during revision can be declared.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Generative AI use should not be disclosed in the Acknowledgments section to avoid duplication.
+    quote_provenance: raw_bytes
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - review_report
+  rationale: confidentiality
+  conditions: Answer the required question on the review form. If you used generative AI, specify the
+    tools and extent of use. Keep the manuscript confidential and take responsibility for your own comments.
+    Undisclosed use or compromising confidentiality can be treated as unethical.
+  evidence:
+  - source: review-form
+    quote: Did you use any generative artificial intelligence tools in preparing this peer review? If
+      yes, please specify which tool(s) were used and to what extent. (required)
+    quote_provenance: raw_bytes
+  - source: review-form
+    quote: Use of generative AI that breaches confidentiality of the manuscript and its materials, or
+      undisclosed generative AI use, can be interpreted as unethical peer review behavior.
+    quote_provenance: raw_bytes
+  - source: review-guidance
+    quote: You are accountable for final submitted peer review comments , whether or not generative AI
+      was used.
+    quote_provenance: raw_bytes
+  - source: review-guidance
+    quote: You must maintain confidentiality of the manuscript and materials entrusted to you for peer
+      review.
     quote_provenance: raw_bytes
 coherence: []

@@ -1,0 +1,5 @@
+Transparent declaration includes a description of: What AI technology was used (the name of the technology) Why this AI technology was used (the reason for its use) How the AI technology was used (what the task of the technology was)
+
+Consider including a summary of the input, output, and the way in which the AI output was reviewed on the part of the authors as supplementary files or additional information for the editor to review.
+
+The editor may ask for more information and/or for information to be added to the content for internal use and/or for publication.

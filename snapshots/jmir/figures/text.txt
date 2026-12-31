@@ -1,0 +1,1 @@
+Use of artificial intelligence tools for generating figures should be disclosed in the figure caption, in addition to appropriate citation of the prompt used and a link (citation) to the source image

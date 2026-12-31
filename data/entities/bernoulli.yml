@@ -20,10 +20,11 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: stated
-  stated_date: '2026-11-05'
-  last_verified: '2026-11-20'
-  content_sha256: 3f6bd939500222326a93f9b97af4ae8b9b3388e9c14ed9606eb364a20cffd361
-  note: The page says it was last updated on 5 November 2026.
+  stated_date: '2026-11-26'
+  last_verified: '2026-12-31'
+  content_sha256: 1cb588837164f9fb179f474b7811f9e20bdc2d0cfabda20aae03770113f2f147
+  note: The page was last updated on 26 November 2026. Its rules apply to submissions from 8 November
+    2026. The acknowledgments do not count towards the page limit.
 policies:
 - axis: reviewer_use
   permission: permitted_with_conditions

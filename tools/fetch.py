@@ -91,6 +91,11 @@ def is_pdf(raw: bytes) -> bool:
     return raw[:5] == b"%PDF-"
 
 
+# Verified against the rendered ISTIC v3 pages (English). The font encodes
+# f before i/l as an unmapped glyph. Scope this correction to those exact bytes.
+ISTIC_V3 = "5ef3b6926f45646a0507215351451e66fd7dee03a3c45a29e3dd1985e3d34787"
+
+
 def pdf_text(raw: bytes) -> str:
     """Text of a PDF via pypdf. Empty string, never an exception, if pypdf is
     missing or the file is unreadable — the caller must not mistake that for
@@ -98,7 +103,10 @@ def pdf_text(raw: bytes) -> str:
     try:
         import io, pypdf
         pages = pypdf.PdfReader(io.BytesIO(raw)).pages
-        return re.sub(r"\s+", " ", "\n".join((p.extract_text() or "") for p in pages)).strip()
+        text = re.sub(r"\s+", " ", "\n".join((p.extract_text() or "") for p in pages)).strip()
+        if sha256(raw) == ISTIC_V3:
+            text = re.sub(r"[\ufffd\u03d0](?=[il])", "f", text)
+        return text
     except Exception:                                        # noqa: BLE001
         return ""
 
@@ -156,6 +164,8 @@ def response_problem(body: bytes) -> str | None:
     raw = body.decode("utf-8", errors="replace")
     title = re.search(r"<title[^>]*>(.*?)</title>", raw, re.I | re.S)
     title = html.unescape(title.group(1)).strip().lower() if title else ""
+    if any(marker in title for marker in ("application unavailable", "page unavailable")):
+        return "UNAVAILABLE PAGE"
     if any(marker in title for marker in (
         "client challenge", "just a moment", "access denied", "attention required",
         "security verification", "robot or human", "verify you are human",
@@ -263,6 +273,10 @@ def main(argv: list[str]) -> int:
                      "unchanged" if prev.get("text_sha256") == tdigest else "CHANGED")
 
             history = prev.get("history", [])
+            # A source may predate the history field. Preserve its first observed
+            # version for change detection without treating it as a sign-off.
+            if not history and prev.get("text_sha256"):
+                history.append({k: prev.get(k) for k in ("fetched", "sha256", "text_sha256")})
             if not history or history[-1].get("text_sha256") != tdigest:
                 history.append({"fetched": stamp, "sha256": digest, "text_sha256": tdigest})
 

@@ -43,6 +43,12 @@
       ],
       "description": "Where content is hosted. NOT the same as policy_owner \u2014 EMBO sits on Springer Nature Link but sets its own policy. Conflating them invents a false inheritance."
     },
+    "related": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true,
+      "description": "Other records worth comparing, without policy inheritance."
+    },
     "policy_owner": {
       "type": "string",
       "description": "id of the entity that actually writes this policy"
@@ -97,6 +103,11 @@
               "null"
             ],
             "description": "null ONLY where the quote is held but the URL is not yet confirmed. Never construct a URL by pattern."
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Short document name to distinguish sources from the same organisation."
           },
           "role": {
             "enum": [
@@ -233,7 +244,15 @@
                 "acknowledgements",
                 "cover_letter",
                 "dedicated_section",
+                "supplement",
+                "title_page",
+                "main_manuscript",
+                "other_relevant_section",
                 "figure_caption",
+                "contributor_section",
+                "journal_website",
+                "project_description",
+                "proposal",
                 "submission_field",
                 "references",
                 "abstract",
@@ -243,6 +262,24 @@
               ]
             },
             "description": "Wiley routes by purpose; Springer Nature is silent; Elsevier fixes one position. This field alone discriminates."
+          },
+          "permission_label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 86,
+            "description": "Display wording that makes the limits of a permission visible."
+          },
+          "disclosure_label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 86,
+            "description": "Display wording that makes the scope of a disclosure visible."
+          },
+          "location_note": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 210,
+            "description": "Placement instructions for alternatives and conditional locations."
           },
           "rationale": {
             "enum": [

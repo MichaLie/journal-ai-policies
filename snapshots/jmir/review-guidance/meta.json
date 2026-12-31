@@ -1,0 +1,19 @@
+{
+  "entity": "jmir",
+  "source": "review-guidance",
+  "url": "https://support.jmir.org/hc/en-us/articles/16470162812827-How-to-write-a-high-quality-peer-review",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "c4233ad3fe4d0d9dbb4e35b9ffb07ddd2757c44f12f094f4127948db01816cd0",
+  "bytes": 203,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "c4233ad3fe4d0d9dbb4e35b9ffb07ddd2757c44f12f094f4127948db01816cd0"
+    }
+  ]
+}

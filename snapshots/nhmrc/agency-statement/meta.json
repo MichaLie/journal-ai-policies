@@ -1,0 +1,19 @@
+{
+  "entity": "nhmrc",
+  "source": "agency-statement",
+  "url": "https://www.nhmrc.gov.au/about-us/accountability-and-reporting/artificial-intelligence-ai-transparency-statement",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "5a1ab3c9b163e77f2bf6d1798769069b40eb62e06e925ae4414fe7b30a615a7d",
+  "bytes": 261,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "5a1ab3c9b163e77f2bf6d1798769069b40eb62e06e925ae4414fe7b30a615a7d"
+    }
+  ]
+}

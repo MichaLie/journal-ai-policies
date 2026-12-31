@@ -1,0 +1,5 @@
+expanding one’s own bullet points or notes, formal checks (e.g. clarity, readability).
+
+When submitting a review via the DFG’s electronic proposal processing system (elan), reviewers are asked whether AI was used in preparing the review.
+
+If the use of AI is indicated, additional questions follow asking whether proposal documents (e.g. the funding proposal or other documents) were uploaded to an AI system and whether generated output was used in the review text. Additional information may be provided in a free-text field.

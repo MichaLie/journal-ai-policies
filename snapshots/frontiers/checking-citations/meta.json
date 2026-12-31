@@ -1,0 +1,19 @@
+{
+  "entity": "frontiers",
+  "source": "checking-citations",
+  "url": "https://www.frontiersin.org/ai-playbook/research-stages/reporting-figures-citations",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "bb4da349547ad24a035559cbd64bbe553e2a7e1d81bca1018bfc6fba06c9fc2c",
+  "bytes": 117,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "bb4da349547ad24a035559cbd64bbe553e2a7e1d81bca1018bfc6fba06c9fc2c"
+    }
+  ]
+}

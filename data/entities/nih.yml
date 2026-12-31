@@ -7,13 +7,9 @@ policy_owner: nih
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
 homepage: null
-notes: 'NIH''s rules are set out in two Guide notices. Peer reviewers of grant applications and R&D
-  contract proposals, and members of NIH advisory councils and boards, may not use generative AI to
-  analyse or write critiques (NOT-OD-23-149, 23 June 2023). For applications submitted from the 25
-  September 2025 receipt date, NIH will not treat applications, or sections of them, substantially
-  developed by AI as the applicants'' original ideas (NOT-OD-25-132, 17 July 2025). The same notice
-  limits each Principal Investigator to six new, renewal, resubmission or revision applications per
-  calendar year, except for T activity codes and R13 Conference Grant Applications.'
+notes: NIH distinguishes the originality of grant applications, the confidentiality of peer review and
+  the handling of controlled-access human genomic data. Each is governed by a separate notice. The genomic-data
+  rule does not govern every AI research use.
 sources:
 - id: applications-ai
   url: https://www.grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html
@@ -24,7 +20,7 @@ sources:
   fetch_method: browser
   date_source: stated
   stated_date: '2025-07-17'
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   adjudicated_sha256: null
   note: 'Full notice text copied from the live page in a browser on 20 November 2026; no direct download
@@ -38,11 +34,39 @@ sources:
   fetch_method: browser
   date_source: stated
   stated_date: '2023-06-23'
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   adjudicated_sha256: null
   note: 'Full notice text copied from the live page in a browser on 20 November 2026; no direct download
     is held.'
+- id: controlled-data
+  url: https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-081.html
+  role: policy
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: stated
+  stated_date: '2025-03-28'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: NIH notice NOT-OD-25-081 concerns controlled-access human genomic data. It is separate from application
+    writing and review.
+  label: Notice NOT-OD-25-081 on controlled-access data
+- id: peer-review-integrity
+  url: https://grants.nih.gov/grants/guide/notice-files/NOT-OD-22-044.html
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: stated
+  stated_date: '2021-12-30'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: NOT-OD-22-044 covers NIH peer review breaches generally. Its consequences are separate from post-award
+    action on grant applications.
+  label: Confidentiality in review
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -85,51 +109,95 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: Applies to grant applications. If AI use is detected after an award, NIH may refer the matter
-    to the Office of Research Integrity to determine whether there is research misconduct, and may take
-    enforcement actions at the same time. Trigger and consequence are stated (detection of AI after an
-    award, followed by referral and enforcement actions). Contact with the applicant is not stated. An
-    appeal route is not stated.
+  conditions: If NIH detects AI use after an award, it may refer the matter to the Office of Research
+    Integrity and act in parallel. Possible measures include disallowing costs, withholding future awards,
+    suspending all or part of the grant or terminating it. This provision concerns post-award action.
+    Peer review confidentiality breaches have separate procedures. The cited AI provision does not guarantee
+    notice or an appeal.
   evidence:
   - source: applications-ai
-    quote: "If the detection of AI is identified post award, NIH may refer the matter to the Office of Research\
-      \ Integrity to determine whether there is research misconduct while simultaneously taking enforcement\
-      \ actions including but not limited to disallowing costs, withholding future awards, wholly or in part\
-      \ suspending the grant, and possible termination."
+    quote: If the detection of AI is identified post award, NIH may refer the matter to the Office of
+      Research Integrity to determine whether there is research misconduct while simultaneously taking enforcement
+      actions including but not limited to disallowing costs, withholding future awards, wholly or in
+      part suspending the grant, and possible termination.
     quote_provenance: browser_dom
     evidence_role: supports
+  - source: peer-review-integrity
+    quote: 'If the NIH determines that a situation involves a breach of integrity, including confidentiality
+      or security, in the NIH peer review process, the NIH in coordination with other offices may take
+      actions including, but not limited to:'
+    quote_provenance: browser_dom
 - axis: reviewer_use
   permission: prohibited
   disclosure: required
   disclosure_location:
   - unspecified
   rationale: confidentiality
-  conditions: Applies to peer review of grant applications and R&D contract proposals, and to members of
-    NIH advisory councils and boards. Reviewers may not use generative AI to analyse or write critiques,
-    and may not upload application, proposal or critique content to online generative AI tools. Technologies
-    used for accessibility needs may be granted an exception; the reviewer must tell the Designated Federal
-    Officer or another designated NIH official before use. This duty to disclose applies only to such
-    accessibility technologies, and the disclosure goes to that official.
+  conditions: Reviewers and advisory council and board members may not use generative AI to analyse grant
+    applications or R&D proposals or write critiques. Never share content or original ideas from applications,
+    proposals or critiques with online generative tools. Confidentiality certification is mandatory. The
+    notification requirement concerns a potential accessibility exception only. Inform the designated
+    NIH official before using the technology.
   evidence:
   - source: peer-review-ai
     quote: the NIH prohibits NIH scientific peer reviewers from using natural language processors, large
-      language models, or other generative Artificial Intelligence (AI) technologies for analyzing and formulating
-      peer review critiques for grant applications and R&D contract proposals.
+      language models, or other generative Artificial Intelligence (AI) technologies for analyzing and
+      formulating peer review critiques for grant applications and R&D contract proposals.
     quote_provenance: browser_dom
   - source: peer-review-ai
     quote: Reviewers should be aware that uploading or sharing content or original concepts from an NIH
-      grant application, contract proposal, or critique to online generative AI tools violates the NIH peer
-      review confidentiality and integrity requirements.
+      grant application, contract proposal, or critique to online generative AI tools violates the NIH
+      peer review confidentiality and integrity requirements.
     quote_provenance: browser_dom
   - source: peer-review-ai
     quote: NIH will also extend this policy to members of NIH National Advisory Councils and Boards
     quote_provenance: browser_dom
   - source: peer-review-ai
-    quote: Computer technologies that are used for accessibility needs may be granted an exception to this
-      policy.
+    quote: Computer technologies that are used for accessibility needs may be granted an exception to
+      this policy.
     quote_provenance: browser_dom
   - source: peer-review-ai
-    quote: NIH Peer Reviewers must communicate the technology being used with their Designated Federal Officer
-      in charge of the review meeting or other designated NIH official prior to use.
+    quote: NIH Peer Reviewers must communicate the technology being used with their Designated Federal
+      Officer in charge of the review meeting or other designated NIH official prior to use.
     quote_provenance: browser_dom
+  - source: peer-review-ai
+    quote: As part of the standard pre-meeting certifications, all NIH Peer Reviewers will be required
+      to sign and submit a modified Security, Confidentiality and Nondisclosure Agreement
+    quote_provenance: browser_dom
+  - source: peer-review-ai
+    quote: including the prohibition on uploading or sharing content or original concepts from an NIH
+      grant application, R&D contract proposal, or critique to online generative AI tools.
+    quote_provenance: browser_dom
+  permission_label: Evaluation and critiques prohibited
+  disclosure_label: Notify before accessibility use only
+  location_note: Designated Federal Officer or other designated NIH official before use
+- axis: research_process_ai
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: confidentiality
+  conditions: This entry is limited to NIH controlled-access human genomic data. Do not send them to public
+    generative AI tools. Development requires NIH-approved use. Models and parameters are data derivatives.
+    Under the notice, sharing is restricted to collaborators who are also approved users. Do not retain
+    the model or parameters after project closeout.
+  evidence:
+  - source: controlled-data
+    quote: The GDS Policy and the Genomic Data User Code of Conduct state that sharing controlled-access
+      data with public generative AI tools (e.g., third party tools) via prompts or other user interfaces
+      is in violation of the provision on Non-Transferability, and by extension, the DUC.
+    quote_provenance: raw_bytes
+  - source: controlled-data
+    quote: Additionally, NIH considers generative AI models, including model parameters, developed by
+      Approved Users of controlled-access data to constitute Data Derivatives as defined in the DUC
+    quote_provenance: raw_bytes
+  - source: controlled-data
+    quote: Approved Users of controlled-access data may continue to develop generative AI models using
+      the controlled-access data so long as the use is approved by NIH
+    quote_provenance: raw_bytes
+  - source: controlled-data
+    quote: (1) may not share the model, including model parameters, except with collaborators who are
+      also Approved Users and (2) may not retain the generative AI model, including model parameters,
+      upon closeout of the project
+    quote_provenance: raw_bytes
+  permission_label: Controlled-access data only
 coherence: []

@@ -1,0 +1,19 @@
+{
+  "entity": "acs",
+  "source": "summarisation-licence",
+  "url": "https://solutions.acs.org/data-as-a-service-offerings/",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "bdb523f251e8b8f481d0493d834a3de3ee9c74ba70d6878d2adc76394a6be6ca",
+  "bytes": 244,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "bdb523f251e8b8f481d0493d834a3de3ee9c74ba70d6878d2adc76394a6be6ca"
+    }
+  ]
+}

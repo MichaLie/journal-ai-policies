@@ -18,6 +18,39 @@ def policy(axis, permission, disclosure="required", where=("acknowledgements",))
             "disclosure_location": list(where)}
 
 
+class RecordSourceTests(unittest.TestCase):
+    def test_freshness_uses_oldest_actual_check_across_sources(self):
+        archive = {"fetch_method": "archive", "last_verified": "2026-10-15",
+                   "last_live_verified": "2026-12-31"}
+        self.assertEqual(build.entity_last_verified({"sources": [archive]}), "2026-12-31")
+        self.assertEqual(build.entity_last_verified(
+            {"sources": [archive, {"last_verified": "2026-12-02"}]}), "2026-12-02")
+
+    def test_distinguish_journal_and_general_instructions_on_same_domain(self):
+        page = {"url": "https://journals.plos.org/", "role": "policy"}
+        journal = build.source_label(dict(page, id="staff-editors", authoritative=True))
+        general = build.source_label(dict(page, id="publishing-ethics"))
+        self.assertIn("Box 1", journal)
+        self.assertIn("FAQ", general)
+
+    def test_historical_source_label_links_to_its_own_edition(self):
+        source = {"url": "https://archive.example.org/edition", "status": "superseded",
+                  "fetch_method": "archive", "live_url": "https://example.org/live",
+                  "label": "Earlier instructions", "last_verified": "2026-07-01"}
+        html = build.src_li(source, False)
+        self.assertIn("example.org · Earlier instructions</a>", html)
+        self.assertLess(html.index('href="' + source["url"]), html.index('href="' + source["live_url"]))
+        self.assertIn("current page</a>", html)
+
+    def test_conditional_labels_and_alternative_locations_are_visible(self):
+        rule = policy("writing_drafting", "prohibited", where=["methods", "other_relevant_section"])
+        rule.update(permission_label="First drafts prohibited", disclosure_label="Declare exceptions",
+                    location_note="Methods or another relevant section")
+        html = build.verdict_badges(rule)
+        for field in ("permission_label", "disclosure_label", "location_note"):
+            self.assertIn(rule[field], html)
+
+
 class WhereItGoesTests(unittest.TestCase):
     def test_prohibiting_organisation_is_not_a_place_to_declare(self):
         entities = [{"name": "Allows", "type": "publisher", "policies": [policy("writing_drafting", "permitted")]},
@@ -50,7 +83,8 @@ class OpeningCountsTests(unittest.TestCase):
     def test_denominator_is_assessed_publishers_only(self):
         text = build.opening_counts(self.base())
         self.assertIn("Of the 2 publishers and journals assessed here on manuscript writing", text)
-        self.assertIn("2 allow it under conditions", text)
+        self.assertIn("2 allow some use", text)
+        self.assertIn("Of the 2 allowing some use, 2 require a declaration", text)
 
     def test_no_ban_claim_only_without_a_prohibited_cell(self):
         self.assertIn("none imposes a blanket ban", build.opening_counts(self.base()))
@@ -61,7 +95,15 @@ class OpeningCountsTests(unittest.TestCase):
         text = build.opening_counts(ents)
         self.assertNotIn("none imposes", text)
         self.assertIn("Of the 3 publishers and journals assessed here on manuscript writing, "
-                      "1 ban AI-assisted drafting", text)
+                      "1 prohibits AI-assisted first drafts", text)
+
+    def test_unassessed_drafting_does_not_imply_no_ban(self):
+        self.assertEqual(build.opening_counts([]), "Manuscript writing has yet to be assessed.")
+
+    def test_disclosure_count_excludes_prohibitions_and_exemptions(self):
+        ents = self.base()
+        ents[0]["policies"][0]["disclosure"] = "not_required"
+        self.assertIn("Of the 2 allowing some use, 1 requires a declaration", build.opening_counts(ents))
 
 
 class FirstSentenceTests(unittest.TestCase):
@@ -221,14 +263,49 @@ class RenderedPageTests(unittest.TestCase):
             self.assertNotIn(phrase.lower(), self.page.lower())
         self.assertIn("nothing here is written by hand", self.page)
 
-    def test_lookup_sits_under_the_header_and_is_hidden_without_js(self):
-        self.assertRegex(self.page, r'</header>\n<form class="lookup" data-lookup hidden role="search"')
-        self.assertIn('<label class="vh" for="q-top">', self.page)
-        self.assertIn('placeholder="Jump to a journal, publisher or funder&hellip;"', self.page)
-        self.assertLess(self.page.index('data-lookup'), self.page.index('<nav class="toc"'))
-        # It reuses the records filter: the script hands its query to q-records.
-        self.assertIn("querySelector('[data-lookup]')", build.JS)
-        self.assertIn("getElementById('q-records')", build.JS)
+    def test_one_lookup_keeps_the_search_in_place(self):
+        import reader
+        self.assertIn('<form class="lookup" data-lookup hidden role="search"', self.page)
+        self.assertIn('<label for="q-top">', self.page)
+        self.assertEqual(self.page.count('id="q-top"'), 1)
+        self.assertIn("querySelector('[data-lookup]')", reader.JS)
+        self.assertNotIn("handoff()", build.JS)
+        self.assertNotIn("scrollIntoView", reader.JS)
+        self.assertIn("e.isComposing", reader.JS)
+        self.assertIn("popstate", reader.JS)
+        for key in ("activity", "population", "org-list", "changes", "records"):
+            self.assertIn(f'id="{key}"', self.page)
+        self.assertLess(self.page.index("data-lookup"), self.page.index('id="changes"'))
+
+    def test_directory_keeps_conditions_and_distinct_unknown_states(self):
+        self.assertNotIn("declared in unspecified", self.page)
+        self.assertIn("no specific location recorded", self.page)
+        self.assertIn("another location unspecified", self.page)
+        self.assertNotIn("nothing to declare", self.page)
+        self.assertNotIn("you probably need to write nothing", self.page)
+        self.assertNotIn('class="more" aria-hidden', self.page)
+        for e in self.entities:
+            for rule in e["policies"]:
+                if rule.get("conditions"):
+                    text = build.esc(rule["conditions"])
+                    self.assertIn(f'>{text}</td>', self.page, e["id"])
+                if rule.get("evidence"):
+                    self.assertIn(f'id="evidence-{e["id"]}-{rule["axis"]}"', self.page)
+        self.assertIn('data-conflict="true"', self.page)
+        self.assertIn('data-permission="not_addressed"', self.page)
+        self.assertIn('data-disclosure="not_required"', self.page)
+        self.assertIn('data-disclosure="not_addressed"', self.page)
+
+    def test_dated_changes_link_to_real_sources(self):
+        import reader
+        lookup = {(e["id"], s["id"]) for e in self.entities for s in e["sources"]}
+        log = reader.load_changes(self.entities)
+        for item in log["items"]:
+            self.assertTrue(item["url"].startswith("https://"))
+            for key in ("source", "other_source"):
+                if key in item:
+                    self.assertIn((item["entity"], item[key]), lookup)
+        self.assertIn('data-upcoming="true"', self.page)
 
     def test_copy_buttons_are_progressive_enhancement(self):
         n_tmpl = self.page.count('<blockquote class="tmpl-text">')

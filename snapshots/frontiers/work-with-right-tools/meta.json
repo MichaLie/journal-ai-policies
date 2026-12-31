@@ -1,0 +1,19 @@
+{
+  "entity": "frontiers",
+  "source": "work-with-right-tools",
+  "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/work-with-right-tools",
+  "final_url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/work-with-right-tools",
+  "http_status": "200",
+  "fetched": "2026-12-31",
+  "sha256": "60bd73824c30791b7cf6b9e8ed6305e94cf93e916896e626af7d8974fbeb3e3b",
+  "text_sha256": "9632ef5d123761f97e84c41e3ae9912293c3a520e3f14502fb962e842a875254",
+  "bytes": 187146,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": "60bd73824c30791b7cf6b9e8ed6305e94cf93e916896e626af7d8974fbeb3e3b",
+      "text_sha256": "9632ef5d123761f97e84c41e3ae9912293c3a520e3f14502fb962e842a875254"
+    }
+  ]
+}

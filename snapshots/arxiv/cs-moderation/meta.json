@@ -1,0 +1,19 @@
+{
+  "entity": "arxiv",
+  "source": "cs-moderation",
+  "url": "https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-position-papers-in-arxiv-cs-category/",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "984c214a055b308f9402581b8496f8dfe46a6d874c4130281c6eebafd2cdae25",
+  "bytes": 474,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "984c214a055b308f9402581b8496f8dfe46a6d874c4130281c6eebafd2cdae25"
+    }
+  ]
+}

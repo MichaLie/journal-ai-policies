@@ -4,11 +4,11 @@
   "url": "https://www.wiley.com/publishing/article/ai-guidelines",
   "final_url": "https://www.wiley.com/publishing/article/ai-guidelines",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "4186e20f9e47a89a62863a01a117897639f6c7d142880f642a39114114beefc3",
-  "text_sha256": "4d54ac1ab8c64738ffb4d716115caa2f427dc8965b27f9ca3c4c6d27a1971c44",
-  "bytes": 647110,
-  "adjudicated_sha256": "e2b0e8794377ff4f2ed7766f0b00ba689752238f7d1abe97c143491dbc26228d",
+  "fetched": "2026-12-31",
+  "sha256": "de741730b770216a6f59b1293a78dbfb8bb4554b79900fe59f95fe4cc2cd4b37",
+  "text_sha256": "5f0bdc2ba8184ccb0bde54de3a1f81bcb27e1cc7ac1ce74b3f99a7c1ab341052",
+  "bytes": 658751,
+  "adjudicated_sha256": "4d54ac1ab8c64738ffb4d716115caa2f427dc8965b27f9ca3c4c6d27a1971c44",
   "history": [
     {
       "fetched": "2026-08-21",
@@ -34,6 +34,11 @@
       "fetched": "2026-12-02",
       "sha256": "4186e20f9e47a89a62863a01a117897639f6c7d142880f642a39114114beefc3",
       "text_sha256": "4d54ac1ab8c64738ffb4d716115caa2f427dc8965b27f9ca3c4c6d27a1971c44"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": "de741730b770216a6f59b1293a78dbfb8bb4554b79900fe59f95fe4cc2cd4b37",
+      "text_sha256": "5f0bdc2ba8184ccb0bde54de3a1f81bcb27e1cc7ac1ce74b3f99a7c1ab341052"
     }
   ]
 }

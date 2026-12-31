@@ -4,11 +4,11 @@
   "url": "https://royalsociety.org/journals/ethics-policies/artificial-intelligence/",
   "final_url": "https://royalsociety.org/journals/ethics-policies/artificial-intelligence/",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "1a61d5c6fad2bb1457a117a83cc434ff4c7bd52d82874cc0c86515f3714fd201",
+  "fetched": "2026-12-31",
+  "sha256": "1f799a630dcbf5e59824b720a004158899245706dde94d9f292c213535efea43",
   "text_sha256": "74efd8b9626bae768df7d4d521b10c1124ccc2640aa5ac6ae73adebad9a62ebc",
-  "bytes": 110330,
-  "adjudicated_sha256": null,
+  "bytes": 110400,
+  "adjudicated_sha256": "74efd8b9626bae768df7d4d521b10c1124ccc2640aa5ac6ae73adebad9a62ebc",
   "history": [
     {
       "fetched": "2026-11-20",

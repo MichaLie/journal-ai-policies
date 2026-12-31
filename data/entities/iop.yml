@@ -11,8 +11,8 @@ notes: IOP Publishing's generative AI policy covers authors in IOP Publishing-ow
   partner journals listed on the page; other partner journals follow the partners' own ethical policies.
   Authors must not upload reviewer reports to GenAI tools or use them to generate responses to reviewers,
   though they may use them to improve the language of their responses; hiding prompts for GenAI tools
-  in a manuscript to manipulate peer review results in immediate rejection. Reviewers are pointed to separate
-  ethical policies for reviewers, which were not reviewed here. A separate text and data mining policy
+  in a manuscript to manipulate peer review results in immediate rejection. The reviewer entry follows
+  IOP’s separate ethical policies for reviewers. A separate text and data mining policy
   says that, unless a licence or separate written agreement permits it, access to the publications gives
   no right to build embeddings, vector databases, retrieval or RAG systems or agentic systems from them,
   and that access through APIs, MCP servers or connectors, automated agents or other machine-to-machine
@@ -26,8 +26,8 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-11-20'
-  content_sha256: c5db211526b86e53ca7e5399f59b457de6dd37c15ce17b7f71dd85a6ba4f0c80
+  last_verified: '2026-12-31'
+  content_sha256: 57cede9ae7df0c5ce9d97a6066714c8a80e1daa9ebfb218aa9b9188d03917f1b
 - id: tdm-ai
   url: https://ioppublishing.org/legal/textanddataminingpolicy/
   role: policy
@@ -36,9 +36,21 @@ sources:
   authoritative: false
   fetch_method: http
   date_source: stated
-  last_verified: '2026-11-20'
-  content_sha256: 87a9a79c8f99098a20787ae778539a7e146a85d14a9ae56220475f85b774dd61
+  last_verified: '2026-12-31'
+  content_sha256: c1a0291a2939781de2beb02aa648c4989fe5a0d6b349f765f4408b3e8b884a3c
   stated_date: 2026-07
+- id: reviewer-guidance
+  url: https://publishingsupport.iopscience.iop.org/ethics-for-reviewers/
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: IOP reviewer guidance, acceptable and unacceptable uses of generative AI.
+  label: Ethical policies for reviewers
 policies:
 - axis: research_process_ai
   permission: permitted_with_conditions
@@ -90,11 +102,11 @@ policies:
   permission: permitted_with_conditions
   disclosure: encouraged
   disclosure_location:
-  - unspecified
+  - supplement
   rationale: reproducibility
-  conditions: Encouraged, and may be required in fields where AI is central to the research method. Prompts,
-    logs, settings, outputs and validation materials go in supplementary data where needed for transparency,
-    reproducibility and assessment.
+  conditions: IOP encourages supplying relevant prompts, logs, settings, outputs and validation records
+    as supplementary data. Where AI is central to the research method, this can be required to support
+    transparency, reproducibility and assessment.
   evidence:
   - source: ai-policy
     quote: Authors are encouraged, and may be required in fields where AI is central to the research method,
@@ -102,19 +114,15 @@ policies:
       data where this is necessary to support transparency, reproducibility and assessment of the work.
     quote_provenance: raw_bytes
 - axis: content_licensing
-  permission: prohibited
+  permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: licensing
-  conditions: Users must not train, fine-tune or improve AI models on the publications. The listed exception
-    is use strictly necessary for permitted non-commercial research, private study, scholarship, teaching
-    or educational purposes and authorised by applicable licence terms. Developing, training or improving
-    commercial AI products or services needs express written agreement from IOP Publishing. AI and text
-    and data mining of subscription content is permitted only for non-commercial research, study, scholarship,
-    teaching and educational purposes; commercial use needs written agreement from IOP Publishing. Gold
-    open access content follows its Creative Commons licence; CC BY content may be used for commercial
-    and non-commercial AI and text and data mining under the licence terms. The page does not address
-    author consent.
+  conditions: Training, pre-training, fine-tuning, adapting, evaluating, benchmarking and improving models
+    are restricted. The exception covers only uses strictly necessary for permitted non-commercial research,
+    study, scholarship or education and authorised by the applicable licence. Commercial model development
+    needs express written agreement. For gold open access follow the article’s licence, including any
+    CC BY permissions. The terms describe no general author consent procedure.
   evidence:
   - source: tdm-ai
     quote: AI and/or T&DM of subscription content is permitted only for non-commercial scientific research,
@@ -329,12 +337,10 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: 'Trigger and consequence: stated in the AI section. References to non-existent sources are
-    treated as strong evidence of irresponsible AI use. Found during submission, they usually lead to rejection
-    and possibly further sanctions; found after publication, IOP Publishing may retract the paper. Hidden
-    prompts for GenAI tools in a manuscript lead to immediate rejection. Author contact: not stated in
-    the AI section. Under the page''s general ethics procedure, possible breaches go to the Research Integrity
-    Team, which contacts the accused individuals for comment before acting. Appeal route: not stated.'
+  conditions: Invented references usually lead to rejection at submission, possibly further sanctions,
+    or potential retraction after publication. This provision excludes typos and mix-ups involving real
+    sources. Hidden AI prompts in a manuscript trigger immediate rejection. The general ethics process
+    provides for comment from those accused. The AI section gives no separate appeal.
   evidence:
   - source: ai-policy
     quote: We consider the presence of references to non-existent sources to be strong evidence of irresponsible
@@ -360,6 +366,10 @@ policies:
     quote: reach out to the accused individuals in every instance, to provide them with the opportunity
       to comment on the matter before committing to a particular course of action.
     quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Administrative mistakes where references to two existing papers have been mixed-up, or where
+      there is a typo in a reference to an existing paper, are not covered by this policy.
+    quote_provenance: raw_bytes
 - axis: detection_screening
   permission: permitted
   disclosure: not_addressed
@@ -376,4 +386,36 @@ policies:
   - source: ai-policy
     quote: IOP Publishing routinely screens submissions for originality via iThenticate
     quote_provenance: raw_bytes
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - unspecified
+  rationale: confidentiality
+  conditions: Improve the language of your own report or translate a completed review from your first
+    language into English. Disclose either use. Do not input manuscripts, supplements or associated communications,
+    delegate scientific assessment, generate references or draft review text beyond language refinement.
+    You remain responsible for accuracy and originality.
+  evidence:
+  - source: reviewer-guidance
+    quote: Reviewers may use GenAI tools only to assist with improving the written quality of their peer
+      review reports.
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: Translating a completed review from the reviewer’s first language into English Reviewers should
+      disclose any use of GenAI tools for language editing and translation.
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: Reviewers (including co-reviewers) remain fully responsible for the contents of their reviews
+      and for ensuring their accuracy, integrity, and originality.
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: 'Reviewers must not: Input any part of a manuscript under review, including text, figures,
+      tables, supplementary files, or associated communications, to GenAI tools'
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: Use Gen AI tools to analyse, summarise, interpret, or evaluate the manuscript or its scientific
+      content Use GenAI tools to generate references or citations Use GenAI tools to write any portion
+      of the review report beyond language refinement
+    quote_provenance: browser_dom
 coherence: []

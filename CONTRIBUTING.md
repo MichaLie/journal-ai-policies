@@ -5,12 +5,13 @@ Corrections are welcome, especially from people who work for the organisations r
 
 ## Reporting a wrong or outdated record
 
-Open an issue using the "Correction" template and include:
+Use the [correction form](https://github.com/MichaLie/journal-ai-policies/issues/new?template=correction.md)
+and include the following details.
 
-- the organisation id (the file name in `data/entities/`, for example `wiley`);
-- the activity (for example `reviewer_use`) or the field you think is wrong;
-- the URL of the page that states the current policy;
-- the exact sentence on that page that supports the correction.
+- The organisation and activity, or a link copied from the comparison with both selected.
+- The current wording and the correction you propose.
+- The official page URL and the exact passage supporting the correction.
+- Any stated date and limits on who or what the instruction covers.
 
 A correction is made only from the organisation's own published text. Emails or private statements
 cannot be quoted, so they cannot change a record, although they are useful pointers.
@@ -22,5 +23,8 @@ cannot be recorded.
 
 ## Editing records yourself
 
-Read `CLAUDE.md` (the project's hard rules) and `schema/coding-conventions.md` first. Quotes must be
-copied byte for byte from the stored source text, and `python3 tools/validate.py` must pass.
+Read the [project rules](CLAUDE.md) and [coding conventions](schema/coding-conventions.md).
+Keep quotations verbatim and preserve the source’s audience, exceptions and check date.
+Include the stored text and its metadata for new evidence. Leave maintainer sign-off fields
+unchanged. Follow the [build instructions](README.md#reproduce-the-site) and include the rebuilt
+site and JSON with your change.

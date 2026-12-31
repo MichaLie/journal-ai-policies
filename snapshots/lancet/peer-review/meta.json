@@ -1,0 +1,19 @@
+{
+  "entity": "lancet",
+  "source": "peer-review",
+  "url": "https://www.thelancet.com/peer-review",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "08a9091b2abc43d14caa36dd0a918efcf49bd144404844c8fd8b9a0c5a725fee",
+  "bytes": 402,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "08a9091b2abc43d14caa36dd0a918efcf49bd144404844c8fd8b9a0c5a725fee"
+    }
+  ]
+}

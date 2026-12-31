@@ -7,10 +7,10 @@ policy_owner: springer-nature
 delegates_to_journal: false
 policy_architecture: risk_tiered
 homepage: https://www.nature.com
-notes: 'The Nature Portfolio page sets one risk framework for authors, reviewers and editors: green uses
-  are permitted, amber uses call for caution and red uses are not permitted. Separate Springer Nature
-  pages for manuscript preparation, research practice, peer review and editors add task examples and declaration
-  wording.'
+notes: The Nature Portfolio policy was checked on 31 December 2026. Its green, amber and red guidance
+  covers authors, reviewers and editors. The separate Springer Nature role pages were last verified on
+  2 December. The September announcement was last verified on 20 November. Their original pages could
+  not be rechecked on 31 December.
 sources:
 - id: nature-portfolio-ai
   url: https://www.nature.com/nature-portfolio/editorial-policies/ai
@@ -21,7 +21,7 @@ sources:
   fetch_method: browser
   date_source: none
   stated_date: null
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   note: Copied from the live page in a browser on 2 December 2026 (page heading and full AI-policy text;
     the page has no collapsed sections), because nature.com blocks automated downloads. The page was reworded
@@ -167,15 +167,13 @@ policies:
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - main_manuscript
   rationale: confidentiality
-  conditions: Nature Portfolio journals occasionally use Springer Nature-developed or approved tools for accessory
-    content, which the author and/or editor always edits and fact-checks. In the editorial process AI
-    is used only to summarise, retrieve or highlight information; editors make all decisions. Editors
-    should not upload manuscripts into public or open AI tools. Per-article declaration applies to substantive
-    use beyond the listed tasks. The same risk framework applies to editors, who remain accountable for
-    editorial decisions and oversight. The source lists the kinds of accessory content but does not name
-    the tools or describe how they work.
+  conditions: Nature Portfolio journals declare substantive AI use beyond the listed ancillary and editorial
+    tasks on the affected article. Authors or editors edit and check accessory content. Editorial tools
+    may summarise, retrieve or highlight information. Editors make the decisions. The separate Springer
+    Nature editor guidance, last checked on 2 December 2026, warns against uploading manuscripts to open
+    or public tools.
   evidence:
   - source: nature-portfolio-ai
     quote: Nature Portfolio journals occasionally use artificial intelligence tools developed or approved
@@ -207,8 +205,8 @@ policies:
       data must not be shared with unsecured or public AI systems.
     quote_provenance: browser_dom
   - source: nature-portfolio-ai
-    quote: 'The same framework applies across all roles: authors; for AI use in research practice and manuscript
-      preparation, reviewers and editors.'
+    quote: 'The same framework applies across all roles: authors; for AI use in research practice and
+      manuscript preparation, reviewers and editors.'
     quote_provenance: browser_dom
   - source: nature-portfolio-ai
     quote: Remain accountable for editorial decisions and oversight

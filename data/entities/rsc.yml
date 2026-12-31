@@ -11,7 +11,8 @@ notes: 'The RSC sets out its AI rules for authors in three sections of its autho
   authorship, disclosure and transparency, and image creation and editing. AI tools cannot be listed as
   an author, and the RSC follows the COPE position statement on AI and authorship. Any generative AI use
   in preparing the manuscript must be declared in the cover letter at submission; AI-assisted copy editing
-  need not be declared.'
+  need not be declared. The society offers separate licences for training models on publications and databases.
+  The licensing page does not settle individual author consent.'
 sources:
 - id: ai-policy
   url: https://www.rsc.org/publishing/journals/processes-and-policies/author-responsibilities
@@ -21,10 +22,35 @@ sources:
   authoritative: true
   fetch_method: browser
   date_source: none
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (the three Artificial Intelligence sections
     only).
+- id: peer-review
+  url: https://www.rsc.org/publishing/journals/processes-and-policies/reviewer-responsibilities
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Reviewer duties for confidential material, independent assessment and disclosure.
+  label: Reviewer responsibilities
+- id: licences
+  url: https://www.rsc.org/publishing/product-information/product-catalogue/text-and-data-mining
+  role: information
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: RSC text and data mining and AI licences. Availability alone establishes no terms for individual
+    authors.
+  label: Licensing for AI and text mining
 policies:
 - axis: language_refinement
   permission: permitted
@@ -176,14 +202,12 @@ policies:
   - figure_caption
   - acknowledgements
   rationale: accountability
-  conditions: Declare use at submission in the cover letter. A Methods statement should describe how the
-    tool was used, including prompts; without a Methods section, all details go in the Acknowledgements.
-    Graphics made with AI for illustrative or aesthetic purposes also need a brief description in the
-    figure caption and the tool name and model or version in the Acknowledgements. The tool should be
-    trained on licensed datasets and the output must be cleared for commercial reuse. Authors are fully
-    responsible for the output and should check its accuracy. AI-generated images of identifiable people
-    are not acceptable. A replacement image without people or with non-identifiable people should be
-    used. The RSC states that it set out its AI policies to ensure openness and clarity for its community.
+  conditions: Do not use AI to alter submitted images. The limited exception is AI forming part of research
+    design or methods. Describe that process in Experimental or Methods, giving use, name, version and
+    manufacturer. For illustrative graphics, explain use in the caption, clear commercial reuse and use
+    licensed training data. Avoid identifiable people. Declare use in the cover letter. Provide prompts
+    in Methods and name the tool and model or version in Acknowledgements. If there is no Methods section,
+    give full details in Acknowledgements. Verify all outputs.
   evidence:
   - source: ai-policy
     quote: If GenAI tools have been used when generating any part of the manuscript (for example when
@@ -204,12 +228,12 @@ policies:
       was created.
     quote_provenance: browser_dom
   - source: ai-policy
-    quote: Details of the AI tool such as the name and specific model or version should be included in the
-      Acknowledgements section.
+    quote: Details of the AI tool such as the name and specific model or version should be included in
+      the Acknowledgements section.
     quote_provenance: browser_dom
   - source: ai-policy
-    quote: Any AI tool used during image creation should be trained on licensed datasets and the output must
-      be cleared for commercial reuse.
+    quote: Any AI tool used during image creation should be trained on licensed datasets and the output
+      must be cleared for commercial reuse.
     quote_provenance: browser_dom
   - source: ai-policy
     quote: Images containing identifiable people which have been generated using any AI tool are not acceptable.
@@ -221,10 +245,23 @@ policies:
     quote: A replacement image without people or with non-identifiable people should be used.
     quote_provenance: browser_dom
   - source: ai-policy
-    quote: To ensure openness and clarity for our community, we have set out artificial intelligence
-      policies guided by the principles shared by STM and the Committee on Publication Ethics (COPE) in
-      their position statement.
+    quote: To ensure openness and clarity for our community, we have set out artificial intelligence policies
+      guided by the principles shared by STM and the Committee on Publication Ethics (COPE) in their position
+      statement.
     quote_provenance: browser_dom
+  - source: ai-policy
+    quote: GenAI or AI-assisted tools must not be used to alter images in submitted manuscripts.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: The only exception is where AI tools form part of the research design or methods, for example,
+      AI-assisted imaging used to generate or interpret research data.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: In these cases, authors must describe the process clearly in the Experimental/Materials and
+      Methods section, including how the tool was used, its name, version, and manufacturer.
+    quote_provenance: browser_dom
+  location_note: Cover letter, Methods and Acknowledgements. If Methods is absent, give full details in
+    Acknowledgements. Add the caption for illustrations.
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
@@ -233,13 +270,12 @@ policies:
   - methods
   - acknowledgements
   rationale: accountability
-  conditions: Declare use at submission in the cover letter, describe it in the Methods with prompts,
-    and name the tool and model or version in the Acknowledgements. Without a Methods section, all
-    details go in the Acknowledgements. Authors are fully responsible for AI-produced content. AI tools
-    must not be used to alter images in submitted manuscripts, including adding, removing, moving or
-    obscuring features within an image or figure. Basic brightness, contrast or colour balance
-    adjustments are acceptable if they do not hide or remove original information. The RSC states that
-    it set out its AI policies to ensure openness and clarity for its community.
+  conditions: Do not use AI to alter submitted images. The limited exception is AI forming part of research
+    design or methods. Describe that process in Experimental or Methods, giving use, name, version and
+    manufacturer. Do not add, remove, move or obscure features. Ordinary brightness, contrast or colour
+    changes must preserve all original information. Declare use in the cover letter. Provide prompts in
+    Methods and name the tool and model or version in Acknowledgements. If there is no Methods section,
+    give full details in Acknowledgements. Verify all outputs.
   evidence:
   - source: ai-policy
     quote: If GenAI tools have been used when generating any part of the manuscript (for example when
@@ -251,16 +287,16 @@ policies:
       outlining how the tool was used, including prompts.
     quote_provenance: browser_dom
   - source: ai-policy
-    quote: Details of the AI tool such as the name and specific model or version (e.g., GPT-4 or Claude 3.5
-      Sonnet) should be included in the Acknowledgements section.
+    quote: Details of the AI tool such as the name and specific model or version (e.g., GPT-4 or Claude
+      3.5 Sonnet) should be included in the Acknowledgements section.
     quote_provenance: browser_dom
   - source: ai-policy
     quote: Authors are fully responsible and accountable for the content of their article, including any
       parts produced by an AI tool.
     quote_provenance: browser_dom
   - source: ai-policy
-    quote: GenAI or AI-assisted tools must not be used to alter images in submitted manuscripts. This includes
-      adding, removing, moving, or obscuring features within an image or figure.
+    quote: GenAI or AI-assisted tools must not be used to alter images in submitted manuscripts. This
+      includes adding, removing, moving, or obscuring features within an image or figure.
     quote_provenance: browser_dom
   - source: ai-policy
     quote: Basic adjustments such as brightness, contrast or colour balance are acceptable, provided they
@@ -271,10 +307,20 @@ policies:
       the Acknowledgements section.
     quote_provenance: browser_dom
   - source: ai-policy
-    quote: To ensure openness and clarity for our community, we have set out artificial intelligence
-      policies guided by the principles shared by STM and the Committee on Publication Ethics (COPE) in
-      their position statement.
+    quote: To ensure openness and clarity for our community, we have set out artificial intelligence policies
+      guided by the principles shared by STM and the Committee on Publication Ethics (COPE) in their position
+      statement.
     quote_provenance: browser_dom
+  - source: ai-policy
+    quote: The only exception is where AI tools form part of the research design or methods, for example,
+      AI-assisted imaging used to generate or interpret research data.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: In these cases, authors must describe the process clearly in the Experimental/Materials and
+      Methods section, including how the tool was used, its name, version, and manufacturer.
+    quote_provenance: browser_dom
+  location_note: Cover letter, Methods and Acknowledgements. If Methods is absent, give full details in
+    Acknowledgements.
 - axis: code_presentation
   permission: permitted_with_conditions
   disclosure: required
@@ -433,17 +479,17 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: Stated in the AI sections are a trigger, contact with the author and a consequence. If undisclosed
-    AI use is suspected, the RSC may contact the author for further information. If concerns are not
-    addressed satisfactorily, the manuscript may be withdrawn, rejected or retracted. The AI sections state
-    no threshold for suspicion and no route of appeal.
+  conditions: If undisclosed AI use is suspected, the RSC may contact authors. Unresolved concerns may
+    lead to withdrawal, rejection or retraction. General journal appeals procedures do not establish an
+    AI-specific right of appeal.
   evidence:
   - source: ai-policy
     quote: If AI usage is suspected and not disclosed, the RSC reserves the right to contact the author
       for further information.
     quote_provenance: browser_dom
   - source: ai-policy
-    quote: If concerns are not addressed satisfactorily, the manuscript may be withdrawn, rejected or retracted.
+    quote: If concerns are not addressed satisfactorily, the manuscript may be withdrawn, rejected or
+      retracted.
     quote_provenance: browser_dom
 - axis: audit_trail
   permission: permitted_with_conditions
@@ -476,5 +522,33 @@ policies:
   - source: ai-policy
     quote: Where requested, authors may need to provide original, unaltered images or raw composites for
       editorial review.
+    quote_provenance: browser_dom
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - review_report
+  rationale: confidentiality
+  conditions: Do not submit manuscripts, supplements or related material to generative tools or use AI
+    to generate a report. Copyediting and language help require a system that neither saves inputs nor
+    trains on them. In confidential comments to the editor, disclose the purpose and confirm the safeguards.
+  evidence:
+  - source: peer-review
+    quote: Not to submit any manuscript, supplementary information or related materials, to any Large
+      Language Models (LLMs) or Generative Artificial Intelligence (GenAI) chatbots, such as ChatGPT as
+      this may violate the authors’ confidentiality and proprietary rights and may breach data privacy
+      rights.
+    quote_provenance: browser_dom
+  - source: peer-review
+    quote: Not to use an AI tool to generate the content of a peer review report.
+    quote_provenance: browser_dom
+  - source: peer-review
+    quote: To use an AI tool solely for the purposes of copy editing or improving the quality of the language
+      in a peer review report only if the system does not save or use inputs to train the model.
+    quote_provenance: browser_dom
+  - source: peer-review
+    quote: You must disclose this usage to the editor via the ‘Confidential Comments to the Editor’ box
+      on the reviewer report form and state the purpose of the usage, and that you have confirmed that
+      the system does not save or use your input to train the model.
     quote_provenance: browser_dom
 coherence: []

@@ -1,0 +1,9 @@
+Specifically, the author is responsible for checking the factual accuracy of any content created by the generative AI technology. This includes, but is not limited to, any quotes, citations or references.
+
+Authors must also check that any written or visual content produced by or edited using a generative AI technology is free from plagiarism.
+
+If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgements section of the manuscript and the methods section if applicable.
+
+This explanation must list the name, version, model, and source of the generative AI technology.
+
+We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.

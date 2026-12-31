@@ -4,10 +4,10 @@
   "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=5F6B9C9E6B66C75BE06397BE0A0A6C0B",
   "final_url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=5F6B9C9E6B66C75BE06397BE0A0A6C0B",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "d7cfa8363adac5bdfe217820ce3fec0c8885212afbca27650060fce1a6e245bd",
-  "text_sha256": "e25d8eb2092f4cf97b5122a6e8737976f0a35fb3289f855b655cd0f6d00f8d04",
-  "bytes": 80345,
+  "fetched": "2026-12-31",
+  "sha256": "8bbb3f8325afc8ee16851dacec126981f683f304d187d8a0f2d972063fc163a8",
+  "text_sha256": "17f1b1b1b1f9f1d29d7e10263cae9e5115e00bd42da8cd7b8162bcbe72570fd2",
+  "bytes": 81860,
   "adjudicated_sha256": null,
   "history": [
     {
@@ -19,6 +19,11 @@
       "fetched": "2026-12-02",
       "sha256": "d7cfa8363adac5bdfe217820ce3fec0c8885212afbca27650060fce1a6e245bd",
       "text_sha256": "e25d8eb2092f4cf97b5122a6e8737976f0a35fb3289f855b655cd0f6d00f8d04"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": "8bbb3f8325afc8ee16851dacec126981f683f304d187d8a0f2d972063fc163a8",
+      "text_sha256": "17f1b1b1b1f9f1d29d7e10263cae9e5115e00bd42da8cd7b8162bcbe72570fd2"
     }
   ]
 }

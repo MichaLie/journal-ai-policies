@@ -1,0 +1,1 @@
+Before peer review, each manuscript undergoes initial validation by the Research Integrity team, supported by AIRA (artificial intelligence review assistant). AIRA helps flag potential issues at scale, with all outputs checked through human validation.

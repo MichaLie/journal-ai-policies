@@ -93,28 +93,24 @@ archive is historical evidence, not a live freshness check: use its confirmed `l
 and record `last_live_verified` after actually reading it. Browser/manual sources use
 `last_verified`. The monitor requires a current-day live read for these sources.
 
-## What this does not have yet
+## Scope and maintenance
 
-- Broader journal-level coverage under publishers that delegate.
-- Funders beyond those recorded (for example NWO, SNSF, Canada's Tri-agency, Czech funders), further
-  preprint servers, and journal-level records under most publishers that delegate.
-- Further task-level coverage for newly added publishers; a source record does not imply every activity has been assessed.
-- Roughly half the possible organisation×axis cells. The rest render as `—`, which means
-  *not assessed*, never *silent*.
+- The collection has gaps in journal, funder, preprint and activity coverage. See the latest
+  dated review and source inventory in `reviews/` before describing the scope.
+- Record journal exceptions independently. Use `related` where readers need to see another
+  organisation’s instructions. A related record contributes no policy text to the first.
+- Keep dated notices in `schema/changes.yml`. State when a policy was revised only if the
+  source establishes it. Keep future announcements separate from current assessments.
+- Refresh the site and JSON with `python3 tools/build.py` and follow the README checks.
 
 ## Fetching notes
 
-A plain User-Agent gets 403 from Wiley, Springer Nature, science.org and COPE. Those sites
-block obviously-scripted clients, not automation as such; presenting normal browser headers
-recovered three sources previously recorded as permanently unreachable. Two still serve a
-challenge page **with HTTP 200** — a 3KB body that hashes and stores perfectly while
-containing no policy at all. That is why `fetch.py` stores a text hash and why quotes are
-re-checked: a 200 is not evidence of content.
+Check content even on an HTTP 200 response. A challenge page can have a valid body and hash.
+For PDFs the monitor hashes document bytes because text extraction varies across versions.
+Use the pypdf version pinned in the verification workflow. Read each source’s dates directly
+from its record and attempts.
 
-Several sources are PDFs. `fetch.py` extracts their text with pypdf (the first version decoded
-them as UTF-8 and committed raw bytes as "text", which broke the quote gate on 2026-09-01) and
-hashes the raw bytes for drift, because pypdf's extraction differs between versions. The five
-archive-checked sources carry the Wayback toolbar, whose capture count changes whenever anyone
-saves the page; `fetch.py` strips it before hashing. Their live pages were last re-read on
-2026-11-20. Sources marked `browser` hold a labelled browser DOM extract of the full AI section,
-captured with a SHA-256 check against the live page, because direct HTTP returns a challenge page.
+Browser extracts can cover selected sections. Manual HTML and PDF extracts should identify
+the original document, retrieval method and scope in the snapshot metadata. Preserve exact
+wording in `text.txt`. A historical capture may coexist with a newer version of the same
+source. Keep the two dates and links distinct.

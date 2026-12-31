@@ -6,12 +6,10 @@ platform: null
 policy_owner: erc
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
-notes: Covers reviewers of ERC grant proposals. Reviewers may use AI tools only to improve the language
-  of their reports or to search for general information, without sharing proposal content or personal
-  data, and may not use them to summarise proposals, assess their merit or draft evaluations. This entry
-  is based on the ERC press release of 24 March 2026; the full guidelines for panel members and remote
-  reviewers, and the ERC Scientific Council's position on AI use in proposal preparation, are linked from
-  it but were not reviewed here.
+notes: For proposal preparation, the Scientific Council mentions idea generation, searches, revision,
+  translation and summarising. Applicants retain full authorship responsibilities, including acknowledgements
+  and avoiding plagiarism. For evaluation, follow the March 2026 reviewer guidance. It distinguishes protected
+  support for the reviewer’s own ideas from delegated judgement.
 sources:
 - id: ai-guidance
   url: https://erc.europa.eu/news-events/news/erc-clarifies-limits-ai-use-grant-evaluation
@@ -22,27 +20,50 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2026-03-24'
-  last_verified: '2026-11-20'
-  content_sha256: dbe71e06f5065589cb0502244a1dd00297b7bef8ef61c8c6b6ab464c4959df12
+  last_verified: '2026-12-31'
+  content_sha256: 6cdbb8d5c330413f71efd5547730eed231001def5f0050a570646bbc6cd4a368
   note: ERC press release summarising the new guidelines on AI use in grant evaluation.
+  label: Review clarification
+- id: review-questions
+  url: https://erc.europa.eu/system/files/2026-03/Use-AI-grant-proposal-evaluation.pdf
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: stated
+  stated_date: '2026-03-23'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Guidelines for ERC panel members and remote reviewers, 23 March 2026.
+  label: Peer reviewers’ questions and answers
+- id: proposal-position
+  url: https://erc.europa.eu/news-events/news/current-position-erc-scientific-council-ai
+  role: statement
+  audience: authors
+  status: current
+  authoritative: true
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Scientific Council position on external help in grant proposal preparation. For evaluation, see
+    the later reviewer guidance.
+  label: Scientific Council position
 policies:
 - axis: reviewer_use
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: non_delegation
-  conditions: Applies to evaluation of grant proposals. The guidance rests on two principles, non-delegation
-    of the evaluation task and protection of confidentiality. Reviewers remain fully responsible for assessing
-    proposals and writing reviews. AI tools may not be used to summarise proposals, assess their scientific
-    merit or generate draft evaluations. Uploading any part of a proposal to external AI systems is prohibited,
-    because it would disclose sensitive information to third parties. Reviewers may use AI to improve the
-    language of their reports or to search for general information, provided no proposal content or personal
-    data is shared and no assessment is delegated. The press release does not address disclosure of AI
-    use.
+  conditions: Reviewers must read and assess proposals independently. Never replace reading with a summary,
+    ask AI to identify omissions or generate a first draft. Limited translation or language help and secure
+    expansion of your own points may be allowed if no proposal or personal information is disclosed to
+    third parties and no new judgement is added. Check all output.
   evidence:
   - source: ai-guidance
-    quote: The ERC Scientific Council has adopted new guidelines on the use of artificial intelligence in
-      the evaluation of grant proposals.
+    quote: The ERC Scientific Council has adopted new guidelines on the use of artificial intelligence
+      in the evaluation of grant proposals.
     quote_provenance: raw_bytes
   - source: ai-guidance
     quote: 'The guidance rests on two core principles: non-delegation of the evaluation task and strict
@@ -52,8 +73,8 @@ policies:
     quote: Reviewers remain fully responsible for assessing proposals and writing reviews.
     quote_provenance: raw_bytes
   - source: ai-guidance
-    quote: AI tools may not be used to summarise proposals, assess their scientific merit or generate draft
-      evaluations.
+    quote: AI tools may not be used to summarise proposals, assess their scientific merit or generate
+      draft evaluations.
     quote_provenance: raw_bytes
   - source: ai-guidance
     quote: Uploading proposals, or any part of them, to external AI systems is prohibited, as this would
@@ -65,5 +86,19 @@ policies:
   - source: ai-guidance
     quote: Reviewers may use AI tools to improve the language of their reports or to search for general
       information, provided no proposal content or personal data is shared and no assessment is delegated.
+    quote_provenance: raw_bytes
+  - source: review-questions
+    quote: 'You may use AI tools to polish your language or translate your review, provided that: a) you
+      do not disclose personal information to a third party (data protection) b) you do not disclose parts
+      of the proposal to the AI tool (confidentiality) and c) you do not ask the AI to generate arguments
+      for you (non-delegation).'
+    quote_provenance: raw_bytes
+  - source: review-questions
+    quote: If the AI tool is local and secure, this is acceptable, provided that the resulting text reflects
+      your original ideas and does not add new judgements or interpretations.
+    quote_provenance: raw_bytes
+  - source: review-questions
+    quote: Can I use an AI tool to generate a first draft of my review, which I then edit and finalise
+      myself? A7. No.
     quote_provenance: raw_bytes
 coherence: []

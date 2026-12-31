@@ -1,0 +1,3 @@
+Peer reviewers should not enter any part of the manuscript or abstract or the text of your peer review into a chatbot, language model, or similar tool as doing so would violate the journal’s confidentiality agreement with authors and reviewers.
+
+If a peer reviewer uses an AI tool as a resource for the review in a way that does not violate the journal’s confidentiality policy, the reviewer must provide the name of the model/tool and how it was used.

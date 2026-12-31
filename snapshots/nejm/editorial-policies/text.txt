@@ -8,3 +8,9 @@ Citation of AI-generated material as a primary source is not acceptable.
 NEJM Use of AI-Assisted Technologies
 AI tools are used selectively to support aspects of our editorial process. All content is reviewed by human editors who make all editorial decisions for what we publish.
 NEJM Group uses AI to help readers access and engage with medical evidence more effectively. Features such as the AI Companion help make complex journal articles more accessible, while content licensing ensures that the peer-reviewed evidence we publish is available in the tools clinicians and patients already use. In all cases, AI supports but never replaces clinical judgment.
+
+When submitting new and revised manuscripts, authors must describe and clearly indicate all modifications, selective digital adjustments, and electronic enhancements made to any digital images.
+
+No specific feature in an image has been enhanced, obscured, moved, removed, or introduced Any adjustments to brightness, color, or contrast have been made to an entire image and do not misrepresent any features of the original image
+
+No image has been duplicated within the manuscript or published elsewhere Original image metadata is available and can be provided to NEJM editors on request

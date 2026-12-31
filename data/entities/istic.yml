@@ -26,9 +26,10 @@ sources:
   fetch_method: http
   date_source: none
   stated_date: null
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-31'
   content_sha256: 5ef3b6926f45646a0507215351451e66fd7dee03a3c45a29e3dd1985e3d34787
   adjudicated_sha256: 5ef3b6926f45646a0507215351451e66fd7dee03a3c45a29e3dd1985e3d34787
+  note: The 31 December check corrected broken fi and fl glyphs against the rendered PDF. The underlying document is unchanged.
 - id: guideline-v2-zh
   url: https://www.lib.szu.edu.cn/sites/szulib/files/2025-06/%E5%AD%A6%E6%9C%AF%E5%87%BA%E7%89%88%E4%B8%ADAIGC%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E6%8C%87%E5%8D%972.0.pdf
   role: guidance
@@ -38,7 +39,7 @@ sources:
   fetch_method: http
   date_source: none
   stated_date: null
-  last_verified: '2026-10-15'
+  last_verified: '2026-12-31'
   content_sha256: bab8269736c404ae4136b0f631e8e77b5f50c9151a51896dd0f770b7ccbadcb4
   adjudicated_sha256: bab8269736c404ae4136b0f631e8e77b5f50c9151a51896dd0f770b7ccbadcb4
 policies:
@@ -116,7 +117,7 @@ policies:
     quote_provenance: raw_bytes
   - source: guideline-v3-en
     quote: Reviewers must ensure their feedback remains accurate, truthful, and impartial, and verify
-      that their comments fully and speci�ically re�lect their profession- al judgment.
+      that their comments fully and specifically reflect their profession- al judgment.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
     quote: Without explicit permission, reviewers must not upload full manuscripts, core arguments, key
@@ -183,14 +184,14 @@ policies:
   - source: guideline-v3-en
     quote: Also, AIGC can be used to summa- rize other scholarly publications during the research process
       or to generate the literature review section. However, it should not be used to write the entire
-      text, interpret data, or draw scienti�ic conclusions.
+      text, interpret data, or draw scientific conclusions.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
     quote: Due to the risk of inaccuracies, bias and omissions, summaries for research and literature
       review purposes should always be thoroughly checked against the original publication
     quote_provenance: raw_bytes
   - source: guideline-v3-en
-    quote: All tasks related to scien- ti�ic or intellectual contributions should be carried out by the
+    quote: All tasks related to scien- tific or intellectual contributions should be carried out by the
       researchers themselves, especially the writing of the critical parts of the paper.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
@@ -229,14 +230,14 @@ policies:
     quote_provenance: raw_bytes
   - source: guideline-v3-en
     quote: This entry covers types of images including video and animation (such as video stills), photography,
-      scienti�ic diagrams
+      scientific diagrams
     quote_provenance: raw_bytes
   - source: guideline-v3-en
     quote: Adjustments of brightness, contrast, or color balance are acceptable only if they are applied
       uniformly to the entire image and do not obscure or eliminate any information present in the original.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
-    quote: It is not acceptable to enhance, obscure, move, remove, or introduce a speci�ic feature within
+    quote: It is not acceptable to enhance, obscure, move, remove, or introduce a specific feature within
       an image.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
@@ -257,15 +258,17 @@ policies:
   disclosure_location:
   - methods
   - acknowledgements
+  - other_relevant_section
+  - supplement
   rationale: reproducibility
-  conditions: Section 4.2.3 asks for the user, tool and version, time and date, prompts, sections generated
-    and ideas produced with AIGC. It names Methods, Notes, Acknowledgments or Appendices for disclosure
-    when tools were used to write any part of the manuscript. Its template refers to records and generated
-    content saved in an attachment. Section 4.3.1 asks for AIGC-generated text, images and code to be
-    submitted as supplementary materials and archived to facilitate future review and validation.
+  conditions: For manuscript writing, §4.2.3 lists Methods, Notes, Acknowledgments or Appendices as possible
+    places for the declaration. Describe the tool, version, user, timing, prompts and affected work. Section
+    4.3.1 says that authors should submit material generated or processed by these tools, including text,
+    images and code, as supplementary materials and archive it for review and validation. The template
+    also describes saving records with the generated material.
   evidence:
   - source: guideline-v3-en
-    quote: The user; the arti�icial intelligence technology or system (version number required); the time
+    quote: The user; the artificial intelligence technology or system (version number required); the time
       and date of use; prompts and questions used for content generation or optimization;
     quote_provenance: raw_bytes
   - source: guideline-v3-en
@@ -284,6 +287,8 @@ policies:
     quote: Content generated or processed by AIGC tools—such as text, images, and codes—should be submitted
       as supplementary materials and archived to facilitate future review and validation.
     quote_provenance: raw_bytes
+  location_note: Methods, Notes, Acknowledgments or Appendices for writing. Submit generated or processed
+    material as a supplement
 - axis: detection_screening
   permission: permitted_with_conditions
   disclosure: not_addressed
@@ -374,7 +379,7 @@ policies:
     quote_provenance: raw_bytes
   - source: guideline-v3-en
     quote: when a manuscript is submitted (in whole or in part) to the public AIGC or private AIGC services
-      with low data security and con�identiality standards, it may become part of a large language model
+      with low data security and confidentiality standards, it may become part of a large language model
       training corpus.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
@@ -398,12 +403,12 @@ policies:
     quote: Authors should be aware that any content input into AIGC tools may be collected,
     quote_provenance: raw_bytes
   - source: guideline-v3-en
-    quote: It is also advisable to avoid submitting sensitive informa - tion—such as personal identi�iers,
+    quote: It is also advisable to avoid submitting sensitive informa - tion—such as personal identifiers,
       research partici- pant data, or unpublished research materials.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
     quote: authors are required to strictly comply with all applicable privacy policies, data security
-      protocols, and con�identiality requirements established by their target publication venue.
+      protocols, and confidentiality requirements established by their target publication venue.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
     quote: The use of AIGC should be fully and accurately disclosed.
@@ -414,14 +419,11 @@ policies:
   disclosure_location:
   - unspecified
   rationale: unstated
-  conditions: 'Section 4.1.3: generative AI may not be used to produce graphical abstracts. Cover art
-    may be allowed case by case with prior permission from the journal editor and publisher, cleared rights
-    and correct attribution. The image-processing rules in Section 4.1.3 cover editorial illustrations
-    such as drawings and cartoons. Enhancing, obscuring, moving, removing or introducing a specific feature
-    within an image is not acceptable. Brightness, contrast or colour changes are acceptable only when
-    applied uniformly to the entire image. Adding legends and image annotations is acceptable. Researchers
-    who create or change image content with AIGC must describe what was created or altered and how the
-    tool was used.'
+  conditions: Section 4.1.3 prohibits generative AI for graphical abstracts. Cover art needs prior permission
+    from the editor and publisher, cleared rights and attribution. For editorial illustrations such as
+    drawings or cartoons, uniform changes to brightness, contrast or colour, legends and annotations are
+    acceptable. Never enhance, obscure, move, remove or add specific features. Describe any AI-generated
+    or altered content and how the tool was used.
   evidence:
   - source: guideline-v3-en
     quote: The use of generative AI in the production of graphical abstracts is also not permitted.
@@ -436,7 +438,7 @@ policies:
     quote: as well as editori- al illustrations such as drawings, cartoons, or other 2D or 3D visual representations.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
-    quote: It is not acceptable to enhance, obscure, move, remove, or introduce a speci�ic feature within
+    quote: It is not acceptable to enhance, obscure, move, remove, or introduce a specific feature within
       an image.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
@@ -508,11 +510,11 @@ policies:
     quote: However, AIGC cannot replace the research- er’s own interpretation of the data.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
-    quote: the results of statistical analysis should be veri�ied by the researchers to ensure the reliability
+    quote: the results of statistical analysis should be verified by the researchers to ensure the reliability
       and validity.
     quote_provenance: raw_bytes
   - source: guideline-v3-en
-    quote: However, it should not be used to write the entire text, interpret data, or draw scienti�ic
+    quote: However, it should not be used to write the entire text, interpret data, or draw scientific
       conclusions.
     quote_provenance: raw_bytes
   - source: guideline-v3-en

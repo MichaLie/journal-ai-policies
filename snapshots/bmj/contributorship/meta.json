@@ -1,0 +1,19 @@
+{
+  "entity": "bmj",
+  "source": "contributorship",
+  "url": "https://authors.bmj.com/policies/bmj-policy-on-authorship/",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "fbb517bc722a8308342121126d905fa08aedafc91c17b856f1357fe715d88a6e",
+  "bytes": 200,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "fbb517bc722a8308342121126d905fa08aedafc91c17b856f1357fe715d88a6e"
+    }
+  ]
+}

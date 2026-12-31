@@ -1,0 +1,19 @@
+{
+  "entity": "jacc",
+  "source": "operating-policy",
+  "url": "https://www.jacc.org/policies/editorial-operating-policies",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "fe4f90e38b0daf7cbab576c51c7cbd6f8de737a5d1bd2b8144cc3c7168b28b3b",
+  "bytes": 697,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "fe4f90e38b0daf7cbab576c51c7cbd6f8de737a5d1bd2b8144cc3c7168b28b3b"
+    }
+  ]
+}

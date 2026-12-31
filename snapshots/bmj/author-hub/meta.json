@@ -1,0 +1,19 @@
+{
+  "entity": "bmj",
+  "source": "author-hub",
+  "url": "https://authors.bmj.com/policies/ai-use/",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "31c19b1f3ee9894950f05f3ad78b668fc82dc9d7743aafd45319c75773eadc09",
+  "bytes": 568,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "31c19b1f3ee9894950f05f3ad78b668fc82dc9d7743aafd45319c75773eadc09"
+    }
+  ]
+}

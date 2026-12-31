@@ -4,14 +4,14 @@ type: publisher
 parent: null
 platform: null
 policy_owner: sage
-delegates_to_journal: false
+delegates_to_journal: true
 policy_architecture: rule_with_exemptions
 homepage: null
-notes: 'Sage''s policy covers authors, reviewers and editors. It sorts AI use into three kinds: assistive
-  (no disclosure needed), generative (disclosure required) and prohibited. It mentions translation only
-  for materials used in the research process and says nothing about translating the manuscript. A separate
-  Sage page says any AI use of Sage content, including training large language models, needs lawful access
-  and a licence from Sage.'
+notes: Sage covers AI assistance, generative systems and agents. Material contributions normally need
+  disclosure on both the title page and in the main manuscript. Include the tool, model or version where
+  relevant, task, contribution, human oversight and any limits to validation. Journals and societies may
+  issue consistent supplementary guidance, including discipline-specific reporting and disclosure requirements.
+  A separate licence policy covers AI uses of Sage content.
 sources:
 - id: ai-policy
   url: https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
@@ -19,322 +19,513 @@ sources:
   audience: all
   status: current
   authoritative: true
-  fetch_method: http
+  fetch_method: browser
   date_source: none
-  last_verified: '2026-11-11'
-  content_sha256: 756f1101abb0153481f63f17c5c88b7e552768ca4225cb61ec0b2d63396d42f6
-  note: Downloaded on 11 November 2026; on 20 November the site blocked downloads, so the quoted sentences
-    were checked against the live page in a browser.
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Browser text captured on 31 December 2026. Policy heading, introduction and all four expanded
+    sections, combined in page order. Navigation and footer omitted. Whitespace normalised. No raw HTTP
+    response is claimed.
 - id: tdm-ai
   url: https://www.sagepub.com/tdm-ai-policy
   role: policy
   audience: all
   status: current
   authoritative: false
-  fetch_method: http
+  fetch_method: browser
   date_source: none
-  last_verified: '2026-11-11'
-  content_sha256: f46ca0118908979e3dd2f35f5753a43840dd53cdf09b0a380d2ad6e7c87caef0
-  note: Downloaded on 11 November 2026; on 20 November the site blocked downloads, so the quoted sentences
-    were checked against the live page in a browser.
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Browser text captured on 31 December 2026. Policy heading and full TDM and AI policy body. Navigation
+    and footer omitted. Whitespace normalised. No raw HTTP response is claimed.
 policies:
 - axis: language_refinement
   permission: permitted_with_conditions
   disclosure: not_required
   disclosure_location: []
   rationale: accountability
-  conditions: Tools that suggest improvements to language, grammar or structure of the author's own work
-    are assistive and need no disclosure. Authors remain responsible for accuracy.
+  conditions: Basic corrections to language, spelling, punctuation or grammar that preserve meaning, and
+    routine formatting or accessibility help, normally need no disclosure. If AI materially changes the
+    work or its presentation, normally disclose it on both the title page and in the main manuscript.
+    Check the journal’s additional guidance.
   evidence:
   - source: ai-policy
-    quote: AI tools that make suggestions to improve or enhance your own work, such as tools to improve
-      language, grammar, or structure, are considered assistive AI tools and do not require disclosure
-      by authors or reviewers.
-    quote_provenance: raw_bytes
+    quote: 'Uses that do not normally require disclosure include:'
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: However, authors are responsible for ensuring their submission is accurate and meets the standards
-      for rigorous scholarship
-    quote_provenance: raw_bytes
+    quote: spelling and punctuation correction;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: basic grammar and language correction that does not materially alter meaning;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: formatting assistance;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: accessibility support;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: 'Uses that should normally be disclosed include AI used for:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: other activities that materially influence the methods, findings, interpretation, or presentation
+      of the research.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Authors are responsible for ensuring that AI use requiring disclosure under this policy is
+      disclosed in the manuscript title page and within the main manuscript in line with the AI policy.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: AI systems cannot meet the requirements for authorship and must not be listed as authors or
+      co-authors. Named authors remain fully responsible for all aspects of their submission, including
+      material developed with AI assistance.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Sage recognises that appropriate AI use may differ between disciplines and research methodologies.
+      Any supplementary guidance must remain consistent with this policy.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: 'Journals and societies may therefore provide supplementary guidance addressing discipline-specific:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: disclosure requirements; and
+    quote_provenance: browser_dom
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
-  rationale: quality
-  conditions: AI-produced content that directly impacts the research methodology, analysis, results or
-    conclusions must be disclosed at submission so the editorial team can evaluate it. Authors must verify
-    the accuracy of all outputs and check original sources, because LLMs may generate false content and
-    citations that do not exist. Generation of incorrect text or content is listed as inappropriate use.
-    Generation of a submission using a series of prompts, and plagiarism or inappropriate attribution to
-    prior sources, are also listed as inappropriate use.
+  - title_page
+  - main_manuscript
+  rationale: accountability
+  conditions: Authors must supply the substantive scholarly content and exercise their own judgement.
+    AI may help with preparation. Normally disclose any material influence on the work or its presentation
+    on both the title page and in the main manuscript. Name the tool, its contribution, how you verified
+    the output and any limits to verification.
   evidence:
   - source: ai-policy
-    quote: The primary or partial use of AI tools and/or LLMs that produce content such as references,
-      text, images, or any other content that directly impacts the research methodology, analysis, results
-      and/or conclusions must be disclosed upon submission so the editorial team can evaluate the content
-      generated.
-    quote_provenance: raw_bytes
+    quote: Authors may use AI tools to assist with the preparation of their work where the AI does not
+      materially contribute to the scholarly content, research methodology, analysis, interpretation,
+      or conclusions.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Understanding that LLMs may have generated false content, including getting facts wrong or
-      generating citations that don’t exist, authors must take steps to verify the accuracy of all outputs
-      and check the original sources.
-    quote_provenance: raw_bytes
+    quote: 'AI must not be used to:'
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Generation of incorrect text or content
-    quote_provenance: raw_bytes
+    quote: replace the substantive scholarly judgement or intellectual contribution for which an author
+      is responsible;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Generation of data or submission using a series of prompts
-    quote_provenance: raw_bytes
+    quote: generate research or analysis that the authors cannot understand, verify, or defend;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Plagiarism or inappropriate attribution to prior sources
-    quote_provenance: raw_bytes
+    quote: 'Uses that should normally be disclosed include AI used for:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: other activities that materially influence the methods, findings, interpretation, or presentation
+      of the research.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Authors are responsible for ensuring that AI use requiring disclosure under this policy is
+      disclosed in the manuscript title page and within the main manuscript in line with the AI policy.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: 'Where disclosure is required, authors should provide sufficient information for readers and
+      editors to understand:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: the AI tool or system used and, where relevant, the model or version;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: the purpose for which it was used;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: how it contributed to the work; and
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: the human oversight, checking, or validation undertaken including, where relevant, the aspects
+      that could not be validated due to the nature of the tool.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: AI systems cannot meet the requirements for authorship and must not be listed as authors or
+      co-authors. Named authors remain fully responsible for all aspects of their submission, including
+      material developed with AI assistance.
+    quote_provenance: browser_dom
 - axis: illustrative_images
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - methods
-  - acknowledgements
+  - title_page
+  - main_manuscript
+  - figure_caption
   rationale: unstated
-  conditions: Generating representative illustrations or infographics is listed as an appropriate use that
-    requires disclosure in the methods or acknowledgements. Citing the GenAI tool may be appropriate when
-    it was used to create images as representative contributions. Generated images presented as unique or
-    novel research images are listed as inappropriate use.
+  conditions: Conceptual or explanatory images may be allowed if disclosed and faithful to the evidence.
+    Report generation or material alteration on the title page, in the main manuscript and in the relevant
+    caption. Never fabricate research images or introduce unsupported features.
   evidence:
   - source: ai-policy
-    quote: 'Authors should consider the following as appropriate uses for GenAI in research publishing that
-      require disclosure within the methods or acknowledgements:'
-    quote_provenance: raw_bytes
+    quote: AI-generated or AI-assisted conceptual or explanatory illustrations may be permitted where
+      appropriate, provided their use is disclosed and they do not misrepresent research evidence.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Generation of representative illustrations or infographics
-    quote_provenance: raw_bytes
+    quote: 'Uses that should normally be disclosed include AI used for:'
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: It may be appropriate to cite GenAI tools when they have been used to create images or visualization
-      as representative contributions rather than original.
-    quote_provenance: raw_bytes
+    quote: generating or materially altering conceptual images, illustrations, or figures;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Generated images that are presented as unique or novel research images
-    quote_provenance: raw_bytes
+    quote: Authors are responsible for ensuring that AI use requiring disclosure under this policy is
+      disclosed in the manuscript title page and within the main manuscript in line with the AI policy.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Where an image or figure has been generated or materially altered using AI, this should also
+      be made clear in the relevant figure caption.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: AI must not be used to fabricate primary research images or introduce features that were not
+      present in the underlying research data.
+    quote_provenance: browser_dom
 - axis: translation
-  permission: not_addressed
-  disclosure: not_addressed
-  disclosure_location: []
-  rationale: unstated
-  conditions: The policy mentions translation only for materials used in the research process. It does not
-    address translation of the manuscript text.
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - title_page
+  - main_manuscript
+  - methods
+  rationale: accountability
+  conditions: Normally disclose translation of substantive manuscript or research content on both the
+    title page and in the main manuscript. Describe methodological use in Methods as well. Authors must
+    verify and defend the work.
   evidence:
   - source: ai-policy
-    quote: Translation of materials as part of the research process
-    quote_provenance: raw_bytes
-    evidence_role: documents_absence
+    quote: 'Uses that should normally be disclosed include AI used for: Any research that was conceptualised
+      and developed end to end by the assistance of AI tools or systems; literature discovery, selection,
+      synthesis, or summarisation where this materially informs the research; translation of substantive
+      research or manuscript content;'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Authors are responsible for ensuring that AI use requiring disclosure under this policy is
+      disclosed in the manuscript title page and within the main manuscript in line with the AI policy.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Where AI forms part of the research methodology, sufficient information should also be provided
+      in the Methods section to allow readers to understand and, where appropriate, reproduce or evaluate
+      the approach.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Authors must be able to understand, explain, verify, and defend the methods and outputs produced
+      with AI assistance.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: AI systems cannot meet the requirements for authorship and must not be listed as authors or
+      co-authors. Named authors remain fully responsible for all aspects of their submission, including
+      material developed with AI assistance.
+    quote_provenance: browser_dom
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
+  - title_page
+  - main_manuscript
+  - figure_caption
   - methods
-  - acknowledgements
-  rationale: unstated
-  conditions: Assistance in research data visualisation is listed as an appropriate use that requires disclosure
-    in the methods or acknowledgements. Citing the GenAI tool may be appropriate when it was used to create
-    visualisations as representative contributions.
+  rationale: reproducibility
+  conditions: Generated tables or visualisations normally require disclosure on the title page and in
+    the main manuscript. Identify generated or materially altered figures in their captions. Describe
+    research methods in Methods. Represent the data accurately and make visualisations reproducible where
+    appropriate.
   evidence:
   - source: ai-policy
-    quote: 'Authors should consider the following as appropriate uses for GenAI in research publishing that
-      require disclosure within the methods or acknowledgements:'
-    quote_provenance: raw_bytes
+    quote: 'Uses that should normally be disclosed include AI used for:'
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Assistance in research data visualization
-    quote_provenance: raw_bytes
+    quote: generating tables or data visualisations;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: It may be appropriate to cite GenAI tools when they have been used to create images or visualization
-      as representative contributions rather than original.
-    quote_provenance: raw_bytes
-- axis: reference_gathering
-  permission: permitted_with_conditions
-  disclosure: required
-  disclosure_location:
-  - methods
-  - acknowledgements
-  rationale: quality
-  conditions: Assistance with compilation of references is listed as an appropriate use that requires
-    disclosure in the methods or acknowledgements. Authors should cite original sources. Authors must verify
-    all outputs and check the original sources, because LLMs may generate citations that do not exist.
-    Fabricated references are listed as inappropriate use.
-  evidence:
+    quote: AI-assisted data visualisations must accurately represent the underlying data and should be
+      reproducible from those data where appropriate.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: 'Authors should consider the following as appropriate uses for GenAI in research publishing that
-      require disclosure within the methods or acknowledgements:'
-    quote_provenance: raw_bytes
+    quote: Authors are responsible for ensuring that AI use requiring disclosure under this policy is
+      disclosed in the manuscript title page and within the main manuscript in line with the AI policy.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Assistance with compilation of references
-    quote_provenance: raw_bytes
+    quote: Where AI forms part of the research methodology, sufficient information should also be provided
+      in the Methods section to allow readers to understand and, where appropriate, reproduce or evaluate
+      the approach.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Authors should cite original sources, rather than GenAI tools as primary sources within the references.
-    quote_provenance: raw_bytes
-  - source: ai-policy
-    quote: Understanding that LLMs may have generated false content, including getting facts wrong or
-      generating citations that don’t exist, authors must take steps to verify the accuracy of all outputs
-      and check the original sources.
-    quote_provenance: raw_bytes
-  - source: ai-policy
-    quote: Fabricated references or falsified claims
-    quote_provenance: raw_bytes
+    quote: Where an image or figure has been generated or materially altered using AI, this should also
+      be made clear in the relevant figure caption.
+    quote_provenance: browser_dom
 - axis: research_process_ai
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
+  - title_page
+  - main_manuscript
   - methods
-  - acknowledgements
-  rationale: unstated
-  conditions: Literature review, translation of research materials, AI-generated software or code for further
-    research, and code enhanced or checked by AI are listed as appropriate uses that require disclosure in
-    the methods or acknowledgements. Conducting interviews with GenAI in place of participants and analysis
-    of experiences and themes are listed as inappropriate use.
+  rationale: reproducibility
+  conditions: Normally disclose material use on the title page and in the main manuscript. This includes
+    literature discovery, selection, synthesis or summarisation that informs the research, classification
+    or coding of data, qualitative or thematic analysis, modelling, substantive code changes, synthetic
+    data and agentic workflows. For methodological use, also explain it in Methods in enough detail to
+    evaluate or reproduce it. Verify the sources, check and defend the analysis and protect sensitive
+    or unpublished information. Ordinary reference management normally needs no disclosure.
   evidence:
   - source: ai-policy
-    quote: 'Authors should consider the following as appropriate uses for GenAI in research publishing that
-      require disclosure within the methods or acknowledgements:'
-    quote_provenance: raw_bytes
+    quote: 'Uses that should normally be disclosed include AI used for:'
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Assistance with literature review or compilation of relevant sources
-    quote_provenance: raw_bytes
+    quote: literature discovery, selection, synthesis, or summarisation where this materially informs
+      the research;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Translation of materials as part of the research process
-    quote_provenance: raw_bytes
+    quote: generating or materially modifying computer code used in the research;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Using software or code generated by AI to undertake additional research
-    quote_provenance: raw_bytes
+    quote: data analysis;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Code enhanced or checked for errors by AI assistance
-    quote_provenance: raw_bytes
+    quote: statistical or computational modelling;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Conducting interviews with GenAI tools in lieu of participants for qualitative research
-    quote_provenance: raw_bytes
+    quote: generating synthetic data or other research materials where their use is methodologically justified;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Analysis of experiences and themes
-    quote_provenance: raw_bytes
+    quote: multi-stage or agentic research workflows; and
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Use of AI as part of a research methodology is not inherently prohibited. Authors must ensure
+      that its use is scientifically valid, ethically appropriate, sufficiently documented, and subject
+      to appropriate human oversight and validation.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Authors must be able to understand, explain, verify, and defend the methods and outputs produced
+      with AI assistance.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Authors are responsible for ensuring that AI use requiring disclosure under this policy is
+      disclosed in the manuscript title page and within the main manuscript in line with the AI policy.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Where AI forms part of the research methodology, sufficient information should also be provided
+      in the Methods section to allow readers to understand and, where appropriate, reproduce or evaluate
+      the approach.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: classification or coding of research data; qualitative or thematic analysis; statistical or
+      computational modelling
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: 'Uses that do not normally require disclosure include:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: reference-management functions; and
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Authors are responsible for checking AI-assisted or AI-generated outputs as well as ensuring
+      appropriate attribution to these outputs is included in the submission. AI systems may produce inaccurate,
+      misleading, biased, incomplete, or fabricated information, including references and citations.
+    quote_provenance: browser_dom
 - axis: passing_off
   permission: prohibited
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: Generated images presented as unique or novel research images, and generation of data or of
-    a submission using a series of prompts, are listed as inappropriate use.
+  conditions: Do not present generated material as empirical evidence or fabricate observations, data,
+    participants or sources. Methodologically justified synthetic data are distinct and should normally
+    be disclosed.
   evidence:
   - source: ai-policy
-    quote: Generated images that are presented as unique or novel research images
-    quote_provenance: raw_bytes
+    quote: 'AI must not be used to:'
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Generation of data or submission using a series of prompts
-    quote_provenance: raw_bytes
+    quote: fabricate or falsify data, results, sources, references, participants, observations, or other
+      research material;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: present AI-generated material as empirical evidence where it is not;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: generate or alter primary research images in ways that misrepresent or alter the underlying
+      evidence;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: AI must not be used to fabricate primary research images or introduce features that were not
+      present in the underlying research data.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: 'Uses that should normally be disclosed include AI used for:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: generating synthetic data or other research materials where their use is methodologically justified;
+    quote_provenance: browser_dom
 - axis: reviewer_use
   permission: permitted_with_conditions
-  disclosure: not_required
-  disclosure_location: []
+  disclosure: required
+  disclosure_location:
+  - unspecified
   rationale: confidentiality
-  conditions: Reviewers may use GenAI to help write and format review reports and remain responsible for
-    their content. This sits under the heading for assistive use with no disclosure required. Generating
-    review reports by uploading or pasting the manuscript into a GenAI tool is listed as inappropriate use,
-    and so is use of GenAI tools to conduct peer review. Reviewers who use GenAI tools to generate review
-    reports inappropriately will not be invited to review for the journal, and their review will not be
-    included in the final decision. The journal and publisher reserve the right to take action if reviewers
-    breach peer-review confidentiality by using GenAI tools.
+  conditions: Limited help with a reviewer’s own wording, notes and reflection may be used without disclosure
+    where permitted. Disclose material contributions beyond basic assistance to the journal. Never delegate
+    substantive assessment or recommendations. Confidential material may enter a tool only if Sage has
+    explicitly authorised that tool and use and confidentiality is maintained. This includes browser extensions.
   evidence:
   - source: ai-policy
-    quote: AI assistance (no disclosure required)
-    quote_provenance: raw_bytes
+    quote: 'AI tools may be used, without disclosure and where permitted, for limited assistance such
+      as:'
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Peer reviewers may use generative AI (GenAI) to help write and format the peer review reports,
-      but they remain responsible for the content of the reports.
-    quote_provenance: raw_bytes
+    quote: improving the clarity, grammar, or organisation of a review written by the reviewer;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Use of GenAI to generate peer review reports, such as uploading or copy-pasting the manuscript
-      or parts of it to a GenAI tool
-    quote_provenance: raw_bytes
+    quote: helping a reviewer organise their own notes; or
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Use of GenAI tools for editorial work or to conduct peer-review
-    quote_provenance: raw_bytes
+    quote: supporting reflection on whether their review has addressed relevant areas.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Reviewers using ChatGPT or other GenAI tools to generate review reports inappropriately will not
-      be invited to review for the journal and their review will not be included in the final decision.
-    quote_provenance: raw_bytes
+    quote: Where AI has materially contributed to a review beyond basic language, formatting, or organisational
+      assistance, the reviewer should disclose this to the journal. If this is not disclosed but suspected,
+      the journal editor and Sage will conduct an investigation to determine the appropriate course of
+      action.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: The journal and publisher reserve the right to take action if reviewers and editors breach peer-review
-      confidentiality by using GenAI tools.
-    quote_provenance: raw_bytes
+    quote: Peer-review materials are confidential. Therefore, reviewers must not upload manuscripts, supplementary
+      files, review materials, author information, or other confidential content into AI systems unless
+      the particular tool and use have been explicitly authorised by Sage and confidentiality can be maintained.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: 'Reviewers must not delegate to AI tools:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: substantive evaluation of the scholarly quality or validity of the work;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: substantive critique of the manuscript;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: judgements about originality, significance, methodology, or research integrity; or
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: recommendations concerning publication.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: The reviewer remains responsible for the complete review submitted to Sage and must be able
+      to understand and stand behind all comments made in their name.
+    quote_provenance: browser_dom
 - axis: publisher_own_use
-  permission: prohibited
+  permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: Editors must not use GenAI to generate decision letters or summaries of unpublished research.
-    Use of GenAI tools for editorial work is listed as inappropriate use. The journal and publisher reserve
-    the right to take action if editors breach peer-review confidentiality by using GenAI tools. The policy
-    does not describe any AI tools used by Sage itself.
+  conditions: Sage must approve both the tool and the intended use before editors share confidential information.
+    Editors must verify summaries, judge merit and assess responses themselves. They may use authorised
+    help for decision letters but remain responsible for every decision. Training or fine-tuning on submissions
+    raises separate confidentiality, rights and consent issues.
   evidence:
   - source: ai-policy
-    quote: Editors must not use ChatGPT or other GenAI to generate decision letters, or summaries of unpublished
-      research.
-    quote_provenance: raw_bytes
+    quote: AI may support editorial work where its use has been appropriately authorised by Sage and where
+      confidentiality, data protection, intellectual property, and other relevant requirements are met.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Use of GenAI tools for editorial work or to conduct peer-review
-    quote_provenance: raw_bytes
+    quote: summarising information where the editor independently verifies the output; and
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: The journal and publisher reserve the right to take action if reviewers and editors breach peer-review
-      confidentiality by using GenAI tools.
-    quote_provenance: raw_bytes
+    quote: Decision letters remain the responsibility of the editor even where an approved AI tool has
+      been used to support their preparation.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Unpublished manuscripts, peer-review reports, author information, editorial correspondence,
+      and other confidential publishing information must not be entered into an AI service unless that
+      specific tool and use have been approved for the relevant information by Sage.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: AI must not replace the substantive editorial judgement expected from an editor.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: 'Editors must not delegate to AI the responsibility to:'
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: make the final decision on publication.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: AI agents must not autonomously make final decisions about manuscript acceptance, rejection,
+      correction, retraction, or other consequential editorial outcomes. Use of submitted or unpublished
+      manuscripts to train, fine-tune, or otherwise improve AI systems requires separate consideration
+      of confidentiality, intellectual-property rights, contractual terms, consent, and applicable law.
+    quote_provenance: browser_dom
 - axis: due_process
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: 'Trigger and consequence: stated. Disclosed use alone is not grounds for rejection. Reviewers
-    who suspect inappropriate or undisclosed use should flag it to the journal editor, and editors who suspect
-    AI use should make an editorial assessment under the policy or contact Sage for advice. The editor may
-    reject a submission at any time if undisclosed inappropriate use comes to light. Concerns about a published
-    article lead to a joint investigation by Sage and the journal editor in accordance with COPE guidance
-    and Sage''s internal policies. Author contact: not stated. Appeal route: not stated.'
+  conditions: A detector score or writing style alone is insufficient. Credible concerns about undeclared
+    use can trigger investigation. Sage considers intent, rights and the reliability of the record. It
+    may ask for clarification, take no action, amend a disclosure or act under its Corrections and Retractions
+    Policy. It investigates suspected undisclosed material use in reviews. The AI policy gives no specific
+    appeal route.
   evidence:
   - source: ai-policy
-    quote: While submissions will not be rejected solely because of the disclosed use of GenAI tools
-    quote_provenance: raw_bytes
+    quote: AI-detection scores, stylistic indicators, or similar signals should not be treated as sufficient
+      evidence on their own that inappropriate AI use has occurred.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: if the editor becomes aware that GenAI was inappropriately used in the preparation of a submission
-      without disclosure, the editor reserves the right to reject the submission at any time during the
-      publishing process.
-    quote_provenance: raw_bytes
+    quote: If a declaration of AI usage is not present and there are credible concerns related to the
+      use of AI, a research integrity investigation will be conducted in conjunction with the Editor in
+      Chief of the journal.
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Reviewers suspecting the inappropriate or undisclosed use of generative AI in a submission should
-      flag their concerns with the journal editor.
-    quote_provenance: raw_bytes
+    quote: 'Depending on the circumstances, action may include:'
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: If editors suspect the use of Generative AI in a submitted manuscript or a submitted review, they
-      should consider this policy in undertaking an editorial assessment of the matter or contact their Sage
-      representative for advice.
-    quote_provenance: raw_bytes
+    quote: clarification from the authors;
+    quote_provenance: browser_dom
   - source: ai-policy
-    quote: Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate
-      or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and
-      our internal policies
-    quote_provenance: raw_bytes
+    quote: no further action;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: amendment of an AI disclosure;
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: corrective action in line with Sage's Corrections and retractions policy
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Significant corrective action will be based on the reliability and integrity of the scholarly
+      record.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Where AI has materially contributed to a review beyond basic language, formatting, or organisational
+      assistance, the reviewer should disclose this to the journal. If this is not disclosed but suspected,
+      the journal editor and Sage will conduct an investigation to determine the appropriate course of
+      action.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: whether the omission appears inadvertent or deliberately misleading
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: corrective action in line with Sage's Corrections and retractions policy Significant corrective
+      action will be based on the reliability and integrity of the scholarly record.
+    quote_provenance: browser_dom
 - axis: content_licensing
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: licensing
   conditions: Any AI use of Sage content, including generative AI, training of large language models and
-    retrieval augmented generation, requires lawful access and a licence from Sage. The page does not address
-    author consent.
+    retrieval augmented generation, requires lawful access and a licence from Sage. The page does not
+    address author consent.
   evidence:
   - source: tdm-ai
     quote: To use Sage’s website and content for any AI uses including generative AI you will need lawful
       access to the content you wish to use as well as a license from Sage.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: tdm-ai
     quote: Artificial Intelligence (AI) including generative AI, training of large language models, Retrieval
       Augmented Generation (RAG) and other uses
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: tdm-ai
     quote: Sage content, including its website content, is copyright protected and requires prior written
       permission from Sage in each instance for its use, unless otherwise stated.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
 coherence: []

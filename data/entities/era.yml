@@ -21,7 +21,7 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2026-10-15'
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-31'
   content_sha256: 0935796ec133fea77d609ad2d9bb25dfdd7e37f8ca15ca0c8dde60521f63fe0d
   note: null
 policies:
@@ -35,18 +35,19 @@ policies:
     scientific output. They disclose substantial AI use in research or reporting and describe what it
     contributed. Carrying out a literature review, identifying research gaps, formulating research aims
     and developing hypotheses with generative AI are substantial use. Disclosure is expected where AI
-    shapes or influences human judgement or may affect the results, and is advised in case of doubt.
-    Researchers also describe how they oversaw and verified AI contributions. When complex tasks are run
-    autonomously, for example with AI agents, researchers set checkpoints so that they validate critical
-    decisions. Using AI agents is never a delegation of control or responsibility. If an agent is given
-    access to sensitive information, the researcher constrains potential confidentiality breaches and
-    remains accountable for how the agent uses that information. Researchers take care not to upload
-    unpublished or sensitive work to an external AI system unless there are assurances that the data
-    will not be re-used. They take care not to provide third parties' personal data to external generative
-    AI systems unless the data subject has given consent and they have a clear goal for its use. For
-    funding proposals, funders are recommended to ask applicants to declare substantial use of generative
-    AI in preparing their application and to describe its role in the research activities proposed and
-    carried out.
+    shapes or influences human judgement or may affect the results, and is advised in case of doubt. Researchers
+    also describe how they oversaw and verified AI contributions. When complex tasks are run autonomously,
+    for example with AI agents, researchers set checkpoints so that they validate critical decisions.
+    Using AI agents is never a delegation of control or responsibility. If an agent is given access to
+    sensitive information, the researcher constrains potential confidentiality breaches and remains accountable
+    for how the agent uses that information. Researchers take care not to upload unpublished or sensitive
+    work to an external AI system unless there are assurances that the data will not be re-used. They
+    take care not to provide third parties' personal data to external generative AI systems unless the
+    data subject has given consent and they have a clear goal for its use. For funding proposals, funders
+    are recommended to ask applicants to declare substantial use of generative AI in preparing their application
+    and to describe its role in the research activities proposed and carried out. Before sharing sensitive
+    work, assess security, institutional guidance and privacy settings. Check who owns or operates the
+    tool, where it is hosted and how uploads are handled.
   evidence:
   - source: ai-guidance
     quote: Researchers disclose which AI tools or systems were used substantially10 in their research
@@ -111,15 +112,19 @@ policies:
     quote: Applicants provide information on the role of generative AI in the research activities proposed
       and carried out.
     quote_provenance: raw_bytes
+  - source: ai-guidance
+    quote: They check, for example, their institutional guidelines, the privacy options of the tools,
+      who is owning or managing the tool (public or private institutions, companies, etc.), where the
+      tool is running and implications for any information uploaded
+    quote_provenance: raw_bytes
 - axis: language_refinement
   permission: permitted
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: Purely technical or minor uses that should not affect substance, such as spellchecking,
-    grammar correction, polishing and formatting, generally need not be disclosed. Using generative AI
-    as a basic editorial support tool is not a substantial use. Disclosure is expected if AI use shapes
-    or influences human judgement or may affect the results. In case of doubt, disclosure is advised.
+  conditions: The non-binding guidance generally exempts technical or minor edits such as spelling, grammar,
+    polishing and formatting. Disclose material assistance if it shapes human judgement or could affect
+    results, meaning or interpretation. Verify outputs and protect sensitive material.
   evidence:
   - source: ai-guidance
     quote: Purely technical or minor uses that should not affect substance, such as spellchecking, grammar

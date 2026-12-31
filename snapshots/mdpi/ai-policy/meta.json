@@ -1,13 +1,14 @@
 {
-  "name": "MDPI",
-  "url": "https://www.mdpi.com/ethics",
-  "capture_method": "browser_dom",
-  "capture_scope": "The complete generative-AI section of the rendered Research and Publication Ethics page, from 'MDPI recognizes the opportunities' to the closing note, captured from the browser DOM on 20 November 2026; whitespace normalised. Excerpt of a longer page, not a raw HTTP response.",
-  "sha256": null,
-  "text_sha256": "36ad99dd9ad8b623523bccbd96aba88e9434febe75c0de07d03c082e204e2e81",
   "entity": "mdpi",
   "source": "ai-policy",
-  "fetched": "2026-11-20",
+  "url": "https://www.mdpi.com/ethics",
+  "final_url": "https://www.mdpi.com/ethics",
+  "http_status": "200",
+  "fetched": "2026-12-31",
+  "sha256": "1fe9b76c320170e94640dea36b8bb7cc77c8eb545f86019bf2e12ba260dad48f",
+  "text_sha256": "7fdff241c9ec7e1fe0eb6706ea49373def88cdb6c9c7efd9101cd92f8886da0b",
+  "bytes": 251071,
+  "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-11",
@@ -18,6 +19,11 @@
       "fetched": "2026-11-20",
       "text_sha256": "36ad99dd9ad8b623523bccbd96aba88e9434febe75c0de07d03c082e204e2e81",
       "capture_method": "browser_dom"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": "1fe9b76c320170e94640dea36b8bb7cc77c8eb545f86019bf2e12ba260dad48f",
+      "text_sha256": "7fdff241c9ec7e1fe0eb6706ea49373def88cdb6c9c7efd9101cd92f8886da0b"
     }
   ]
 }

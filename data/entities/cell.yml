@@ -7,12 +7,12 @@ policy_owner: cell
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
 homepage: null
-notes: Cell's journal-policies page requires authors to follow Elsevier's generative AI policy and adds Cell
-  Press rules on explanatory images, data visualisations, research images, cover art and graphical abstracts.
-  AI may not be used to create or alter research or data images, and AI cover art is allowed only as an
-  editorial exception when AI is integral to the research. For peer review, Cell follows Elsevier's policy
-  on generative AI in peer review and points to the Cell Press Information for Reviewers page. See the
-  Elsevier entry for the publisher's own policy.
+notes: Cell's journal-policies page requires authors to follow Elsevier's generative AI policy and adds
+  Cell Press rules on explanatory images, data visualisations, research images, cover art and graphical
+  abstracts. AI may not be used to create or alter research or data images, and AI cover art is allowed
+  only as an editorial exception when AI is integral to the research. For peer review, Cell follows Elsevier's
+  policy on generative AI in peer review and points to the Cell Press Information for Reviewers page.
+  See the Elsevier entry for the publisher's own policy.
 sources:
 - id: ai-policy
   url: https://www.cell.com/cell/information-for-authors/journal-policies
@@ -22,10 +22,22 @@ sources:
   authoritative: true
   fetch_method: browser
   date_source: none
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
-  note: Copied from the live page in a browser on 20 November 2026 (only the two AI sections of a longer page).
-    It is a browser copy and was not downloaded directly.
+  note: Browser excerpts captured on 31 December 2026. Includes manuscript preparation, figures, peer
+    review and the separate code availability requirements. Whitespace normalised.
+- id: reviewer-guidance
+  url: https://www.cell.com/reviewers
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Cell Press information for reviewers, section on generative AI in peer review.
+  label: Reviewer instructions
 policies:
 - axis: illustrative_images
   permission: permitted_with_conditions
@@ -121,9 +133,9 @@ policies:
     quote: Authors are ultimately responsible and accountable for the contents of the work.
     quote_provenance: browser_dom
   - source: ai-policy
-    quote: Authors must not list or cite AI and AI-assisted technologies as an author or co-author on the
-      manuscript, since authorship implies responsibilities and tasks that can only be attributed to and
-      performed by humans.
+    quote: Authors must not list or cite AI and AI-assisted technologies as an author or co-author on
+      the manuscript, since authorship implies responsibilities and tasks that can only be attributed
+      to and performed by humans.
     quote_provenance: browser_dom
   - source: ai-policy
     quote: Authors must declare the use of generative AI in scientific manuscript preparation upon submission
@@ -144,10 +156,13 @@ policies:
   - methods
   - dedicated_section
   rationale: unstated
-  conditions: Use in research design or methods must be described reproducibly in the methods or STAR
-    Methods section and in the AI disclosure statement. The description should include the model or tool
-    name, version and developer, where applicable. Authors should follow the tools' usage policies and
-    give attribution where required.
+  conditions: Describe the method reproducibly and disclose AI-generated code and resulting analyses in
+    Methods or STAR Methods. Include the AI declaration for methodological use. Cell recommends archiving
+    in line with FAIR principles. Under its separate code rules, original code must be deposited in a
+    repository that issues DOIs or included in supplementary information before acceptance. These rules
+    also cover AI improvements to existing code. Ask the editors about exceptions if legal or ethical
+    restrictions prevent sharing. Name the model, version and developer where applicable and give any
+    required attribution. Report the DOI for deposited code and make the code public by publication.
   evidence:
   - source: ai-policy
     quote: When the use of AI tools forms part of the research design or research methods, the use of
@@ -161,6 +176,30 @@ policies:
   - source: ai-policy
     quote: Authors should adhere to the tools’ usage policies and ensure proper attribution where required.
     quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Code and resulting analyses generated via Generative AI tools similarly must be disclosed and
+      detailed in the Methods or STAR Methods section, and should be archived within an appropriate repository
+      in line with Cell Press Data and Code Deposition policy and FAIR standards
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: Use of GenAI tools to generate or improve upon code is subject to the same policy requirements
+      and recommendations as original code reported in the paper.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: You must be willing to share all data and original code reported in your paper unless there
+      is a legal or ethical prohibition (e.g., the data are confidential medical records).
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: If you need an exception, you must contact your editor and discuss this as early as possible,
+      ideally at the submission stage.
+    quote_provenance: browser_dom
+  - source: ai-policy
+    quote: All original code must be deposited in a repository that mints DOIs or included in the supplemental
+      information before a paper is accepted for publication. If the code is deposited, its DOI must be
+      reported in the published paper. Any embargo must be lifted by the paper’s publication date, and
+      the deposited code must be publicly accessible.
+    quote_provenance: browser_dom
+  location_note: Methods or STAR Methods, plus the AI declaration
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
@@ -208,10 +247,9 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: Editors may use private tools in a supportive capacity, such as improving the language or
-    structure of decision letters, and as described in the Elsevier policy. The journal follows the Elsevier
-    peer-review AI policy to protect authors' rights and the confidentiality of their research. The source
-    does not say what the private tools are and does not describe AI systems run by the publisher.
+  conditions: Editors may use private tools for support, such as improving the language or structure of
+    decision letters. Cell refers editors to Elsevier’s peer review rules for protection of authors’ rights
+    and confidentiality. It names no particular editing tool.
   evidence:
   - source: ai-policy
     quote: Private tools may be used by editors in a supportive capacity (e.g., to improve language or
@@ -221,4 +259,34 @@ policies:
     quote: to protect authors’ rights and the confidentiality of their research, this journal follows
       the Elsevier policy for use of generative AI and AI-assisted technologies in peer review
     quote_provenance: browser_dom
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - review_report
+  rationale: confidentiality
+  conditions: Reviewers should never upload the manuscript or any part to a public or private AI tool.
+    Private tools may support the reviewer’s own work, such as language and structure. Report the tool
+    and purpose in the review, with an exception for basic spelling and grammar checks. Reviewers remain
+    responsible for their independent scientific assessment.
+  evidence:
+  - source: reviewer-guidance
+    quote: Reviewers should not upload a submitted manuscript or any part of it into any public or private
+      generative AI tool or AI-assisted technologies
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: Private generative AI tools may be used only in a supportive context, for example to improve
+      language and structure of a review report.
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: Reviewers are responsible for the scientific assessment and judgement of the manuscripts they
+      are evaluating.
+    quote_provenance: browser_dom
+  - source: reviewer-guidance
+    quote: Reviewers should disclose any AI use in their review reports, including the tool used and purpose
+      of the use. Basic checks for spelling and grammar do not need to be disclosed.
+    quote_provenance: browser_dom
+  permission_label: Private support only
+  disclosure_label: Basic spelling and grammar exempt
+  location_note: Review report
 coherence: []

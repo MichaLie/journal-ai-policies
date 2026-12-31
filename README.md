@@ -1,132 +1,111 @@
 # What journals actually require
 
-A version-controlled record of what publishers, journals, funders, preprint servers and
-research-ethics bodies say about generative AI in the natural and life sciences.
+Check whether you can use generative AI for a particular task, what you need to disclose
+and where to put the statement. Every assessment links to the organisation’s own wording.
 
-- **Site:** <https://michalie.github.io/journal-ai-policies/>
-- **Data:** <https://michalie.github.io/journal-ai-policies/data.json> (CC0)
-- **Corrections:** [open an issue](https://github.com/MichaLie/journal-ai-policies/issues)
-- **Related:** [Publishing Under AI](https://michalie.github.io/publishing-under-ai/): how scientific writing and peer review are coping with AI, where researchers disagree, and what is being tried · [Agent Risk Atlas](https://michalie.github.io/agent-risk-atlas/): how research with AI agents goes wrong, and what protects you.
+**[Open the comparison](https://michalie.github.io/journal-ai-policies/)** · [See what changed](https://michalie.github.io/journal-ai-policies/#changes) · [Download JSON](https://michalie.github.io/journal-ai-policies/data.json) · [Report a correction](https://github.com/MichaLie/journal-ai-policies/issues/new?template=correction.md)
 
-Maintained by [MichaLie](https://github.com/MichaLie). If you work for an organisation recorded
-here and think a record is wrong, open an issue. Every record names its source and quotes the
-wording it relies on, so corrections can be specific.
+## Start with a question
 
-Policies can change between checks. Direct sources are re-fetched on a schedule; browser and
-archive-backed sources are queued for a dated live read. The git history of `data/entities/` is the dataset.
+- [Do I need to disclose language editing at PLOS Medicine?](https://michalie.github.io/journal-ai-policies/?org=plos-medicine&axis=language_refinement) Read the journal’s instructions alongside the general FAQ.
+- [May I use AI when reviewing a paper?](https://michalie.github.io/journal-ai-policies/?axis=reviewer_use&group=combined) Compare publishers and journals, including restrictions on confidential material.
+- [What do funders say about drafting an application?](https://michalie.github.io/journal-ai-policies/?axis=writing_drafting&group=funders) Check the rules that apply to applicants separately from those for reviewers.
 
-Currently 47 organisations, 1,549 quotes, 69 sources. Every source re-read and every record
-re-checked on 20 November 2026. The agreement panel counts publishers and journals only; funders,
-preprint servers and advisory bodies appear in the grid and records but are not counted.
-See [the 20 November review notes](reviews/2026-11-20.md) for what was checked and what is still
-open, and [how quotes become cell values](schema/coding-conventions.md) for the coding rules.
+Choose an activity to compare organisations or enter a name to open one record. Read the
+conditions before acting on a short label. Links preserve your selection. The
+[directory](https://michalie.github.io/journal-ai-policies/#records), full grid, change notes
+and quotations also work without JavaScript.
 
-## Install
+## 31 December 2026 edition
 
-Python 3.11+.
+**50 organisations · 16 activities · 405 assessments · 133 source records**
+
+The collection focuses on natural and life sciences. It includes 23 publishers, seven journals
+or journal families, nine funders, two preprint services and nine standards or national bodies.
+The [review notes](reviews/2026-12-31.md) distinguish policy revisions, additions to coverage,
+conflicting instructions and announcements about future practice.
+
+We checked 127 source records on 31 December. Five Springer Nature pages and one earlier
+EMBO Press page retain their previous check dates. The current EMBO assessments cite the
+organisation’s own accessible policy. All 2,232 quotation occurrences match stored extracts.
+The [source inventory](reviews/2026-12-31-source-inventory.csv) gives access dates, match
+counts and the separate maintainer sign-off status for each stored version.
+
+**Reading a comparison**
+
+- A dash means the activity has yet to be assessed. “Not addressed” records a question the
+  checked sources leave open. Neither implies permission or an exemption.
+- Permission and disclosure are separate. A statement cannot make a prohibited use acceptable.
+  Follow any instructions specific to your journal, article type, role or funding call.
+- Counts use only organisations assessed for the activity. The agreement panel covers publishers
+  and journals. Their policies can overlap, so the counts cannot estimate prevalence across
+  all journals. Published instructions also cannot establish how a policy is enforced.
+
+## Reproduce the site
+
+Use Python 3.11 or newer. From a clean checkout, the build and tests run offline.
 
 ```bash
-pip install pyyaml jsonschema pypdf
+python3 -m pip install pyyaml jsonschema pypdf==6.10.2
+python3 tools/validate.py
+python3 -m unittest discover -s tests -v
+python3 tools/build.py
 ```
 
-## Commands
+Open `docs/index.html` or serve `docs/` locally with `python3 -m http.server --directory docs`.
+GitHub Pages serves the committed `docs/` on `main`. Rebuild and commit both `index.html` and
+`data.json` after changing records or reader code.
+
+## Check for policy changes
 
 ```bash
-python3 tools/validate.py       # schema, cross-references, every quote re-checked
-python3 tools/fetch.py          # fetch HTTP sources; queue sources needing a live read
-python3 tools/diff.py           # what changed since last sign-off (exit 2 = review needed)
-python3 tools/build.py          # render docs/
-python3 tools/verify_quotes.py  # quote report on its own
-python3 -m unittest discover -s tests -v  # regression tests
+python3 tools/verify_quotes.py  # report quotation matches in stored source text
+python3 tools/fetch.py          # contact HTTP sources and list pages needing a live read
+python3 tools/diff.py           # rebuild snapshots/review-queue.json
 ```
 
-`validate.py` must pass before anything ships. It fails the build if a quote cannot be found in the
-stored copy of its source.
+The scheduled monitor checks for drift. `fetch.py` exits 1 on retrieval failures and 2 for
+outstanding live checks. Empty extracts, recognised challenge pages and suspect changes
+leave the last good copy intact. Inspect `attempt.json` for the latest attempt. After reading
+a suspect change, `python3 tools/fetch.py <entity> --accept-suspect` accepts the new extract.
 
-`fetch.py` exits 1 for retrieval failures and 2 for outstanding manual live checks. Failed requests,
-empty extracts and recognised HTTP-200 challenge pages leave the last good snapshot intact and write
-an `attempt.json` receipt. `diff.py` includes those failures, missing snapshots, unsigned sources and
-outstanding live checks in its review queue. An unchanged stored hash is not proof of a successful
-current retrieval. The scheduled workflow records all exit codes, opens a review issue when needed,
-and finishes with a failing status while review or repair remains outstanding.
+For browser and manual records, update `last_verified` only after reading the current source.
+For a fixed archive, check its `live_url` and record `last_live_verified`. Keep the date of the
+historical capture intact. These sources need a live check on the day the monitor runs.
 
-Fixed archive captures are retained as historical evidence, not fetched again to claim live freshness.
-Read their confirmed `live_url` and update `last_live_verified` only after checking the current text.
-Browser/manual sources use `last_verified` for the same purpose. Each monitoring run requires a live
-check dated that day, so the 22 browser and archive sources need a same-day live read on every run. In
-practice the monthly monitor therefore ends red and adds its report to the open review issue; treat
-that issue as the to-do list. To retain a new
-browser excerpt, save its text and scope in its own snapshot directory, label its provenance
-`browser_dom`, and review its new text hash before updating the record. The monitor never signs it off.
+`diff.py` exits 2 while items need attention, including unsigned versions, changed hashes,
+failed attempts and overdue checks. The scheduled job reports open items in a GitHub issue
+and stays red while work remains. Validation checks whether a quote appears in the stored text.
+Freshness, policy interpretation and maintainer sign-off require separate review.
 
-If a fetch returns an extract that is much shorter than the stored one, or that no longer contains a
-quote the records cite, `fetch.py` keeps the stored copy and reports the source as suspect. After
-reading the live page yourself, `python3 tools/fetch.py <entity> --accept-suspect` stores the new copy.
+## Edit a record
 
-## Layout
+1. Read the [coding conventions](schema/coding-conventions.md) and [contribution guide](CONTRIBUTING.md).
+   Edit `data/entities/<organisation>.yml`. Link the exact source, audience and date.
+2. Keep the relevant text, provenance and hashes in `snapshots/<organisation>/<source>/`.
+   Use `raw_bytes` for text extracted directly from a retrieved document and `browser_dom` for
+   labelled browser extracts. Record the scope of selected excerpts. Raw downloads stay local.
+3. Quote the operative text verbatim. Spell out conditions and exceptions. Record substantive
+   conflicts in `coherence` with both passages and dating issues in `metadata_inconsistency`.
+4. Update `schema/changes.yml` for a reader-facing change. Keep editorial advice and citations
+   in `schema/reader-guidance.yml`. The [activity definitions](schema/stm-activities.yml)
+   separate nine STM activities from seven extensions. The [schema](schema/entity.schema.json)
+   defines the fields and controlled terms.
+5. Run validation, tests and the build. `tools/consensus.py` derives the comparison from the
+   records. `tools/build.py` and `tools/reader.py` render the site with `tools/reader.js` and
+   `tools/reader.css`. Only a maintainer who has read the source updates `adjudicated_sha256`.
 
-```
-schema/stm-activities.yml     the nine STM activities (verbatim) plus 7 extended axes (our wording)
-schema/coding-conventions.md  how a quote becomes a cell value
-schema/entity.schema.json     record structure and controlled vocabularies
-schema/reader-guidance.yml    reader-facing copy, kept separate from the verbatim STM file
-data/entities/*.yml           one file per organisation
-snapshots/<entity>/<source>/  fetched bytes, hashes and history
-tools/common.py               paths, freshness thresholds, staleness tombstone
-tools/fetch.py                fetch, hash, snapshot
-tools/diff.py                 compare against last sign-off, emit review queue
-tools/verify_quotes.py        check quotes against stored bytes
-tools/consensus.py            derive what holds, what's contested, what's unanswered
-tools/validate.py             schema, cross-references, quote check
-tools/build.py                render docs/
-tests/                        regression tests for monitoring, validation, consensus and build
-reviews/                      dated audit notes
-```
+## Citation and licence
 
-Each tool's docstring explains why it works the way it does.
+MichaLie (2026). *What journals actually require* [dataset], 31 December 2026 edition.
+[Version history](https://github.com/MichaLie/journal-ai-policies/commits/main/). When reusing
+the data, cite the date and preferably the commit you consulted.
 
-## Editing records
+The structured records are CC0 and the code is MIT. Quoted passages and source extracts remain
+the property of their respective rights holders. They are retained for attribution, comparison
+and verification.
 
-1. Quote policy text; don't paraphrase it.
-2. `raw_bytes` provenance is enforced. The quote must be findable in the stored source text.
-   `browser_dom` is a directly captured, labelled browser extract; it is checked against that extract,
-   not presented as a raw HTTP response or a full-page snapshot.
-   `summariser_relayed` carries paraphrase risk. `unverified` ships labelled.
-3. Don't guess URLs. If you didn't load it: `url: null`, `status: unconfirmed`.
-4. `not_addressed` means we checked and found nothing. Omitting the axis means we haven't checked.
-   These render differently; don't substitute one for the other.
-5. A changed hash opens a review item. A person re-reads the source and updates
-   `adjudicated_sha256`. Don't automate that.
-6. Don't hand-write the summary. If a headline claim looks wrong, fix the records.
-7. Editorial wording goes in `reader-guidance.yml`, not `stm-activities.yml`. Empirical claims
-   there need a citation key.
-8. Substantive contradictions go in `coherence`, both sides quoted and linked. Dating and tagging
-   oddities go in `metadata_inconsistency` and aren't counted as contradictions.
-
-## Limitations
-
-- Records published policy, not practice.
-- Coverage is activity-specific; blank cells are unassessed, not silent.
-- Browser excerpts are labelled and archived separately from HTTP captures.
-- Sources without an `adjudicated_sha256` have not yet been signed off by the maintainer.
-- GitHub disables scheduled workflows after 60 days without repository activity. If nobody pushes,
-  the monitor stops.
-
-## Licence
-
-Records CC0, chosen so the data can be taken over by someone else if this stops being maintained.
-Code MIT. Quoted policy text belongs to the publishers and is reproduced as short excerpts for
-comparison and criticism, with attribution and a link to the source. `snapshots/` holds the extracted
-text of each policy page so that every quote can be re-checked; that text also belongs to the
-publishers and is kept for verification.
-
-## How to cite
-
-Cite the dataset with the date of the version you used, for example:
-MichaLie (2026). *What journals actually require* [dataset], version of 20 November 2026.
-https://github.com/MichaLie/journal-ai-policies
-
-## Corrections
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). Every record names its source and quotes the wording it relies
-on, so a correction can point at a specific quote.
+Maintained by [MichaLie](https://github.com/MichaLie). Related projects include
+[Publishing Under AI](https://michalie.github.io/publishing-under-ai/) on scientific writing
+and peer review and [Agent Risk Atlas](https://michalie.github.io/agent-risk-atlas/) on risks
+and safeguards when using research agents.

@@ -8,7 +8,10 @@ delegates_to_journal: false
 policy_architecture: prose
 notes: arXiv's AI policy is part of its moderation policies for preprints. Authors are required to report
   significant use of text-to-text generative AI, consistent with subject standards for methodology. Generative
-  AI language tools should not be listed as authors.
+  AI language tools should not be listed as authors. General moderation limits are two submissions per
+  calendar month and three active submissions. In computer science, reviews, surveys and position papers
+  need prior journal or conference acceptance and evidence of successful peer review. These are separate
+  from sanctions for AI use.
 sources:
 - id: ai-guidance
   url: https://info.arxiv.org/help/moderation/index.html
@@ -18,9 +21,36 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-11-20'
-  content_sha256: f483423e281516c22676503f1e98439dcb35784070573c6e5f6f00758b0ca13b
+  last_verified: '2026-12-31'
+  content_sha256: 25e171170333f56c82ed887223f76c965bba8f9ae4f9f12fd1459eca4b4b77cf
   note: null
+- id: rate-limits
+  url: https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/
+  role: announcement
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: stated
+  stated_date: '2026-10-01'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: General submission limits announced on 1 October 2026.
+  label: Rate limits
+- id: cs-moderation
+  url: https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-position-papers-in-arxiv-cs-category/
+  role: announcement
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: stated
+  stated_date: '2025-10-31'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Computer science category guidance of 31 October 2025, covering review and survey articles and
+    position papers.
+  label: Reviews and position papers in CS
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -73,8 +103,9 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: The AI policy states no consequence, author contact or appeal route tied to AI use. The
-    moderation policies give general withdrawal and appeal procedures.
+  conditions: The AI guidance appears under declined submissions. It does not specify notice to authors
+    or a separate AI appeal process. Withdrawal and appeals are described in general moderation policy.
+    Publication type and submission rate limits are separate.
   evidence:
   - source: ai-guidance
     quote: In cases where public papers are found to violate arXiv policy, we may withdraw the paper

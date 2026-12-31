@@ -1,0 +1,19 @@
+{
+  "entity": "pnas",
+  "source": "reviewer-guidance",
+  "url": "https://www.pnas.org/reviewer",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "89e425d38eb7e3d291461f8cbaa35137b75f51169499c857da412648cb4bb2b5",
+  "bytes": 428,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "89e425d38eb7e3d291461f8cbaa35137b75f51169499c857da412648cb4bb2b5"
+    }
+  ]
+}

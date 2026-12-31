@@ -22,11 +22,24 @@ sources:
   fetch_method: browser
   date_source: stated
   stated_date: '2026-04-28'
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   adjudicated_sha256: null
   note: 'Full policy text copied from the live page in a browser on 20 November 2026; no direct download
     is held.'
+- id: agency-statement
+  url: https://www.nhmrc.gov.au/about-us/accountability-and-reporting/artificial-intelligence-ai-transparency-statement
+  role: statement
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Agency transparency statement on internal AI support. It does not specify a workflow for processing
+    grant submissions.
+  label: AI transparency statement
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -110,14 +123,22 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: The policy covers applicants and peer reviewers. It does not describe NHMRC's own use of
-    generative AI in handling or assessing applications.
+  conditions: The agency describes internal support for writing, summarising and research analysis. Humans
+    make decisions. These statements do not describe a specific AI workflow for handling submitted grant
+    applications.
   evidence:
   - source: genai-policy
-    quote: The use of generative artificial intelligence (GenAI) may present a number of opportunities and
-      challenges for grant applicants and peer reviewers.
+    quote: The use of generative artificial intelligence (GenAI) may present a number of opportunities
+      and challenges for grant applicants and peer reviewers.
     quote_provenance: browser_dom
     evidence_role: documents_absence
+  - source: agency-statement
+    quote: GenAI is not relied upon for decision-making in NHMRC. Use of GenAI is limited to support functions
+      (such as drafting, editing, summarising, structuring and supporting research analyses) and does
+      not replace human authorship, decision-making or accountability.
+    quote_provenance: browser_dom
+    evidence_role: documents_absence
+  permission_label: Application processing unspecified
 - axis: due_process
   permission: permitted_with_conditions
   disclosure: not_addressed

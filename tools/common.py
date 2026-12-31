@@ -74,5 +74,7 @@ def freshness(days: int | None) -> str:
 def entity_last_verified(e: dict) -> str | None:
     # YAML parses an unquoted date into datetime.date; comparing that against a
     # quoted string raises TypeError. Normalise before comparing.
-    ds = [str(s.get("last_verified")) for s in e.get("sources", []) if s.get("last_verified")]
+    # An archive's date belongs to the stored copy. Its live check dates the policy.
+    ds = [str(s.get("last_live_verified") or s.get("last_verified"))
+          for s in e.get("sources", []) if s.get("last_live_verified") or s.get("last_verified")]
     return min(ds) if ds else None

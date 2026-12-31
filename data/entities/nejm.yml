@@ -24,25 +24,26 @@ sources:
   fetch_method: browser
   date_source: none
   stated_date: null
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   adjudicated_sha256: null
-  note: 'Copied from the live page in a browser on 20 November 2026 (the two AI sections only: author
-    use and NEJM''s own use); no direct download or full-page copy is held.'
+  note: Author and journal AI sections from 20 November 2026 rechecked on 31 December. Figure manipulation
+    requirements added from the 31 December browser view. Selected excerpts only.
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - cover_letter
-  - unspecified
+  - main_manuscript
   rationale: accountability
   conditions: Authors disclose at submission whether AI-assisted technologies were used to produce the
     work. The cover letter and the submitted work both describe the technologies used and what they produced.
-    AI tools cannot be listed as authors, because authors are responsible for the accuracy, integrity and
-    originality of the work. Authors review and edit all AI-produced material and must be able to assert
-    that it contains no plagiarism. All quoted material must be properly attributed, with full citations.
-    Citing AI-generated material as a primary source is not acceptable.
+    AI tools cannot be listed as authors, because authors are responsible for the accuracy, integrity
+    and originality of the work. Authors review and edit all AI-produced material and must be able to
+    assert that it contains no plagiarism. All quoted material must be properly attributed, with full
+    citations. Citing AI-generated material as a primary source is not acceptable. No particular section
+    of the submitted work is named.
   evidence:
   - source: editorial-policies
     quote: Authors must disclose at submission of the manuscript whether AI-assisted technologies (such
@@ -75,11 +76,13 @@ policies:
   disclosure: required
   disclosure_location:
   - cover_letter
-  - unspecified
-  rationale: unstated
-  conditions: Image creators are named among the AI-assisted technologies whose use is disclosed at submission
-    and described in the cover letter and the submitted work. Authors must be able to assert that AI-produced
-    images contain no plagiarism.
+  - main_manuscript
+  rationale: accountability
+  conditions: At submission declare whether AI was used. Describe image tools and what they produced in
+    the cover letter and submitted work. Authors must review and edit output and remain responsible for
+    accuracy, originality and absence of plagiarism. Identify all image modifications. Do not change specific
+    features. Adjust colour, contrast or brightness only across the whole image without misrepresentation.
+    Preserve original metadata. Disclosure does not override figure restrictions.
   evidence:
   - source: editorial-policies
     quote: Authors must disclose at submission of the manuscript whether AI-assisted technologies (such
@@ -92,6 +95,27 @@ policies:
   - source: editorial-policies
     quote: Authors must be able to assert that there is no plagiarism of text or images in materials produced
       by AI.
+    quote_provenance: browser_dom
+  - source: editorial-policies
+    quote: When submitting new and revised manuscripts, authors must describe and clearly indicate all
+      modifications, selective digital adjustments, and electronic enhancements made to any digital images.
+    quote_provenance: browser_dom
+  - source: editorial-policies
+    quote: No specific feature in an image has been enhanced, obscured, moved, removed, or introduced
+      Any adjustments to brightness, color, or contrast have been made to an entire image and do not misrepresent
+      any features of the original image
+    quote_provenance: browser_dom
+  - source: editorial-policies
+    quote: No image has been duplicated within the manuscript or published elsewhere Original image metadata
+      is available and can be provided to NEJM editors on request
+    quote_provenance: browser_dom
+  - source: editorial-policies
+    quote: Because the authors of a manuscript are responsible for the accuracy, integrity, and originality
+      of the work, chatbots or other AI-assisted technologies cannot be listed as authors.
+    quote_provenance: browser_dom
+  - source: editorial-policies
+    quote: Authors must carefully review and edit all materials produced with AI, to prevent the submission
+      of authoritative-sounding output that is incorrect, incomplete, or biased.
     quote_provenance: browser_dom
 - axis: publisher_own_use
   permission: permitted_with_conditions

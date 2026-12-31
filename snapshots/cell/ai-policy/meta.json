@@ -1,13 +1,14 @@
 {
-  "name": "Cell",
-  "url": "https://www.cell.com/cell/information-for-authors/journal-policies",
-  "capture_method": "browser_dom",
-  "capture_scope": "The two AI sections of the rendered journal-policies page ('Declaration of generative AI and AI-assisted technologies in the manuscript preparation process' and 'Generative AI and figures, images, and artwork'), captured from the browser DOM on 20 November 2026; whitespace normalised. Excerpt of a longer page, not a raw HTTP response.",
-  "sha256": null,
-  "text_sha256": "eb7582bd59256061021a12e25fe8d8a19b9edb1847932d6e13673ea05682a053",
   "entity": "cell",
   "source": "ai-policy",
-  "fetched": "2026-11-20",
+  "url": "https://www.cell.com/cell/information-for-authors/journal-policies",
+  "capture_method": "browser_dom",
+  "capture_scope": "Browser excerpts captured on 31 December 2026. Includes manuscript preparation, figures, peer review and the separate code availability requirements. Whitespace normalised.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "a5099ec95a1623c9794347735ce2a2f8a5a590233b4006c60cf68bf4f9cedb66",
+  "bytes": 5823,
+  "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-11",
@@ -18,6 +19,16 @@
       "fetched": "2026-11-20",
       "text_sha256": "eb7582bd59256061021a12e25fe8d8a19b9edb1847932d6e13673ea05682a053",
       "capture_method": "browser_dom"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "af56fe04de4d029358b4788a20a4c618f1ba0bb1b92ef7232ef0124f2588124c"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "a5099ec95a1623c9794347735ce2a2f8a5a590233b4006c60cf68bf4f9cedb66"
     }
   ]
 }

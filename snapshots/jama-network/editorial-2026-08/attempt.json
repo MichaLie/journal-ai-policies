@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-02",
-  "url": "https://web.archive.org/web/20260812121424/https://jamanetwork.com/journals/jama/fullarticle/2852772",
+  "attempted": "2026-12-31",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/2852772",
   "method": "archive",
-  "status": "manual_review_due",
-  "detail": "https://jamanetwork.com/journals/jama/fullarticle/2852772"
+  "status": "manual",
+  "detail": "Checked against the current page. Earlier extract retained."
 }

@@ -7,14 +7,15 @@ policy_owner: lancet
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
 homepage: null
-notes: 'The Lancet''s Information for Authors (August 2026) gives general AI rules written for authors
-  preparing a manuscript for an Elsevier journal, plus rules for named sections of The Lancet. AI use is
-  not allowed in World Report and Perspectives; in Comments and Correspondence, AI may help only with
-  grammar and spelling, must not be used to translate at submission, and a breach leads to rejection.
-  Other AI use is declared in a separate statement at the end of the manuscript, editors may decide
-  whether the use is appropriate, and AI tools should not be listed or cited as authors. Authors should
-  also check an AI tool''s terms so that the tool gets only the right to provide the service to them,
-  with no right to train on their material.'
+notes: The Lancet's Information for Authors (August 2026) gives general AI rules written for authors preparing
+  a manuscript for an Elsevier journal, plus rules for named sections of The Lancet. AI use is not allowed
+  in World Report and Perspectives; in Comments and Correspondence, AI may help only with grammar and
+  spelling, must not be used to translate at submission, and a breach leads to rejection. Other AI use
+  is declared in a separate statement at the end of the manuscript, editors may decide whether the use
+  is appropriate, and AI tools should not be listed or cited as authors. Authors should also check an
+  AI tool's terms so that the tool gets only the right to provide the service to them, with no right to
+  train on their material. Readers using generative AI to identify, investigate or describe a potential
+  error should oversee the analysis and disclose the extent and nature of use in their request.
 sources:
 - id: info-for-authors
   url: https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors-1787150940677.pdf
@@ -25,10 +26,34 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: 2026-08
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-31'
   content_sha256: 115e07ebf9db7ad70221ba9f14fffafa0ab7c064ea26786f1714d0ecc45ac623
   adjudicated_sha256: null
   note: 'PDF of the Information for Authors; its page header gives the date as August 2026.'
+- id: editorial-policies
+  url: https://www.thelancet.com/editorial-policies
+  role: policy
+  audience: editors
+  status: current
+  authoritative: true
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: The Lancet Group editorial policies, use by editors, reviewers and readers raising corrections.
+  label: Editorial policies
+- id: peer-review
+  url: https://www.thelancet.com/peer-review
+  role: policy
+  audience: reviewers
+  status: current
+  authoritative: true
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: The Lancet Group peer review instructions, including confidentiality of a reviewer’s comments.
+  label: Peer review
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -153,7 +178,8 @@ policies:
     Direct creation of figures or artwork should be limited to demonstrating AI capabilities in specific
     contexts. Images duplicating copyrighted images, real people or identifiable products or brands must
     not be generated. Disclosure follows the general AI declaration, made in a separate statement at the
-    end of the manuscript. No AI use is allowed in World Report and Perspectives.
+    end of the manuscript. No AI use is allowed in World Report and Perspectives. For Comments and Correspondence,
+    only grammar and spelling assistance is permitted. This excludes generating figures.
   evidence:
   - source: info-for-authors
     quote: For figures, generative AI should be used primarily as a tool for brainstorming and suggesting
@@ -179,6 +205,10 @@ policies:
   - source: info-for-authors
     quote: Use of AI-assisted tools and generative AI is not allowed for the World Report and Perspectives
       sections.
+    quote_provenance: raw_bytes
+  - source: info-for-authors
+    quote: For Comments and Correspondence, the use of generative AI is permitted only to assist with
+      grammar and spelling
     quote_provenance: raw_bytes
 - axis: reference_gathering
   permission: permitted_with_conditions
@@ -299,11 +329,11 @@ policies:
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - dedicated_section
   rationale: unstated
-  conditions: Authors document the tool name and version, the purpose and the extent of their oversight.
-    Prompts are provided where applicable, and editors may ask for them. Retention of session records
-    is not stated.
+  conditions: Include a separate AI declaration at the end of the manuscript on submission. It appears
+    in the published work. Document tool, version, purpose and extent of oversight. Provide prompts when
+    applicable. Editors can also request them. No general session-retention rule is specified.
   evidence:
   - source: info-for-authors
     quote: Authors should document their use of AI, including the name and version of the AI tool used,
@@ -313,4 +343,49 @@ policies:
     quote: Prompts should be provided where applicable and editors reserve the right to ask authors for
       these.
     quote_provenance: raw_bytes
+  - source: info-for-authors
+    quote: Authors should disclose the use of AI tools for manuscript preparation in a separate AI declaration
+      statement at the end of their manuscript upon submission and this statement will appear in the published
+      work.
+    quote_provenance: raw_bytes
+- axis: reviewer_use
+  permission: prohibited
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: confidentiality
+  conditions: Do not use AI to generate a review. Never upload a manuscript, excerpts or your own review
+    comments to AI tools, even to improve readability. Reviewers retain responsibility for the assessment.
+  evidence:
+  - source: peer-review
+    quote: Reviewers should not upload the manuscript, or any part of it, into an AI tool as this may
+      violate the authors’ confidentiality and proprietary rights, and—where the manuscript contains personally
+      identifiable information—may breach data privacy rights.
+    quote_provenance: browser_dom
+  - source: peer-review
+    quote: reviewers should not upload their peer review comments into an AI tool, even if it is for the
+      purpose of improving language and readability.
+    quote_provenance: browser_dom
+  - source: editorial-policies
+    quote: Reviewers should not use AI tools to generate their reviews as these cannot substitute for
+      the reviewer’s own critical thinking and professional insights.
+    quote_provenance: browser_dom
+- axis: publisher_own_use
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: accountability
+  conditions: Editors occasionally use secure Elsevier-approved tools for internal summaries or checks
+    against reporting and editorial requirements. Editors check all outputs. AI does not critically evaluate
+    papers or make publication decisions.
+  evidence:
+  - source: editorial-policies
+    quote: Editors may occasionally utilise secure, Elsevier-approved AI tools to support their work—for
+      example creating summaries for internal use and checking for adherence to reporting guidelines and
+      editorial policies.
+    quote_provenance: browser_dom
+  - source: editorial-policies
+    quote: All AI outputs are carefully reviewed by editors for accuracy. Importantly, AI is not used
+      for critical evaluation of papers or to make editorial decisions, and editors retain full responsibility
+      for all content and publication choices.
+    quote_provenance: browser_dom
 coherence: []

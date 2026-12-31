@@ -1,10 +1,19 @@
 {
-  "name": "sage-licensing",
-  "url": "https://www.sagepub.com/tdm-ai-policy",
-  "final_url": "https://www.sagepub.com/tdm-ai-policy",
-  "sha256": "f46ca0118908979e3dd2f35f5753a43840dd53cdf09b0a380d2ad6e7c87caef0",
-  "text_sha256": "3f535a06cff5487898ef1da1bcbae50d784acd3c4d752a657f1b1a260d6a2487",
   "entity": "sage",
   "source": "tdm-ai",
-  "fetched": "2026-11-11"
+  "url": "https://www.sagepub.com/tdm-ai-policy",
+  "capture_method": "browser_dom",
+  "capture_scope": "Browser text captured on 31 December 2026. Policy heading and full TDM and AI policy body. Navigation and footer omitted. Whitespace normalised. No raw HTTP response is claimed.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "bbdbd1e94b68d9589fead7e6a5b0a28ffba6deb10b874d77b02ca8ed39c9ad37",
+  "bytes": 1621,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "bbdbd1e94b68d9589fead7e6a5b0a28ffba6deb10b874d77b02ca8ed39c9ad37"
+    }
+  ]
 }

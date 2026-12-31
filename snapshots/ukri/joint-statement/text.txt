@@ -1,0 +1,7 @@
+As research funders, our final funding decisions are underpinned by human oversight; we do not use generative AI tools to make funding decisions.
+
+We may use enterprise data protected (EDP) generative AI tools to process funding applications. These tools have been assessed for security and safety.
+
+However, we will not input confidential funding applications into publicly available versions of generative AI tools.
+
+UK Research and Innovation (UKRI), Wellcome Statement first published September 2023. June 2026 revisions include:

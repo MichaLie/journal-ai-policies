@@ -7,30 +7,29 @@ policy_owner: jama-network
 delegates_to_journal: false
 policy_architecture: per_task_matrix
 homepage: https://jamanetwork.com
-notes: Covers authors in JAMA and the JAMA Network specialty journals, published by the American Medical
-  Association. Revised guidance appeared as an editorial on 10 August 2026 (Flanagin, Perlis, Bibbins-Domingo;
-  doi:10.1001/jama.2026.16613) with a table grading fourteen kinds of AI use, and was added to the journals'
-  Instructions for Authors. The table marks AI use in peer review, and for author responses to peer reviewer
-  and editor comments, as not acceptable. The JAMA Instructions for Authors page labels its sections with
-  the journals they include or exclude. The site's copyright notice reserves rights for AI training, but
-  that notice is not part of the AI policy.
+notes: The 10 August 2026 editorial covers JAMA and the JAMA Network specialty journals. It marks peer
+  review and author responses to reviewers and editors as unacceptable uses. Separate reviewer instructions
+  explain the confidentiality and disclosure duties. The 7 December author instructions apply to JAMA.
+  Their standalone Audio and Video rules cover more than the clinical material named in the August editorial.
+  Check the instructions for the individual title.
 sources:
 - id: instructions-for-authors
   url: https://web.archive.org/web/20260819063831/https://jamanetwork.com/journals/jama/pages/instructions-for-authors
   role: policy
   audience: authors
-  status: current
-  authoritative: true
+  status: superseded
+  authoritative: false
   fetch_method: archive
   date_source: stated
   stated_date: '2026-07-29'
   last_verified: '2026-10-15'
   content_sha256: ea9289537ae5792a5ca9b7baaa4a7c3a89eb64b58be55181cd24679f19787a08
-  note: 'Dated Internet Archive copy of 19 August 2026, which states ''Last Updated: July 29, 2026''; the
-    live page was last checked on 20 November 2026.'
+  note: Historical instructions dated 29 July 2026 and archived on 19 August. The December author instructions
+    are used for current entries.
   adjudicated_sha256: 1b016f4853977c20c81486235f5eca17eb4d2c2147eed6afe8f841fc345e7d32
   live_url: https://jamanetwork.com/journals/jama/pages/instructions-for-authors
-  last_live_verified: '2026-12-02'
+  last_live_verified: '2026-12-31'
+  label: Historical instructions, July 2026
 - id: editorial-2026-08
   url: https://web.archive.org/web/20260812121424/https://jamanetwork.com/journals/jama/fullarticle/2852772
   role: guidance
@@ -43,11 +42,38 @@ sources:
   last_verified: '2026-10-15'
   content_sha256: 811a0929d768904195c205f4ed966a1ca979f2623b86f3b89b31d6ce6d19414c
   note: Dated Internet Archive copy of 12 August 2026 of the editorial (Flanagin A, Perlis RH, Bibbins-Domingo
-    K. Updated Guidance for Author Use of AI in Medical Publication. JAMA, published online 10 August 2026,
-    doi:10.1001/jama.2026.16613); the live page was last checked on 20 November 2026.
+    K. Updated Guidance for Author Use of AI in Medical Publication. JAMA, published online 10 August
+    2026, doi:10.1001/jama.2026.16613).
   adjudicated_sha256: 6675f00f71eb78680233c5c34262a033ae41f4e9ce0d0c8a9246d55cd589ad32
   live_url: https://jamanetwork.com/journals/jama/fullarticle/2852772
-  last_live_verified: '2026-12-02'
+  last_live_verified: '2026-12-31'
+  label: JAMA Network editorial and table, August 2026
+- id: author-instructions-december
+  url: https://jamanetwork.com/journals/jama/pages/instructions-for-authors
+  role: policy
+  audience: authors
+  status: current
+  authoritative: true
+  fetch_method: browser
+  date_source: stated
+  stated_date: '2026-12-07'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: JAMA’s author instructions, dated 7 December 2026. Includes the standalone Video and Audio sections.
+    The page date does not establish when each clause was adopted.
+  label: Instructions for Authors, December 2026
+- id: peer-review
+  url: https://jamanetwork.com/pages/guidance-and-benefits-for-peer-reviewers
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: true
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: JAMA Network guidance for peer reviewers, section on use of artificial intelligence.
+  label: Instructions for peer reviewers
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -57,91 +83,83 @@ policies:
   rationale: accountability
   conditions: Use to assist content creation, revision and formatting must be reported in the Acknowledgment
     with tool, version, manufacturer, dates of use, what it was used on, and confirmation of author responsibility.
-    Authors must review and confirm the accuracy of AI-generated content and take full responsibility for
-    it. Drafting Opinion manuscripts, Letters to the Editor, online Comments, A Piece of My Mind essays
+    Authors must review and confirm the accuracy of AI-generated content and take full responsibility
+    for it. Drafting Opinion manuscripts, Letters to the Editor, online Comments, A Piece of My Mind essays
     and poems with AI is not permitted. Using AI for author responses to peer reviewer and editor comments
-    is not acceptable. In the Reproduced and Re-created Material section, the instructions state that submitting
-    and publishing AI-created content is discouraged unless part of formal research design or methods, and
-    is not permitted without a clear description of the content and the tool. On the page this passage follows
-    per-journal Include/Exclude markers, so it is unclear which journals it covers. The editorial calls
-    author responsibility for the accuracy of all content a foundational tenet. AI tools do not qualify
-    for authorship.
+    is not acceptable. In the Reproduced and Re-created Material section, the instructions state that
+    submitting and publishing AI-created content is discouraged unless part of formal research design
+    or methods, and is not permitted without a clear description of the content and the tool. This passage
+    appears in JAMA’s own instructions. The editorial calls author responsibility for the accuracy of
+    all content a foundational tenet. AI tools do not qualify for authorship.
   evidence:
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: Use of AI, LLMs, chatbots, or similar technologies to assist with content creation, revision,
       and formatting must be reported in the Acknowledgment section.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Use of AI, LLM, and chatbots to draft Opinion manuscripts, Letters to the Editor, and Online
       Comments is not permitted.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: editorial-2026-08
     quote: Manuscript preparation Yes, provided the use is fully described in the Acknowledgment section
       and authors check for accuracy and take full responsibility for all content
     quote_provenance: raw_bytes
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: Use of AI, LLM, and chatbots to draft poems is not permitted.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: The submission and publication of content created by artificial intelligence, language models,
       machine learning, or similar technologies is discouraged, unless part of formal research design
       or methods, and is not permitted without clear description of the content that was created and the
       name of the model or tool, version and extension numbers, and manufacturer.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: This should include a description of the content that was created or edited and the name of
       the language model or tool, version and extension numbers, manufacturer, date(s) of use, and confirmation
       that the authors take responsibility for the integrity of the content generated.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Authors must review and confirm the accuracy of all content generated by artificial intelligence
       (AI), large language models (LLMs), chatbots, or similar technologies and must be accountable and
       take full responsibility for all content.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: occasional pieces express views and opinions on the myriad issues that affect the profession.
       Use of AI, LLM, and chatbots to draft this manuscript type is not permitted.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: editorial-2026-08
     quote: Author response to peer reviewer and editor comments No Author’s insights are prioritized
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
-    quote: 'Include: JNO and JHF Exclude: All other journals Comments: Paragraph ("Please verify that
-      all information and materials...") The submission and publication of content created by artificial
-      intelligence'
     quote_provenance: raw_bytes
   - source: editorial-2026-08
     quote: our guidance reaffirms the foundational tenet that authors must be responsible for the accuracy
       of all content submitted to journals, whether AI generated or assisted or produced solely by humans.
     quote_provenance: raw_bytes
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: Nonhuman artificial intelligence, language models, machine learning, or similar technologies
       do not qualify for authorship.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
 - axis: language_refinement
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - acknowledgements
   rationale: accountability
-  conditions: AI use to assist with writing, editing or revision is reported in the Acknowledgment. The
-    editorial table marks AI checking of grammar or spelling as acceptable with no disclosure needed;
-    the instructions exempt basic tools for checking grammar or spelling. AI checking of grammar and spelling
-    is permitted only after the initial text is written by humans. Authors must take full responsibility
-    for any content changed by such tools.
+  conditions: Basic grammar or spelling checks on human-written text need no disclosure. JAMA’s Acknowledgment
+    example also exempts basic reference checks. Report broader AI-assisted writing, editing and revision
+    in the Acknowledgment. Protect confidential content and take responsibility for changes.
   evidence:
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: Authors should report the use of artificial intelligence, language models, machine learning,
       or similar technologies to create content or assist with writing or editing of manuscripts in the
       Acknowledgment section
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Use of AI, LLMs, chatbots, or similar technologies to assist with content creation, revision,
       and formatting must be reported in the Acknowledgment section.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Note this guidance does not apply to basic tools for checking grammar or spelling.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: editorial-2026-08
     quote: Use of AI tools and software to check grammar and spelling or for translation is permitted,
       but only after the initial text is written by humans.
@@ -153,6 +171,10 @@ policies:
     quote: Authors must understand the risks of putting their content into an AI model and take full responsibility
       for any content changed by such tools.
     quote_provenance: raw_bytes
+  - source: author-instructions-december
+    quote: this does not include basic tools for checking grammar, spelling, references, etc.
+    quote_provenance: browser_dom
+  disclosure_label: Basic checks exempt · Broader editing reportable
 - axis: translation
   permission: permitted_with_conditions
   disclosure: required
@@ -180,31 +202,30 @@ policies:
     quote_provenance: raw_bytes
 - axis: reference_gathering
   permission: discouraged
-  disclosure: required
-  disclosure_location:
-  - methods
-  - acknowledgements
+  disclosure: not_addressed
+  disclosure_location: []
   rationale: quality
-  conditions: The table grades AI use for bibliographic references 'Discouraged'. The instructions say
-    AI should not be used to generate or format references, as these tools may cause problems with the
-    accuracy and integrity of cited references, and that standard reference managers may be used instead.
-    AI-assisted literature search is acceptable if fully described in Methods for research reports and
-    in the Acknowledgment for other manuscripts, with authors checking accuracy and taking full responsibility.
+  conditions: JAMA discourages AI generation or formatting of bibliographic references. Use a standard
+    reference manager and check accuracy, completeness and citations. Basic reference checks are exempt
+    under the Acknowledgment guidance. The separate disclosure rule for a literature search is listed
+    under research use.
   evidence:
   - source: editorial-2026-08
     quote: Bibliographic references Discouraged AI tools may cause problems with the accuracy and integrity
       of cited references; standard reference managers may be used instead
     quote_provenance: raw_bytes
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: AI, LLM, and chatbots should not be used to generate or format references as these tools may
       cause problems with the accuracy and integrity of cited references; standard reference managers
       may be used instead.
-    quote_provenance: raw_bytes
-  - source: editorial-2026-08
-    quote: Literature search Yes, provided the use is fully described in the Methods section for reports
-      of research and the Acknowledgment section for other types of manuscripts and that authors check
-      for accuracy and take full responsibility for all content
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: Authors are responsible for the accuracy and completeness of their references and for correct
+      text citation.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: this does not include basic tools for checking grammar, spelling, references, etc.
+    quote_provenance: browser_dom
 - axis: illustrative_images
   permission: prohibited
   disclosure: required
@@ -212,29 +233,27 @@ policies:
   - methods
   - figure_caption
   rationale: quality
-  conditions: Scope is clinical images and clinical illustrations, and clinical video and audio. The exception
-    is use as part of formal research design or methods, which must be fully disclosed; the instructions
-    name the Methods section for AI use that is part of formal research design or methods. The editorial
-    permits replacing nonclinically relevant background in photographs with a solid colour; the adjustment
-    and the AI or software (name and version) must be described in the figure legend, and the original unedited
-    photographs provided for editorial review. The stated ground is concern about accuracy, clinical fidelity
-    and demographic representational bias in AI-generated images. No figure-specific rule is given for non-clinical
-    illustrations. The Reproduced and Re-created Material paragraph discourages AI-created content unless
-    it is part of formal research design or methods, and it is unclear which journals it covers.
+  conditions: JAMA bars submission of clinical images and clinical illustrations, and any audio or video,
+    created or altered with AI, machine learning or similar tools, except as part of fully disclosed formal
+    research design or methods. Report research use in Methods. The separate photography rule allows replacing
+    a background that has no clinical relevance with a solid colour. Describe the change in the legend,
+    name the software and version and supply the unedited original for review. This does not authorise
+    AI editing. The August network editorial refers specifically to clinical audio and video. Its concerns
+    include accuracy, fidelity and demographic bias.
   evidence:
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: Submission of clinical images and clinical illustrations created or manipulated by AI, LLM,
       and chatbots is not permitted, unless part of formal research design or methods, which must be fully
       disclosed.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: editorial-2026-08
     quote: This policy also applies to the submission of clinical video and audio files.
     quote_provenance: raw_bytes
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: Authors should report the use of artificial intelligence, language models, machine learning,
       or similar technologies to create content or assist with writing or editing of manuscripts in the
       Acknowledgment section or Methods section if this is part of formal research design or methods.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: editorial-2026-08
     quote: We also share concerns about the accuracy, clinical fidelity, and demographic representational
       bias in AI-generated images.
@@ -245,42 +264,75 @@ policies:
       with indication of the AI or software (name and version number) used, and the original unedited
       photographs must be provided for editorial review.
     quote_provenance: raw_bytes
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: The submission and publication of content created by artificial intelligence, language models,
       machine learning, or similar technologies is discouraged, unless part of formal research design
       or methods, and is not permitted without clear description of the content that was created and the
       name of the model or tool, version and extension numbers, and manufacturer.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
-    quote: 'Include: JNO and JHF Exclude: All other journals Comments: Paragraph ("Please verify that
-      all information and materials...") The submission and publication of content created by artificial
-      intelligence'
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: The submission of video created or manipulated by artificial intelligence, machine learning
+      tools, or similar technologies is not permitted, unless part of formal research design or methods,
+      which must be fully disclosed.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: The submission of audio created or manipulated by artificial intelligence, machine learning
+      tools, or similar technologies is not permitted, unless part of formal research design or methods,
+      which must be fully disclosed.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: Replacement of nonclinically relevant background with a solid color background in photographs
+      is permitted, provided that this is described in the figure legend along with the software (name
+      and version number) used and that the original unedited photographs are provided for editorial review.
+    quote_provenance: browser_dom
+  permission_label: Prohibited outside formal research
+  disclosure_label: Research disclosure required
+  location_note: Methods for research. Figure legend for permitted photograph adjustments
 - axis: data_presentation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - figure_caption
   rationale: accountability
-  conditions: Use must be fully described in the figure legend; authors check accuracy and take full responsibility.
+  conditions: For formatting reported data, the network editorial table requires a full description in
+    the figure legend. Check accuracy and take responsibility. JAMA’s separate manuscript-preparation
+    rule covers general formatting in the Acknowledgment.
   evidence:
   - source: editorial-2026-08
     quote: Formatting data or graphic visualization of research data or results Yes, provided that use
       is fully described in the figure legend and authors check for accuracy and take full responsibility
       for all content
     quote_provenance: raw_bytes
+  - source: author-instructions-december
+    quote: Use of AI, LLMs, chatbots, or similar technologies to assist with content creation, revision,
+      and formatting must be reported in the Acknowledgment section.
+    quote_provenance: browser_dom
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - figure_caption
-  rationale: unstated
-  conditions: Name and version number of the AI or software in the figure legend.
+  - methods
+  rationale: accountability
+  conditions: The editorial table requires a full description of AI use in the figure legend. Include
+    the AI or software name and version. Check the result and take responsibility for accuracy. If creating
+    graphs is part of the research method, describe it in Methods too.
   evidence:
   - source: editorial-2026-08
     quote: Use of AI to generate graphic visualization of research data or results is permitted, provided
       that the AI or software (name and version number) used is included in the figure legend.
     quote_provenance: raw_bytes
+  - source: editorial-2026-08
+    quote: Formatting data or graphic visualization of research data or results Yes, provided that use
+      is fully described in the figure legend and authors check for accuracy and take full responsibility
+      for all content
+    quote_provenance: raw_bytes
+  - source: author-instructions-december
+    quote: Describe how AI was used for specific aspects of the study (eg, to generate or refine study
+      hypotheses, assist in the generation of a list of adjustment variables, create graphs to show visual
+      relationships).
+    quote_provenance: browser_dom
+  location_note: Figure legend, plus Methods for research use
 - axis: passing_off
   permission: prohibited
   disclosure: not_addressed
@@ -297,61 +349,101 @@ policies:
   disclosure: required
   disclosure_location:
   - methods
+  - figure_caption
+  - acknowledgements
   rationale: reproducibility
-  conditions: Follow the relevant reporting guideline; describe each use in Methods; for LLM studies give
-    platform, version, manufacturer, dates and prompts; for ML give training/validation data, metrics,
-    bias and subgroup analyses; data-sharing statement including code. Avoid identifiable patient information
-    in text, tables and figures. If copyrighted content was entered into the AI model, include the permission
-    or licence and describe it in Methods; state rights to publish AI-generated content in Methods or
-    in the figure or multimedia legend.
+  conditions: Explain each use in Methods and follow study-specific reporting guidance. Give the LLM platform,
+    tool, version, manufacturer, dates and prompt sequence including revisions. For machine learning,
+    describe data sources, training and validation, prospective use, models, assumptions and metrics.
+    Report missing-data handling, ethics review, bias checks, relevant subgroup tests and plans to share
+    data and code. Protect patient identity. Describe permissions for copyrighted inputs in Methods and
+    provide a copy. State publication rights for generated material in Methods or the relevant figure
+    or multimedia legend. Report performance, uncertainty, errors and bias in Results. Discuss bias, accuracy,
+    safeguards and generalisability. The editorial table places literature searches in Methods for research
+    reports and Acknowledgment for other manuscripts.
   evidence:
   - source: editorial-2026-08
     quote: Research Yes, provided the use is fully described in the Methods section and reporting guidance
       is followed and authors take full responsibility for all content
     quote_provenance: raw_bytes
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: Describe how AI was used for specific aspects of the study (eg, to generate or refine study
       hypotheses, assist in the generation of a list of adjustment variables, create graphs to show visual
       relationships).
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Follow relevant reporting guidelines for specific study designs when they exist and report
       each recommended guideline element with sufficient detail to enable reproducibility.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: For studies using LLMs, provide the name of the platform or program, tool, version, and manufacturer;
       specify dates and prompt(s) used and their sequence and any revisions to prompts in response to
       initial outputs.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: For studies reporting ML and algorithm development, include details about data sets used for
       development, training, and validation.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Indicate the metric used to evaluate the performance of the algorithms, including bias, discrimination,
       calibration, reclassification, and others as appropriate.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Indicate, when appropriate, if sensitivity analyses were performed to explore the performance
       of the AI model in vulnerable or underrepresented subgroups.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Provide a data sharing statement, including if code will be shared.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Avoid inclusion of identifiable patient information in text, tables, and figures.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: If content protected by copyright was entered into the AI model by authors, include a copy
       of the permission or license from the copyright owner and describe this permission/license in the
       Methods section.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: If content (text, images, multimedia) generated by AI is included in a submitted manuscript
       or supplemental material, indicate rights or permissions to publish that content as determined by
       the AI service or owner in the Methods section or in the legend(s) of any AI-generated figures or
       multimedia.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: Clearly state if algorithms were trained and tested only on previously collected or existing
+      data sets or if the study includes prospective deployment.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: Include the ML model and describe the variables and outcome(s) and selection of the fine-tuning
+      parameters. Describe any assumptions involved (eg, log linearity, proportionality) and how these
+      assumptions were tested.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: Indicate the methods used to address missing data. Indicate institutional review board/ethics
+      review, approval, waiver, or exemption. Describe methods or analyses included to address and manage
+      AI-related methodologic bias and inaccuracy of AI-generated content.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: When reporting comparisons, provide performance assessments (eg, against standard of care),
+      include effect sizes and measures of uncertainty (eg, 95% CIs) and other measurements such as likelihood
+      ratios, and include information about performance errors, inaccurate or missing data, and sufficient
+      detail for others to reproduce the findings.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: Report the results of analyses to address methodologic bias and population representation.
+    quote_provenance: browser_dom
+  - source: author-instructions-december
+    quote: Discuss the potential for AI-related bias and what was done to identify and mitigate such bias.
+      Discuss the potential for inaccuracy of AI-generated content and what was done to identify and manage
+      this. Discuss generalizability of findings across populations
+    quote_provenance: browser_dom
+  - source: editorial-2026-08
+    quote: Literature search Yes, provided the use is fully described in the Methods section for reports
+      of research and the Acknowledgment section for other types of manuscripts and that authors check
+      for accuracy and take full responsibility for all content
     quote_provenance: raw_bytes
+  location_note: Methods. Rights may appear in the legend. Searches for non-research manuscripts go in
+    Acknowledgment
 - axis: audit_trail
   permission: permitted_with_conditions
   disclosure: required
@@ -363,72 +455,83 @@ policies:
     Methods. For manuscript preparation: tool, version, manufacturer and dates in the Acknowledgment.
     No requirement to archive session records.'
   evidence:
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: For studies using LLMs, provide the name of the platform or program, tool, version, and manufacturer;
       specify dates and prompt(s) used and their sequence and any revisions to prompts in response to
       initial outputs.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: 'If AI, LLM, or chatbots were used to assist with content creation, revision, or formatting,
       the following should be reported in the Acknowledgment section: Name of the AI software platform,
       program, or tool Version and extension numbers Manufacturer Date(s) of use'
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: report each recommended guideline element with sufficient detail to enable reproducibility
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
 - axis: reviewer_use
   permission: prohibited
-  disclosure: not_addressed
-  disclosure_location: []
+  disclosure: required
+  disclosure_location:
+  - unspecified
   rationale: confidentiality
-  conditions: 'The table marks peer review as not acceptable use: entering a manuscript or the reviewer''s
-    summary into an external AI tool or LLM is a violation of confidentiality. The instructions tell reviewers
-    not to submit confidential manuscripts, abstracts or other text into a chatbot, language model or
-    similar tool.'
+  conditions: The August editorial table says no to AI in peer review. Never enter manuscript text, an
+    abstract or your review into a chatbot or similar tool. Separate reviewer instructions say that if
+    you consult an AI resource consistently with confidentiality, you must identify the model or tool
+    and describe its use. This duty gives no general permission to delegate review.
   evidence:
   - source: editorial-2026-08
     quote: Peer review No Entering an author’s manuscript or the reviewer’s summary of the manuscript
       into an external AI tool or LLM is a violation of confidentiality
     quote_provenance: raw_bytes
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: Reviewers are instructed to not submit confidential manuscripts, abstracts, or other text into
       a chatbot, language model, or similar tool.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
+  - source: peer-review
+    quote: Peer reviewers should not enter any part of the manuscript or abstract or the text of your
+      peer review into a chatbot, language model, or similar tool as doing so would violate the journal’s
+      confidentiality agreement with authors and reviewers.
+    quote_provenance: browser_dom
+  - source: peer-review
+    quote: If a peer reviewer uses an AI tool as a resource for the review in a way that does not violate
+      the journal’s confidentiality policy, the reviewer must provide the name of the model/tool and how
+      it was used.
+    quote_provenance: browser_dom
+  permission_label: Peer review prohibited in August table
+  disclosure_label: Disclose any confidentially permitted help
+  location_note: Identify the tool and use. No specific location stated
 - axis: due_process
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: Trigger and consequence are stated, as content may be rejected or subject to postpublication
-    corrective action if incomplete disclosure or failure to disclose AI use is detected during the editorial
-    process or after publication. Contact with the author is stated in the Image Integrity section, which
-    also holds the rule on AI-created or AI-manipulated clinical images; when inappropriate images or image
-    adjustments are detected, authors are asked for an explanation and for the image as originally captured.
-    This step covers all inappropriate images and is not limited to AI. The AI provisions do not point
-    to a route of appeal; the instructions give a general appeals route for decisions.
+  conditions: Incomplete or missing disclosure can lead to rejection or corrective action after publication.
+    For suspected image problems, editors seek an explanation and the original image. The AI provisions
+    specify no general threshold, equivalent contact process for all other cases or separate right of
+    appeal. A general appeals process exists.
   evidence:
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: If incomplete disclosure or failure to disclose use of AI is detected during the editorial
       process or after publication, content may be rejected or subject to postpublication corrective action.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
   - source: editorial-2026-08
     quote: If incomplete disclosure or failure to disclose use of AI is detected during the editorial
       process or after publication, content may be rejected or subject to postpublication corrective action.
     quote_provenance: raw_bytes
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: The submission of clinical images and clinical illustrations created or manipulated by artificial
       intelligence, machine learning tools, or similar technologies is not permitted, unless part of formal
       research design or methods, which must be fully disclosed.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: When inappropriate images or image adjustments are detected by the journal staff, authors will
       be asked for an explanation and will be requested to submit the image as originally captured prior
       to any adjustment, cropping, or labeling.
-    quote_provenance: raw_bytes
-  - source: instructions-for-authors
+    quote_provenance: browser_dom
+  - source: author-instructions-december
     quote: Authors may appeal decisions. All appeals are reviewed by the editor in chief, on a case-by-case
       basis, or a designated editor if the editor in chief is recused from the review.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
 - axis: detection_screening
   permission: not_addressed
   disclosure: not_addressed
@@ -437,10 +540,10 @@ policies:
   conditions: The instructions and the editorial both speak of non-disclosure being 'detected' but neither
     says whether AI-text screening is run or whether authors are told.
   evidence:
-  - source: instructions-for-authors
+  - source: author-instructions-december
     quote: If incomplete disclosure or failure to disclose use of AI is detected during the editorial
       process or after publication, content may be rejected or subject to postpublication corrective action.
-    quote_provenance: raw_bytes
+    quote_provenance: browser_dom
     evidence_role: documents_absence
   - source: editorial-2026-08
     quote: If incomplete disclosure or failure to disclose use of AI is detected during the editorial

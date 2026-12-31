@@ -1,0 +1,19 @@
+{
+  "entity": "nih",
+  "source": "controlled-data",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-081.html",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "c30105e632d30e137b83992eab99b2b53a100b10e40625874c10fea70fcc8d21",
+  "bytes": 839,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "c30105e632d30e137b83992eab99b2b53a100b10e40625874c10fea70fcc8d21"
+    }
+  ]
+}

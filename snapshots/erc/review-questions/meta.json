@@ -1,0 +1,19 @@
+{
+  "entity": "erc",
+  "source": "review-questions",
+  "url": "https://erc.europa.eu/system/files/2026-03/Use-AI-grant-proposal-evaluation.pdf",
+  "capture_method": "pdf_excerpt",
+  "capture_scope": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "86ad9ad43826b7d3762a3d3760c3ffe55c58ef7a8dd51d0abd05423c584842e6",
+  "bytes": 600,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "86ad9ad43826b7d3762a3d3760c3ffe55c58ef7a8dd51d0abd05423c584842e6"
+    }
+  ]
+}

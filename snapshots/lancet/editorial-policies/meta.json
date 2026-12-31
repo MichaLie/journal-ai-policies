@@ -1,0 +1,19 @@
+{
+  "entity": "lancet",
+  "source": "editorial-policies",
+  "url": "https://www.thelancet.com/editorial-policies",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "1d367145dea1ac5994b2a4f85a89eee65c33985cca355ca18f7aa9d8db1deb55",
+  "bytes": 841,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "1d367145dea1ac5994b2a4f85a89eee65c33985cca355ca18f7aa9d8db1deb55"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "entity": "nih",
+  "source": "peer-review-integrity",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-22-044.html",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "68b397baf68578f3a1842250240d19a2c3b7e629d52c5827153ef65fe5fb1370",
+  "bytes": 233,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "68b397baf68578f3a1842250240d19a2c3b7e629d52c5827153ef65fe5fb1370"
+    }
+  ]
+}

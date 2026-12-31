@@ -64,6 +64,19 @@ class MonitoringTests(unittest.TestCase):
         self.run_fetch((changed, "200", self.source["url"]))
         self.assertEqual(self.run_diff()[0], 2)
 
+    def test_unsigned_addition_is_visible_until_review(self):
+        self.source["adjudicated_sha256"] = None
+        change = self.good.replace(b"</p>", b" Declare this in the cover letter.</p>")
+        for _ in range(2):
+            self.assertEqual(self.run_fetch((change, "200", self.source["url"])), 0)
+            code, queue = self.run_diff()
+            self.assertEqual(code, 2)
+            self.assertEqual(queue["awaiting_first_signoff"], 1)
+            self.assertTrue(queue["unsigned_sources"][0]["differs_from_first"])
+            self.assertEqual(queue["unsigned_sources"][0]["source"], "sample/policy")
+            self.assertFalse(queue["review_queue"])
+        self.assertIsNone(self.source["adjudicated_sha256"])
+
     def test_failed_fetch_preserves_good_snapshot_and_is_not_unchanged_success(self):
         self.assertEqual(self.run_fetch((None, "HTTP 403", None)), 1)
         self.assertEqual((self.folder / "content.bin").read_bytes(), self.good)
@@ -72,6 +85,14 @@ class MonitoringTests(unittest.TestCase):
         self.assertEqual(queue["retrieval_failures"][0]["detail"], "HTTP 403")
         self.assertEqual(self.run_fetch((self.good, "200", self.source["url"])), 0)
         self.assertEqual(self.run_diff()[0], 0)
+
+    def test_unavailable_page_does_not_replace_a_policy(self):
+        for title in (b"Application Unavailable", b"Page Unavailable"):
+            with self.subTest(title=title):
+                body = b"<title>" + title + b"</title><h1>Try again later.</h1>"
+                self.assertEqual(self.run_fetch((body, "200", self.source["url"])), 1)
+                self.assert_evidence_kept()
+                self.assertEqual(self.run_diff()[1]["retrieval_failures"][0]["detail"], "UNAVAILABLE PAGE")
 
     def test_http_200_challenge_does_not_overwrite_evidence(self):
         challenge = b"<html><title>Client Challenge</title>Please enable JavaScript to proceed.</html>"

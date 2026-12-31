@@ -7,11 +7,12 @@ policy_owner: acs
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
 homepage: null
-notes: One ACS Publications policy covers authors, editors and peer reviewers. Peer reviewers must not use
-  generative AI to generate, draft or revise their reports, and editors must not hand editorial judgement
+notes: One ACS Publications policy covers authors, editors and peer reviewers. Peer reviewers must not
+  use generative AI to generate, draft or revise their reports, and editors must not hand editorial judgement
   or decisions to it. Confidential manuscript material may go only into AI tools that ACS has authorised
   and built into its editorial or peer review systems. AI-generated images cannot be used in Table of
-  Contents graphics.
+  Contents graphics. The optional ACS summarisation licence expressly excludes training, fine-tuning and
+  optimising large language models. This restriction applies to that licence.
 sources:
 - id: ai-policy
   url: https://researcher-resources.acs.org/publish/aipolicy
@@ -21,10 +22,22 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: stated
-  last_verified: '2026-11-20'
-  content_sha256: 6b2ba6c4f1aa11fc61b7c2948fcd3726e33726a2896bb80b721547e120b0e5c7
+  last_verified: '2026-12-31'
+  content_sha256: 0960374b222b20e92ed581d9d0e36074f15f5196e2a64480f23c999c5731c86a
   note: null
   stated_date: '2026-11-06'
+- id: summarisation-licence
+  url: https://solutions.acs.org/data-as-a-service-offerings/
+  role: information
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: The optional AI summarisation licence covers specific research uses.
+  label: AI summarisation licence, expanded FAQ
 policies:
 - axis: language_refinement
   permission: permitted_with_conditions
@@ -97,8 +110,9 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: accountability
-  conditions: Supporting literature searches is a permitted use. Generative AI may not create substantial
-    amounts of literature review content. Authors must ensure appropriate attribution or citation.
+  conditions: ACS allows assistance with literature searches and requires verification and appropriate
+    attribution. This does not authorise generating substantial review content or inventing, changing
+    or embellishing references. Check every suggestion before citing it.
   evidence:
   - source: ai-policy
     quote: Permitted uses include improving the language, readability, or organization of the authors’
@@ -115,8 +129,11 @@ policies:
       and that it does not plagiarize others’ work and contains appropriate attribution or citation.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Authors remain fully responsible for their submission, including any AI-generated material contained
-      within it.
+    quote: Authors remain fully responsible for their submission, including any AI-generated material
+      contained within it.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Authors must review and verify all AI-assisted content.
     quote_provenance: raw_bytes
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -210,12 +227,10 @@ policies:
   - methods
   - figure_caption
   rationale: unstated
-  conditions: Generative AI may not create, alter or enhance any image that represents research results.
-    The restriction does not apply where AI or machine learning is part of the research methodology, such
-    as AI-based image reconstruction, if fully described in the Methods section with original data available
-    on request. Standard image processing is permitted if applied to the entire image without obscuring,
-    removing or introducing features, and must be disclosed in the Methods section or figure caption.
-    Disclosure applies only to these permitted exceptions.
+  conditions: Do not create, alter or enhance images representing research results with generative AI.
+    For AI used as part of the research methodology, describe it fully in Methods and supply original
+    data on request. Standard whole-image processing must preserve features and be disclosed in Methods
+    or the caption.
   evidence:
   - source: ai-policy
     quote: Authors may not use generative AI to create, alter, or enhance (i) a paper’s underlying data
@@ -231,6 +246,9 @@ policies:
     quote: Standard image processing is permitted if it is applied to the entire image, does not obscure,
       remove, or introduce features, and is disclosed in the Methods section or figure caption.
     quote_provenance: raw_bytes
+  permission_label: Prohibited outside research methods
+  disclosure_label: Disclose exceptions
+  location_note: Methods for research. Standard processing in Methods or the caption
 - axis: passing_off
   permission: prohibited
   disclosure: not_addressed
@@ -282,64 +300,64 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: Reviewers remain responsible for all comments and recommendations and must not use generative
-    AI to generate, draft or revise their reports. Confidential materials may be shared only with AI
-    tools that ACS has authorized and integrated into its review systems. Sharing confidential materials
-    with any other AI tool is a breach of confidentiality. ACS may respond to violations by removing a
-    reviewer from the peer review process or suspending or terminating reviewer privileges.
+  conditions: Do not share submissions, reports, correspondence or other confidential material with unauthorised
+    AI tools. The limited exception for tools ACS has authorised and integrated into its own systems grants
+    no general upload right. Reviewers must not use generative AI to generate, draft or revise reports.
+    They remain responsible for all comments and recommendations.
   evidence:
   - source: ai-policy
     quote: peer reviewers remain responsible for all comments and recommendations provided during peer
       review and must not use generative AI tools to generate, draft, or revise their peer review reports.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Submissions, associated data, peer review reports, author and reviewer correspondence, and other
-      materials obtained through the editorial and peer review processes constitute confidential materials.
+    quote: Submissions, associated data, peer review reports, author and reviewer correspondence, and
+      other materials obtained through the editorial and peer review processes constitute confidential
+      materials.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Editors and peer reviewers must maintain the confidentiality of such materials and must not upload,
-      share, or disclose them to AI tools or platforms other than those that ACS has authorized and integrated
-      into its editorial or peer review system(s)
+    quote: Editors and peer reviewers must maintain the confidentiality of such materials and must not
+      upload, share, or disclose them to AI tools or platforms other than those that ACS has authorized
+      and integrated into its editorial or peer review system(s)
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: Where confidential materials are uploaded, shared, or disclosed to an AI tool or platform other
-      than an ACS-Authorized Tool, such use will constitute a breach of confidentiality and violation of
-      this policy.
+      than an ACS-Authorized Tool, such use will constitute a breach of confidentiality and violation
+      of this policy.
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: In response to an editor’s or peer reviewer’s violation of this policy, ACS may take such actions
       it deems appropriate, including but not limited to removal from the peer review process and suspension
       or termination of reviewer or editor privileges.
     quote_provenance: raw_bytes
+  permission_label: No report generation or rewriting
 - axis: publisher_own_use
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: Editors remain responsible for all editorial assessments and decisions and must not delegate
-    editorial judgement or decision-making to generative AI. Confidential materials may be shared only
-    with ACS-Authorized Tools integrated into its editorial or peer review systems; sharing them with any
-    other AI tool is a breach of confidentiality. ACS may respond to violations by suspending or terminating
-    editor privileges. The policy names ACS-Authorized Tools but does not describe these tools or how ACS
-    itself uses AI on submitted manuscripts.
+  conditions: Do not share submissions, reports, correspondence or other confidential material with unauthorised
+    AI tools. The limited exception for tools ACS has authorised and integrated into its own systems grants
+    no general upload right. Editors must not delegate assessment, judgement or decision-making to generative
+    AI.
   evidence:
   - source: ai-policy
     quote: Editors remain responsible for all editorial assessments and decisions and must not delegate
       editorial judgment or decision-making to a generative AI tool.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Submissions, associated data, peer review reports, author and reviewer correspondence, and other
-      materials obtained through the editorial and peer review processes constitute confidential materials.
+    quote: Submissions, associated data, peer review reports, author and reviewer correspondence, and
+      other materials obtained through the editorial and peer review processes constitute confidential
+      materials.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Editors and peer reviewers must maintain the confidentiality of such materials and must not upload,
-      share, or disclose them to AI tools or platforms other than those that ACS has authorized and integrated
-      into its editorial or peer review system(s)
+    quote: Editors and peer reviewers must maintain the confidentiality of such materials and must not
+      upload, share, or disclose them to AI tools or platforms other than those that ACS has authorized
+      and integrated into its editorial or peer review system(s)
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: Where confidential materials are uploaded, shared, or disclosed to an AI tool or platform other
-      than an ACS-Authorized Tool, such use will constitute a breach of confidentiality and violation of
-      this policy.
+      than an ACS-Authorized Tool, such use will constitute a breach of confidentiality and violation
+      of this policy.
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: In response to an editor’s or peer reviewer’s violation of this policy, ACS may take such actions

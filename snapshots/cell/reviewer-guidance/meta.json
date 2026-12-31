@@ -1,0 +1,19 @@
+{
+  "entity": "cell",
+  "source": "reviewer-guidance",
+  "url": "https://www.cell.com/reviewers",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "4d52599794222275fe4bf2f6c5bbdd6ff7eecc35c9327d11f12121c88bd21b91",
+  "bytes": 569,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "4d52599794222275fe4bf2f6c5bbdd6ff7eecc35c9327d11f12121c88bd21b91"
+    }
+  ]
+}

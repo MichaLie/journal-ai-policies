@@ -1,0 +1,7 @@
+If AI helps select studies for an evidence synthesis, extract research data, write code used to produce results, or perform analyses, its contribution belongs in the Methods and supporting materials.
+
+Authors should identify the tool and version, explain its role, and provide relevant prompts, settings, code, and verification procedures in sufficient detail to support evaluation and reproducibility.
+
+AI must not be used to create or alter images that present research results, except when AI image processing is part of the research methods and is reported as such.
+
+AI may assist with illustrative figures, provided authors verify their scientific accuracy and clearly distinguish them from images documenting study findings.

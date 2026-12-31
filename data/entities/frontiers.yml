@@ -7,17 +7,12 @@ policy_owner: frontiers
 delegates_to_journal: false
 policy_architecture: prose
 homepage: null
-notes: Frontiers' AI policy applies to the use of AI in conducting research, preparing manuscripts and
-  evaluating manuscripts, with separate guidance for authors and for editors and reviewers. Authors are
-  asked during submission to disclose any use of AI in their research or manuscript preparation, and any
-  disclosed use is published with the final article. Authors should describe uses affecting the research
-  methods, analysis or interpretation in the methods section, and should protect confidential, sensitive
-  and unpublished information. As a general rule, editors and reviewers should not use external AI tools;
-  Frontiers provides internal AI tools in a secure, closed and monitored environment. The policy refers
-  authors, editors and reviewers to the Frontiers AI Playbook and the Frontiers BE WISE framework, which
-  are separate pages linked from the policy page and are not recorded here. The policy page also asks
-  that clinical trials with AI components follow the CONSORT-AI extension and that clinical study protocols
-  with an AI component follow the SPIRIT-AI extension.
+notes: Frontiers asks authors about research and manuscript use at submission and publishes the disclosure.
+  For AI-generated or edited text and visuals, name the technology, version, model and source in Acknowledgements
+  and also in Methods when applicable. Protect unpublished or sensitive material and independently check
+  outputs. External tools are generally discouraged for review. Frontiers provides monitored internal
+  tools. Clinical trials with AI components should follow CONSORT-AI and clinical study protocols evaluating
+  AI interventions should follow SPIRIT-AI.
 sources:
 - id: ai-policy
   url: https://www.frontiersin.org/guidelines/policies-and-publication-ethics
@@ -27,26 +22,104 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-12-02'
-  content_sha256: dda157cfb2e72fb38e2435917859b52d9436ba9f032cd538cd99260c38cda882
+  last_verified: '2026-12-31'
+  content_sha256: 3e1323bfdd49f6534ae550b043a15e8e6d32dc60b86ed259900a36e744616928
   note: null
   adjudicated_sha256: 74bbdd1b1cc11f515e276c02a43b45eadeb1dd8ce57e42259d9bcd4a46614f79
+- id: be-wise-framework
+  url: https://www.frontiersin.org/ai-playbook/be-wise-framework
+  role: guidance
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: http
+  date_source: none
+  last_verified: '2026-12-31'
+  note: Supplementary guidance linked from the publisher’s policy. The policy governs submissions.
+  content_sha256: 7258c0ff3c4caddd93ac4143aed0dac575668381ff502f7090eeea562ca00390
+- id: ai-playbook
+  url: https://www.frontiersin.org/ai-playbook/home
+  role: guidance
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: http
+  date_source: none
+  last_verified: '2026-12-31'
+  note: Supplementary guidance linked from the publisher’s policy. The policy governs submissions.
+  content_sha256: 197948290004ead872446a7b8bdd21f7e5df4aae46337227ed3a75035fe1b1f5
+- id: work-with-right-tools
+  url: https://www.frontiersin.org/ai-playbook/be-wise-framework/work-with-right-tools
+  role: guidance
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: http
+  date_source: none
+  last_verified: '2026-12-31'
+  note: Supplementary guidance linked from the publisher’s policy. The policy governs submissions.
+  content_sha256: 60bd73824c30791b7cf6b9e8ed6305e94cf93e916896e626af7d8974fbeb3e3b
+- id: review-decision-making
+  url: https://www.frontiersin.org/ai-playbook/research-stages/review-decision-making
+  role: guidance
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: http
+  date_source: none
+  last_verified: '2026-12-31'
+  note: Supplementary guidance linked from the publisher’s policy. The policy governs submissions.
+  content_sha256: 6ec034aff382592ecad393131502fef17503a809c3860b9a2aa9a46554fb6608
+  label: Review and decision-making
+- id: author-guidelines
+  url: https://www.frontiersin.org/guidelines/author-guidelines
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Author guidelines on generative AI, including manuscript placement and optional supplementary
+    material.
+  label: Author guidelines
+- id: checking-citations
+  url: https://www.frontiersin.org/ai-playbook/research-stages/reporting-figures-citations
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: AI Playbook, reporting, figures and citations. Verify references against the original.
+  label: Reporting, figures and citations
+- id: review-process
+  url: https://www.frontiersin.org/guidelines/reviewer-guidelines
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Reviewer guidance on initial validation and human checks.
+  label: Review guidance
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - acknowledgements
+  - methods
   rationale: accountability
-  conditions: AI tools may support the work of authors but must not replace human judgement or oversight.
-    AI tools cannot be listed as authors, because they cannot take responsibility for the work or meet
-    authorship criteria. Authors remain fully responsible for the accuracy, integrity and content of their
-    manuscript, including content generated or refined using AI, and should independently verify all AI-assisted
-    content. Authors should disclose the tool, version, purpose and verification undertaken. Separately,
-    authors are asked during submission to disclose any use of AI in their research or manuscript preparation;
-    the policy does not say whether the submission question asks for those details. Any disclosed use
-    is published with the final article. The policy names no place in the manuscript for the disclosure,
-    other than the methods section for uses affecting the research methods, analysis or interpretation.
+  conditions: AI may assist with drafting under human oversight. It cannot be an author. Verify accuracy,
+    integrity and originality. Answer the AI question at submission. For generated or edited text or visuals,
+    identify the technology, version, model and source in Acknowledgements and also in Methods when applicable.
+    Explain purpose and verification. Frontiers publishes the disclosure.
   evidence:
   - source: ai-policy
     quote: It covers tools used to generate or edit text, images, figures, code, or analyses.
@@ -80,19 +153,28 @@ policies:
   - source: ai-policy
     quote: Any disclosed use is published with the final article.
     quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: If the author of a submitted manuscript has used written or visual content produced by or edited
+      using a generative AI technology, such use must be acknowledged in the acknowledgements section
+      of the manuscript and the methods section if applicable.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: This explanation must list the name, version, model, and source of the generative AI technology.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: Authors must also check that any written or visual content produced by or edited using a generative
+      AI technology is free from plagiarism.
+    quote_provenance: raw_bytes
+  location_note: Submission question, Acknowledgements and Methods when applicable.
 - axis: reviewer_use
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: As a general rule, editors and reviewers should not use external AI tools to support their
-    peer review responsibilities, because Frontiers cannot guarantee their safety, confidentiality or
-    effectiveness. Frontiers provides internal AI tools in a secure, closed and monitored environment;
-    they must not be used to make editorial decisions. Any AI use in peer review must comply with Frontiers’
-    BE WISE framework. Before selecting a tool, editors and reviewers are told to consult the playbook
-    guidance and assess the tool’s suitability, reliability and data-protection safeguards. Editors and
-    reviewers remain responsible for their reports and decisions. The policy page states no rule on disclosing
-    AI use in a review; it says the BE WISE framework covers transparency.
+  conditions: The ethics policy generally advises against external tools. For confidential material use
+    only approved closed tools. Follow BE WISE and retain independent judgement. The Playbook advises
+    a brief internal record and checking the journal’s disclosure requirements. A private note does not
+    replace any required declaration.
   evidence:
   - source: ai-policy
     quote: As a general rule, Editors and Reviewers should not use external AI tools to support their
@@ -120,19 +202,36 @@ policies:
       human accountability, appropriate tool selection, informed use, traceability, and consideration
       of equity.
     quote_provenance: raw_bytes
+  - source: ai-playbook
+    quote: AI can support your judgement, but it can’t replace it - humans remain accountable.
+    quote_provenance: raw_bytes
+  - source: be-wise-framework
+    quote: The BE WISE framework will help you to unlock high-impact AI use in research while maintaining
+      responsible human oversight.
+    quote_provenance: raw_bytes
+  - source: work-with-right-tools
+    quote: avoid using unpublished or sensitive data if these safeguards are unclear.
+    quote_provenance: raw_bytes
+  - source: review-decision-making
+    quote: 'Disclosure & record-keeping: follow the journal/publisher policy on whether reviewers/editors
+      must declare AI assistance; keep a brief internal note of how AI was used'
+    quote_provenance: raw_bytes
+  - source: review-decision-making
+    quote: If your policy/tooling isn’t explicitly closed and permitted for confidential content, don’t
+      use it.
+    quote_provenance: raw_bytes
 - axis: audit_trail
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - acknowledgements
+  - methods
+  - supplement
   rationale: unstated
-  conditions: Authors should disclose the tool, version, purpose and verification undertaken. Separately,
-    authors are asked during submission to disclose any use of AI in their research or manuscript preparation;
-    the policy does not say whether the submission question asks for those details. The policy names no
-    place in the manuscript for the disclosure, other than the methods section for uses affecting the
-    research methods, analysis or interpretation. Authors should retain relevant prompts, outputs, original
-    files and verification records, which may be requested if concerns arise during peer review or after
-    publication. The AI policy does not ask authors to submit prompts or outputs with the manuscript.
+  conditions: Keep relevant prompts, outputs, originals and verification records in case they are requested.
+    Describe the tool, version, purpose and checks. For generated or edited text or visuals, include model
+    and source in Acknowledgements and, when applicable, Methods. Sharing prompts and outputs in supplementary
+    files is encouraged. Answer the separate submission question.
   evidence:
   - source: ai-policy
     quote: Authors should follow the guidance in the Frontiers AI Playbook , including the following practices
@@ -151,20 +250,31 @@ policies:
     quote: Authors will be asked during submission to disclose any use of AI in their research or manuscript
       preparation.
     quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: If the author of a submitted manuscript has used written or visual content produced by or edited
+      using a generative AI technology, such use must be acknowledged in the acknowledgements section
+      of the manuscript and the methods section if applicable.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: This explanation must list the name, version, model, and source of the generative AI technology.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: We encourage authors to upload all input prompts provided to a generative AI technology and
+      outputs received from a generative AI technology in the supplementary files for the manuscript.
+    quote_provenance: raw_bytes
+  location_note: Submission question, Acknowledgements and Methods when applicable. Supplement encouraged
+    for prompts and outputs.
 - axis: language_refinement
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - acknowledgements
+  - methods
   rationale: accountability
-  conditions: The policy covers tools used to generate or edit text and has no exemption for language
-    editing. AI tools may support the work of authors but must not replace human judgement or oversight.
-    Authors should disclose the tool, version, purpose and verification undertaken. Separately, authors
-    are asked during submission to disclose any use of AI in their research or manuscript preparation;
-    the policy does not say whether the submission question asks for those details. Any disclosed use
-    is published with the final article. The policy names no place in the manuscript for the disclosure.
-    Authors remain fully responsible for the accuracy, integrity and content of their manuscript, including
-    content generated or refined using AI.
+  conditions: The rules cover edited text. Frontiers gives no general exemption for language polishing.
+    Check all changes. Answer the AI question at submission. For generated or edited text or visuals,
+    identify the technology, version, model and source in Acknowledgements and also in Methods when applicable.
+    Explain purpose and verification. Frontiers publishes the disclosure.
   evidence:
   - source: ai-policy
     quote: It covers tools used to generate or edit text, images, figures, code, or analyses.
@@ -190,19 +300,30 @@ policies:
     quote: Authors remain fully responsible for the accuracy, integrity, and content of their manuscript,
       including any content generated or refined using AI.
     quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: If the author of a submitted manuscript has used written or visual content produced by or edited
+      using a generative AI technology, such use must be acknowledged in the acknowledgements section
+      of the manuscript and the methods section if applicable.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: This explanation must list the name, version, model, and source of the generative AI technology.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: Authors must also check that any written or visual content produced by or edited using a generative
+      AI technology is free from plagiarism.
+    quote_provenance: raw_bytes
+  location_note: Submission question, Acknowledgements and Methods when applicable.
 - axis: illustrative_images
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - acknowledgements
+  - methods
   rationale: accountability
-  conditions: The policy covers tools used to generate or edit images and figures. AI tools may support
-    the work of authors but must not replace human judgement or oversight. AI must not be used to fabricate
-    or misrepresent images. Authors should disclose the tool, version, purpose and verification undertaken.
-    Separately, authors are asked during submission to disclose any use of AI in their research or manuscript
-    preparation; the policy does not say whether the submission question asks for those details. The policy
-    names no place in the manuscript for the disclosure. Authors remain fully responsible for the accuracy,
-    integrity and content of their manuscript, including content generated or refined using AI.
+  conditions: Check the accuracy and originality of illustrations. Never fabricate or misrepresent images.
+    Answer the AI question at submission. For generated or edited text or visuals, identify the technology,
+    version, model and source in Acknowledgements and also in Methods when applicable. Explain purpose
+    and verification. Frontiers publishes the disclosure.
   evidence:
   - source: ai-policy
     quote: It covers tools used to generate or edit text, images, figures, code, or analyses.
@@ -228,21 +349,30 @@ policies:
     quote: Authors remain fully responsible for the accuracy, integrity, and content of their manuscript,
       including any content generated or refined using AI.
     quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: If the author of a submitted manuscript has used written or visual content produced by or edited
+      using a generative AI technology, such use must be acknowledged in the acknowledgements section
+      of the manuscript and the methods section if applicable.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: This explanation must list the name, version, model, and source of the generative AI technology.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: Authors must also check that any written or visual content produced by or edited using a generative
+      AI technology is free from plagiarism.
+    quote_provenance: raw_bytes
+  location_note: Submission question, Acknowledgements and Methods when applicable.
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - acknowledgements
+  - methods
   rationale: accountability
-  conditions: AI tools may support the work of authors but must not replace human judgement or oversight.
-    Authors should ensure that AI-generated or edited figures accurately represent the underlying data.
-    AI must not be used to fabricate or misrepresent data, evidence or images. Authors should disclose
-    the tool, version, purpose and verification undertaken. Separately, authors are asked during submission
-    to disclose any use of AI in their research or manuscript preparation; the policy does not say whether
-    the submission question asks for those details. The policy names no place in the manuscript for the
-    disclosure, other than the methods section for uses affecting the research methods, analysis or interpretation.
-    Authors remain fully responsible for the accuracy, integrity and content of their manuscript, including
-    content generated or refined using AI.
+  conditions: Check that edited or generated figures faithfully represent the underlying data. Do not
+    fabricate or misrepresent results. Answer the AI question at submission. For generated or edited text
+    or visuals, identify the technology, version, model and source in Acknowledgements and also in Methods
+    when applicable. Explain purpose and verification. Frontiers publishes the disclosure.
   evidence:
   - source: ai-policy
     quote: Subject to the role-specific guidance below, AI tools may support the work of authors, Editors
@@ -271,14 +401,27 @@ policies:
     quote: Authors remain fully responsible for the accuracy, integrity, and content of their manuscript,
       including any content generated or refined using AI.
     quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: If the author of a submitted manuscript has used written or visual content produced by or edited
+      using a generative AI technology, such use must be acknowledged in the acknowledgements section
+      of the manuscript and the methods section if applicable.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: This explanation must list the name, version, model, and source of the generative AI technology.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: Authors must also check that any written or visual content produced by or edited using a generative
+      AI technology is free from plagiarism.
+    quote_provenance: raw_bytes
+  location_note: Submission question, Acknowledgements and Methods when applicable.
 - axis: reference_gathering
   permission: not_addressed
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: 'The AI policy does not mention references, citations or literature searches. The general
-    rules of the AI policy cover any use of AI in research or manuscript preparation: authors should independently
-    verify all AI-assisted content and are asked during submission to disclose any use of AI.'
+  conditions: Verify each citation, quotation and reference against its original source. Disclose AI use
+    at submission. The cited guidance gives no specific permission for gathering references or conducting
+    literature searches.
   evidence:
   - source: ai-policy
     quote: 'Authors should follow the guidance in the Frontiers AI Playbook , including the following
@@ -290,19 +433,26 @@ policies:
       preparation.
     quote_provenance: raw_bytes
     evidence_role: documents_absence
+  - source: checking-citations
+    quote: Verify every citation, quote, and number - never trust AI-generated references without checking
+      the original source.
+    quote_provenance: raw_bytes
+    evidence_role: documents_absence
+  - source: author-guidelines
+    quote: Specifically, the author is responsible for checking the factual accuracy of any content created
+      by the generative AI technology. This includes, but is not limited to, any quotes, citations or
+      references.
+    quote_provenance: raw_bytes
+    evidence_role: documents_absence
 - axis: publisher_own_use
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: The policy page describes Frontiers’ own AI systems. Internal AI tools, operating in a secure,
-    closed and monitored environment, can summarise manuscript content, highlight areas for analysis and
-    help draft feedback; they do not make editorial decisions and must not be used for that purpose. Under
-    the image-manipulation policy, Frontiers’ AI review assistant (AIRA) is trained to detect specific
-    types of recycling, modification and manipulation. Under the heading on AI use by editors and reviewers,
-    editors should, as a general rule, not use external AI tools, because Frontiers cannot guarantee their
-    safety, confidentiality or effectiveness, and editors remain responsible for their editorial decisions.
-    The policy does not say whether authors are told that these Frontiers tools were used on their manuscript.
+  conditions: Frontiers uses AIRA for screening. Monitored internal tools can summarise material, flag
+    points for analysis and help draft feedback. Editors must decide independently and should generally
+    avoid external tools. The Playbook advises editors to keep a brief internal record and check applicable
+    declaration rules.
   evidence:
   - source: ai-policy
     quote: Frontiers provides internal AI tools in a secure, closed and monitored environment.
@@ -326,16 +476,26 @@ policies:
     quote: Our artificial intelligence review assistant (AIRA) is trained to detect specific types of
       recycling, modifications, and manipulation.
     quote_provenance: raw_bytes
+  - source: review-decision-making
+    quote: 'Humans remain accountable: AI can support process but must not be the decision-maker or the
+      source of scientific/ethical judgement.'
+    quote_provenance: raw_bytes
+  - source: review-decision-making
+    quote: 'Disclosure & record-keeping: follow the journal/publisher policy on whether reviewers/editors
+      must declare AI assistance; keep a brief internal note of how AI was used'
+    quote_provenance: raw_bytes
+  - source: review-decision-making
+    quote: If your policy/tooling isn’t explicitly closed and permitted for confidential content, don’t
+      use it.
+    quote_provenance: raw_bytes
 - axis: detection_screening
   permission: permitted
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: Frontiers’ AI review assistant (AIRA) is described in the image-manipulation policy as trained
-    to detect specific types of recycling, modification and manipulation. Under the plagiarism policy,
-    every submitted manuscript is screened for textual overlap by the software CrossCheck, powered by
-    iThenticate; the page does not say whether this screening uses AI. The policy does not mention AI-text
-    detection and does not say whether authors are told when AIRA screens their manuscript.
+  conditions: Before review, AIRA flags potential issues for human validation, including suspected image
+    manipulation. CrossCheck screens for textual overlap. These checks do not establish routine AI-text
+    detection. Frontiers may withhold rejection details to protect detection of organised paper-mill fraud.
   evidence:
   - source: ai-policy
     quote: Our artificial intelligence review assistant (AIRA) is trained to detect specific types of
@@ -345,23 +505,26 @@ policies:
     quote: Every manuscript submitted to Frontiers is screened for textual overlap by the software CrossCheck,
       powered by iThenticate.
     quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: We may not disclose the specific reasons or details that contributed to a rejection decision.
+      This is essential to safeguard our detection efforts and prevent manipulation by fraudulent actors
+      and entities
+    quote_provenance: raw_bytes
+  - source: review-process
+    quote: Before peer review, each manuscript undergoes initial validation by the Research Integrity
+      team, supported by AIRA (artificial intelligence review assistant). AIRA helps flag potential issues
+      at scale, with all outputs checked through human validation.
+    quote_provenance: raw_bytes
 - axis: due_process
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: 'Author contact about AI use: stated; authors’ retained prompts, outputs, original files
-    and verification records may be requested if concerns arise during peer review or after publication.
-    Consequence for undisclosed AI use: not stated; the AI policy says only that failure to apply appropriate
-    oversight may constitute a serious breach of publication ethics. Appeal route tied to AI concerns:
-    not stated. Threshold: none stated beyond concerns arising. General procedures on the same page, which
-    are not specific to AI use: Frontiers’ AI review assistant (AIRA) is trained to detect specific types
-    of image recycling, modification and manipulation; concerns over undeclared image modifications are
-    investigated and authors are asked to provide the original images and data; failure to address the
-    concerns leads to rejection, and the issue may be raised with the authors'' institutions; after publication,
-    failure to provide the original images may result in retraction. The general rebuttals and appeals
-    policy lets authors appeal a rejection they believe misapplied a journal policy, considers one appeal
-    or rebuttal per manuscript, and treats all decisions as final.'
+  conditions: Frontiers may request records during review or after publication. Inadequate oversight can
+    constitute a serious ethics breach. For suspected image manipulation, authors may be asked for original
+    data and images. Failure to resolve concerns can lead to rejection, institutional referral or retraction.
+    The general appeals process permits a single appeal or rebuttal. The AI policy sets no separate appeal
+    or automatic sanction for non-disclosure. Rejection details may be withheld in paper-mill cases.
   evidence:
   - source: ai-policy
     quote: retain relevant prompts, outputs, original files and verification records. These records may
@@ -399,6 +562,11 @@ policies:
     quote: assessment of all rebuttals and appeals remains at the discretion of the journal and all decisions
       are final.
     quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: We may not disclose the specific reasons or details that contributed to a rejection decision.
+      This is essential to safeguard our detection efforts and prevent manipulation by fraudulent actors
+      and entities
+    quote_provenance: raw_bytes
 - axis: passing_off
   permission: prohibited
   disclosure: not_addressed
@@ -420,14 +588,13 @@ policies:
   disclosure: required
   disclosure_location:
   - methods
-  - unspecified
+  - acknowledgements
   rationale: accountability
-  conditions: The policy applies to the use of AI in conducting research and covers tools used to generate
-    or edit code or analyses. AI tools may support the work of authors but must not replace human judgement
-    or oversight, and people using AI remain responsible for the accuracy, originality and integrity of
-    their work. Authors should describe uses affecting the research methods, analysis or interpretation
-    in the methods section. Authors are also asked during submission to disclose any use of AI in their
-    research, and any disclosed use is published with the final article.
+  conditions: Explain effects on methods, analysis or interpretation in Methods. Disclose at submission.
+    Give the tool, version, purpose and checks and retain relevant records. For AI-generated or edited
+    text or visuals, give technology, version, model and source in Acknowledgements and Methods where
+    applicable. Follow CONSORT-AI for clinical trials with AI components and SPIRIT-AI for clinical study
+    protocols evaluating interventions with an AI component.
   evidence:
   - source: ai-policy
     quote: This policy applies to the use of artificial intelligence (AI) in conducting research, preparing
@@ -457,6 +624,31 @@ policies:
   - source: ai-policy
     quote: Any disclosed use is published with the final article.
     quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: If the author of a submitted manuscript has used written or visual content produced by or edited
+      using a generative AI technology, such use must be acknowledged in the acknowledgements section
+      of the manuscript and the methods section if applicable.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: This explanation must list the name, version, model, and source of the generative AI technology.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Clinical trials with AI components should adhere to the Consolidated Standards of Reporting
+      Trials-Artificial Intelligence extension .
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: 'Clinical study protocols evaluating interventions with an AI component, should conform to
+      the Standard Protocol Items: Recommendations for Interventional Trials–Artificial Intelligence (SPIRIT-AI)
+      extension.'
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: disclose the tool, version, purpose and verification undertaken
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: retain relevant prompts, outputs, original files and verification records. These records may
+      be requested if concerns arise during peer review or after publication.
+    quote_provenance: raw_bytes
+  location_note: Submission question, Acknowledgements and Methods when applicable.
 - axis: translation
   permission: not_addressed
   disclosure: not_addressed
@@ -501,17 +693,13 @@ policies:
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
+  - methods
   - unspecified
   rationale: accountability
-  conditions: The policy covers tools used to generate or edit code. It does not distinguish code reported
-    in the manuscript from code used in the research. AI tools may support the work of authors but must
-    not replace human judgement or oversight. Authors should disclose the tool, version, purpose and verification
-    undertaken. Separately, authors are asked during submission to disclose any use of AI in their research
-    or manuscript preparation; the policy does not say whether the submission question asks for those
-    details. The policy names no place in the manuscript for the disclosure, other than the methods section
-    for uses affecting the research methods, analysis or interpretation. Authors remain fully responsible
-    for the accuracy, integrity and content of their manuscript, including content generated or refined
-    using AI.
+  conditions: The general policy covers generating and editing code without a separate code-formatting
+    exemption. Report use at submission, including the tool, version, purpose and checks. Explain effects
+    on methodology, analysis or interpretation in Methods. Author guidance on Acknowledgements applies
+    to generated or edited text and visuals.
   evidence:
   - source: ai-policy
     quote: It covers tools used to generate or edit text, images, figures, code, or analyses.
@@ -536,5 +724,13 @@ policies:
   - source: ai-policy
     quote: Authors remain fully responsible for the accuracy, integrity, and content of their manuscript,
       including any content generated or refined using AI.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: If the author of a submitted manuscript has used written or visual content produced by or edited
+      using a generative AI technology, such use must be acknowledged in the acknowledgements section
+      of the manuscript and the methods section if applicable.
+    quote_provenance: raw_bytes
+  - source: author-guidelines
+    quote: This explanation must list the name, version, model, and source of the generative AI technology.
     quote_provenance: raw_bytes
 coherence: []

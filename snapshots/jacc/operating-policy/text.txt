@@ -1,0 +1,11 @@
+AI tools may be used to support manuscript preparation, peer review, and editorial processes.
+
+Authors are accountable for their submissions, reviewers for their reviews, and editors for editorial decisions. Authors are not required to disclose AI used for writing assistance.
+
+AI used as part of the research process must be reported in sufficient detail to support transparency and reproducibility.
+
+AI tools may not be listed as authors.
+
+Reviewers may use AI tools but must protect manuscript confidentiality and use only tools that do not retain, train on, or share manuscript content.
+
+Editors may use AI tools to support editorial processes, but human editors make all editorial decisions.

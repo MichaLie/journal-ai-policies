@@ -1,0 +1,43 @@
+Include a statement disclosing whether and how you used generative AI in your research or manuscript preparation.
+
+The name and version number of the AI tool used. Confirmation the authors have checked terms of use for the specific AI tool used, and therefore confirm suitability for publication.
+
+If you didn’t use generative AI, state that clearly.
+
+Drafting manuscript text, letters to editors, opinions, or commentary No – Taylor & Francis does not allow generative AI to create a first draft of a manuscript or sections of a manuscript.
+
+Copyediting & language refinement Yes – generative AI can be used to improve the spelling, grammar, formatting and flow of an article. It cannot be used to create or conclude the argument of an article.
+
+Reference management Yes – generative AI tools may be used to suggest references; however, the responsibility remains with the author(s) to verify the appropriateness and validity of those suggested references.
+
+Translations Yes – generative AI can be used to translate an article into another language, as long as it has been fully checked and verified by an author or someone named in the acknowledgements for this purpose.
+
+The declaration must state which author on the author list takes responsibility for checking accuracy of the translation.
+
+Any person(s) or organisation who assisted with translation accuracy checks, but who does not meet authorship criteria, must be included in the Acknowledgements.
+
+Visualisations of research data (excluding video and audio content) Yes – generative AI can be used to visualise research data such as graphs and charts.
+
+It is not permitted to generate or manipulate outputs of research data e.g. Western blots, clinical images or interviews.
+
+The figure legend must also fully detail the use of generative AI (tool name and version number).
+
+Artistic rendering/concepts/process flow diagrams/teaching illustrations Yes – generative AI can be used, for example, to generate an image of a process diagram, flow chart and for graphical abstracts.
+
+The methods section must also fully detail the use of generative AI, and state adherence to applicable research ethics and research reporting guidelines,
+
+It cannot be used to conduct and interpret the entire literature review, systematic review or meta-analysis.
+
+It cannot be used to generate an entire reference list or bibliography.
+
+generative AI can be used to draft a PLS abstract that has been reviewed by the author for accuracy and validity.
+
+Coding interview responses Yes – generative AI can be used to code interview responses. If handling personal data, consent must be obtained for data to be uploaded to a generative AI tool prior to its upload for coding.
+
+A declaration must be included in the research methodology, in addition to the Declaration of AI use statement,
+
+Authors must retain full records of the methods undertaken, including full descriptions and records of the prompts used, which must be shared with the journal upon request.
+
+Use of AI tool assisted plain language summaries (PLS) of authors own work is permitted. Authors must retain the original and revised versions which must be shared upon request.
+
+A Declaration of AI use statement must be included within the submission, stating: Originality and accuracy of content has been confirmed by the authors, and state who from the author list takes responsibility for checking accuracy of the PLS.

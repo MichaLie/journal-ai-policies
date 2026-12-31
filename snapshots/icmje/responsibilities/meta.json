@@ -1,0 +1,19 @@
+{
+  "entity": "icmje",
+  "source": "responsibilities",
+  "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "67cf8613bca908f29d3f6a98338a71f2e57bbb80c3a5b11eaa10f8f950f5c895",
+  "bytes": 340,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "67cf8613bca908f29d3f6a98338a71f2e57bbb80c3a5b11eaa10f8f950f5c895"
+    }
+  ]
+}

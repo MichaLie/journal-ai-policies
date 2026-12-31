@@ -1,0 +1,5 @@
+Author or Co-author will describe its use, transparently and in detail, in the methods, acknowledgement, or equivalent section of the Contribution (provided, however, no such description is needed for tools that are used to improve spelling, grammar, general editing)
+
+for the development, training, and/or fine-tuning of each Model, including, as part of an inference and/or retrieval augmented generation process
+
+to license, sublicense, or otherwise authorize or grant permission to others to exercise, the rights set forth in (i) and (ii)

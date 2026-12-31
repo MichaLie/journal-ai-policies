@@ -1,0 +1,3 @@
+Use of generative AI that breaches confidentiality of the manuscript and its materials, or undisclosed generative AI use, can be interpreted as unethical peer review behavior.
+
+Did you use any generative artificial intelligence tools in preparing this peer review? If yes, please specify which tool(s) were used and to what extent. (required)

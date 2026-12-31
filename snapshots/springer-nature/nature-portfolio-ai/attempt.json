@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-02",
+  "attempted": "2026-12-31",
   "url": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
   "method": "browser",
-  "status": "manually_verified",
-  "detail": "2026-12-02"
+  "status": "manual",
+  "detail": "Checked against the current page. Earlier extract retained."
 }

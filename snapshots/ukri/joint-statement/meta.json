@@ -1,0 +1,19 @@
+{
+  "entity": "ukri",
+  "source": "joint-statement",
+  "url": "https://wellcome.org/about-us/positions-and-statements/joint-statement-generative-ai",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "fc80e30f691fb1ed0b27fbc79abc4f47882e719c4f9d8cc710b6b6204f9bc688",
+  "bytes": 534,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "fc80e30f691fb1ed0b27fbc79abc4f47882e719c4f9d8cc710b6b6204f9bc688"
+    }
+  ]
+}

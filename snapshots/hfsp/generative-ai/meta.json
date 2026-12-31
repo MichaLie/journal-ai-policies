@@ -1,0 +1,19 @@
+{
+  "entity": "hfsp",
+  "source": "generative-ai",
+  "url": "https://www.hfsp.org/preliminary-guidance-responsible-use-generative-ai",
+  "final_url": "https://www.hfsp.org/preliminary-guidance-responsible-use-generative-ai",
+  "http_status": "200",
+  "fetched": "2026-12-31",
+  "sha256": "8ac38b1e38928cc1bb624359b863ac14bb48500afcc940a7d09900a0d7c3dbe0",
+  "text_sha256": "0870d8a88eebaa1a034fa11151c773c496f5c2747bffc6e2a7f5130e4c2f57a2",
+  "bytes": 57160,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": "8ac38b1e38928cc1bb624359b863ac14bb48500afcc940a7d09900a0d7c3dbe0",
+      "text_sha256": "0870d8a88eebaa1a034fa11151c773c496f5c2747bffc6e2a7f5130e4c2f57a2"
+    }
+  ]
+}

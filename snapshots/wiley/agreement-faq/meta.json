@@ -1,0 +1,19 @@
+{
+  "entity": "wiley",
+  "source": "agreement-faq",
+  "url": "https://authors.wiley.com/author-resources/Journal-Authors/licensing/licensing-info-faqs.html",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "8e57ff12b8e4fbec8596e4eb0660c5557744030abf5abb7967fc595ac0a21ee0",
+  "bytes": 448,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "8e57ff12b8e4fbec8596e4eb0660c5557744030abf5abb7967fc595ac0a21ee0"
+    }
+  ]
+}

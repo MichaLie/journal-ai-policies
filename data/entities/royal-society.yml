@@ -28,8 +28,8 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2026-11-25'
-  last_verified: '2026-12-02'
-  content_sha256: 1a61d5c6fad2bb1457a117a83cc434ff4c7bd52d82874cc0c86515f3714fd201
+  last_verified: '2026-12-31'
+  content_sha256: 1f799a630dcbf5e59824b720a004158899245706dde94d9f292c213535efea43
   adjudicated_sha256: 74efd8b9626bae768df7d4d521b10c1124ccc2640aa5ac6ae73adebad9a62ebc
   note: 'Journal policies page on royalsociety.org. The page states ''Last updated: 25 November 2026.'''
 policies:
@@ -38,10 +38,8 @@ policies:
   disclosure: not_required
   disclosure_location: []
   rationale: accountability
-  conditions: 'GenAI tools can assist with minor copyediting, such as fixing grammatical and typographical
-    errors, and disclosure of this level of use is not mandatory. Authors remain responsible for checking
-    any changes a GenAI tool recommends. Substantive edits are treated with drafting: they should be carefully
-    checked and revised by the authors before submission and clearly disclosed within the manuscript.'
+  conditions: Minor copyediting such as grammar and typo fixes need not be disclosed. Check all changes.
+    For substantive edits, check and revise the work and disclose the assistance in the manuscript.
   evidence:
   - source: ai-policy
     quote: GenAI tools can assist with minor copyediting tasks (eg to fix grammatical and typographical
@@ -61,12 +59,13 @@ policies:
     quote: This level of input from a GenAI tool should be carefully checked and revised by the authors
       before submission and should also be clearly disclosed within the manuscript.
     quote_provenance: raw_bytes
+  disclosure_label: Minor copyediting exempt
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - submission_field
-  - unspecified
+  - main_manuscript
   rationale: accountability
   conditions: GenAI can assist with drafting text and with substantive edits. This input should be carefully
     checked and revised by the authors before submission and clearly disclosed within the manuscript;
@@ -177,14 +176,17 @@ policies:
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: The section on writing the manuscript says disclosure of GenAI tools for translation is
-    not mandatory. Authors may choose to disclose the use where a tool played a substantive role, for
-    example in the methodology when survey responses were translated.
+  conditions: Translation when writing the manuscript does not require disclosure. Check the output. Authors
+    can report substantive use voluntarily. Distinguish manuscript translation from translation within
+    a research method, such as processing survey responses.
   evidence:
   - source: ai-policy
     quote: Disclosure of GenAI tools for translation is not mandatory, although authors may choose to
       disclose use if a tool played a substantive role, such as within the methodology (eg for translating
       survey responses).
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Disclosure of this level of use is not mandatory.
     quote_provenance: raw_bytes
 - axis: data_visualisation
   permission: permitted_with_conditions
@@ -481,16 +483,13 @@ policies:
   disclosure: required
   disclosure_location:
   - submission_field
+  - supplement
   rationale: accountability
-  conditions: The AI disclosure statement entered in the submission system gives the name and version
-    of the GenAI tool and the dates or months of use. Where a reader would need the prompts, outputs and
-    verification steps to understand how the research or analysis was performed, these files accompany
-    the submission and the statement says where they are available. They can be uploaded as clearly labelled
-    electronic supplementary material or provided through a data repository. Complete prompt histories
-    do not necessarily need to be provided, and documentation should be proportionate to the use case.
-    The statement and any prompts and outputs supplied are available to reviewers and are published in
-    the final article if accepted. Where a GenAI tool writes and runs code itself, that code must be kept
-    and shared.
+  conditions: In the submission system, identify the tool, version and dates or months of use. If readers
+    need prompts, outputs or verification steps to understand the work, provide the relevant files as
+    electronic supplements or via a data repository and state where to find them. A complete prompt history
+    is unnecessary. Reviewers see these materials and they are published on acceptance. Keep and share
+    any code the tool writes and runs itself.
   evidence:
   - source: ai-policy
     quote: Appropriate disclosure of AI use ensures accountability for the work authors produce, as well
@@ -531,4 +530,5 @@ policies:
     quote: Where a GenAI tool writes and runs code itself (eg agentic or using code-execution tools),
       that code must be retained and shared on the same basis.
     quote_provenance: raw_bytes
+  location_note: Submission form, plus relevant files in a supplement or repository when needed
 coherence: []

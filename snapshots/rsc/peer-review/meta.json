@@ -1,0 +1,19 @@
+{
+  "entity": "rsc",
+  "source": "peer-review",
+  "url": "https://www.rsc.org/publishing/journals/processes-and-policies/reviewer-responsibilities",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "6a50c68c86c81534d52e4680f1daba16dab84751fad2eb600079ba8df3e1fff6",
+  "bytes": 817,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "6a50c68c86c81534d52e4680f1daba16dab84751fad2eb600079ba8df3e1fff6"
+    }
+  ]
+}

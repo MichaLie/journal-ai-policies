@@ -21,8 +21,8 @@ sources:
   fetch_method: http
   date_source: hash
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: da5731e776813722a323f886910bf5d46f586eeb4a74bc6bfec5df61a78726cd
+  last_verified: '2026-12-31'
+  content_sha256: f45c59f75834800ef54d821fd312a9c647bc9c431a3a2aa2d4292bb72651ac74
   adjudicated_sha256: null
   note: The policy text. The page shows a publication date of 23 September 2024 and no update date. The
     landing page gives 20 September 2024 as the publication date and records the latest update.
@@ -35,11 +35,25 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2026-07-06'
-  last_verified: '2026-11-20'
-  content_sha256: c3b421f2da10ae6c927f2066cf0ce3457f1755cd65d7621b49683c9a689c7f16
+  last_verified: '2026-12-31'
+  content_sha256: 4d1b0b583878b0119ee548b25b0bb4e17841bc940db00ed16b5e2a874787de41
   adjudicated_sha256: null
   note: Publication landing page with the update history. Last updated 6 July 2026, when the assessor and
     funder responsibilities sections were revised.
+- id: joint-statement
+  url: https://wellcome.org/about-us/positions-and-statements/joint-statement-generative-ai
+  role: statement
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: stated
+  stated_date: 2026-06
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Joint funder position, including UKRI and Wellcome. Originally published September 2023 and revised
+    in June 2026.
+  label: Joint statement on applications and assessment
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -47,11 +61,10 @@ policies:
   disclosure_location:
   - unspecified
   rationale: unstated
-  conditions: Applies to funding applications, not manuscripts. Applicants are expected to be transparent
-    about generative AI use in developing an application; generating an abstract is listed as substantive
-    use that could be declared. The declaration does not affect assessment. Applicants must not generate
-    an entire application, or sections of one, without human involvement. Sensitive or personal data of
-    others must not be entered into a tool without formal consent.
+  conditions: UKRI expects transparency as sector good practice. It gives generating an abstract as an
+    example of substantive help that could be declared and names no universal field. Disclosure does not
+    affect assessment. Do not generate an entire application or sections without human involvement. Never
+    use generative AI in an application interview.
   evidence:
   - source: ai-policy
     quote: In line with current sector good practice, applicants and applications are expected to be transparent
@@ -67,38 +80,68 @@ policies:
     quote: generating an abstract
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Applicants must not use generative AI tools to generate an entire application, or sections of
-      an application, without human involvement.
+    quote: Applicants must not use generative AI tools to generate an entire application, or sections
+      of an application, without human involvement.
     quote_provenance: raw_bytes
   - source: ai-policy
-    quote: Sensitive or personal data of others must never be input into a generative AI tool without formal
-      consent from the individual.
+    quote: Sensitive or personal data of others must never be input into a generative AI tool without
+      formal consent from the individual.
     quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Applicants must not use generative AI during interviews, where this forms part of the application
+      process.
+    quote_provenance: raw_bytes
+  permission_label: Human involvement required
+  disclosure_label: Transparency expected
 - axis: language_refinement
   permission: permitted
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: Applies to funding applications, not manuscripts. Improving the standard of English, formatting
-    and reducing word count are listed as minimal use, which need not be disclosed.
+  conditions: Improving English, formatting or reducing the word count in an application counts as minimal
+    use and need not be declared. Protect confidentiality and data, obtain formal consent before entering
+    another person’s sensitive or personal data, and check outputs for bias and errors.
   evidence:
   - source: ai-policy
     quote: 'Applicants do not need to disclose any minimal use of generative AI tools in their application.
       Examples of minimal use include: translating applications from other languages to English improving
       the standard of English formatting or reducing word count.'
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Sensitive or personal data of others must never be input into a generative AI tool without
+      formal consent from the individual.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: They should consider the risk of bias when using outputs from the generative AI tool or model
+      and consider mitigation.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Applicants must apply caution when using outputs from generative AI tools to develop applications.
     quote_provenance: raw_bytes
 - axis: translation
   permission: permitted
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: Applies to funding applications, not manuscripts. Translating an application into English
-    is listed as minimal use, which need not be disclosed.
+  conditions: Translating the application into English counts as minimal use and need not be declared.
+    Protect confidentiality and data, obtain formal consent before entering another person’s sensitive
+    or personal data, and check outputs for bias and errors.
   evidence:
   - source: ai-policy
     quote: 'Applicants do not need to disclose any minimal use of generative AI tools in their application.
       Examples of minimal use include: translating applications from other languages to English improving
       the standard of English formatting or reducing word count.'
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Sensitive or personal data of others must never be input into a generative AI tool without
+      formal consent from the individual.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: They should consider the risk of bias when using outputs from the generative AI tool or model
+      and consider mitigation.
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: Applicants must apply caution when using outputs from generative AI tools to develop applications.
     quote_provenance: raw_bytes
 - axis: research_process_ai
   permission: permitted_with_conditions
@@ -106,15 +149,14 @@ policies:
   disclosure_location:
   - unspecified
   rationale: unstated
-  conditions: Applies to work done in developing a funding application. Idea generation, hypothesis development,
-    interpreting, analysing or summarising data and text, comparing literature sources, and generating or
-    refining code are listed as substantive uses that could be declared, under the general expectation of
-    transparency.
+  conditions: During application development UKRI expects transparency. It lists generating ideas or hypotheses,
+    interpreting or summarising data, comparing literature and generating or refining code as substantive
+    help that could be declared. These examples do not set rules for research after an award.
   evidence:
   - source: ai-policy
-    quote: 'Examples of substantive use that could be declared: assisting idea generation or development of
-      hypotheses interpreting, analysing or summarising data (including audio, image files) and text comparing
-      literature sources'
+    quote: 'Examples of substantive use that could be declared: assisting idea generation or development
+      of hypotheses interpreting, analysing or summarising data (including audio, image files) and text
+      comparing literature sources'
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: generating or refining code
@@ -123,6 +165,8 @@ policies:
     quote: In line with current sector good practice, applicants and applications are expected to be transparent
       where they have used generative AI tools in the development of an application.
     quote_provenance: raw_bytes
+  permission_label: Application development only
+  disclosure_label: Transparency expected
 - axis: passing_off
   permission: prohibited
   disclosure: not_addressed
@@ -167,40 +211,45 @@ policies:
       to develop the application
     quote_provenance: raw_bytes
 - axis: publisher_own_use
-  permission: not_addressed
+  permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
-  rationale: unstated
-  conditions: The section on UKRI's responsibilities as a funder covers guidance to the community and sanctions
-    for misconduct. It does not address UKRI's own use of generative AI on applications, and it describes
-    no UKRI systems or tools that use generative AI.
+  rationale: confidentiality
+  conditions: UKRI’s joint statement with other funders allows application processing with enterprise
+    data protection and tools assessed for security and safety. Keep confidential applications out of
+    public tools. Generative AI must not make funding decisions. This is a shared commitment. It establishes
+    no particular deployed workflow.
   evidence:
-  - source: ai-policy
-    quote: We will provide easily accessible guidance to applicants and organisations to ensure our expectations
-      on the use of generative AI tools within the application and assessment process are clear.
+  - source: joint-statement
+    quote: As research funders, our final funding decisions are underpinned by human oversight; we do
+      not use generative AI tools to make funding decisions.
     quote_provenance: raw_bytes
-    evidence_role: documents_absence
-  - source: ai-policy
-    quote: 'If UKRI is informed of an allegation of research misconduct arising from the use of generative
-      AI during application and assessment that is partially or wholly upheld, we reserve the right to: reject
-      any application under consideration on which the individual is a named applicant or researcher'
+  - source: joint-statement
+    quote: We may use enterprise data protected (EDP) generative AI tools to process funding applications.
+      These tools have been assessed for security and safety.
     quote_provenance: raw_bytes
-    evidence_role: documents_absence
+  - source: joint-statement
+    quote: However, we will not input confidential funding applications into publicly available versions
+      of generative AI tools.
+    quote_provenance: raw_bytes
+  - source: joint-statement
+    quote: 'UK Research and Innovation (UKRI), Wellcome Statement first published September 2023. June
+      2026 revisions include:'
+    quote_provenance: raw_bytes
 - axis: due_process
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: Applies to funding applications and their assessment. The stated threshold for action is
-    an allegation of research misconduct arising from generative AI use that is partially or wholly upheld.
-    UKRI may then reject applications, bar further applications, terminate funding and reclaim unspent
-    money. The trigger and consequences are stated. Contact with the individual before action is not stated.
-    An appeal route is not stated.
+  conditions: If an allegation of misconduct arising from generative AI use in applications or assessment
+    is upheld in whole or part, UKRI may reject an application, bar future applications, require extra
+    oversight, remove a participant, terminate funding or reclaim unspent funds. These are possible measures.
+    The policy does not provide a separate AI appeal.
   evidence:
   - source: ai-policy
     quote: 'If UKRI is informed of an allegation of research misconduct arising from the use of generative
-      AI during application and assessment that is partially or wholly upheld, we reserve the right to: reject
-      any application under consideration on which the individual is a named applicant or researcher'
+      AI during application and assessment that is partially or wholly upheld, we reserve the right to:
+      reject any application under consideration on which the individual is a named applicant or researcher'
     quote_provenance: raw_bytes
   - source: ai-policy
     quote: prevent the individual from submitting any further funding applications to UKRI for any period
@@ -213,6 +262,10 @@ policies:
   - source: ai-policy
     quote: reclaim from the grant-holding organisation any and all unspent money awarded by UKRI for projects
       involving that individual
+    quote_provenance: raw_bytes
+  - source: ai-policy
+    quote: require further oversight of any UKRI-funded research carried out by the individual require
+      the removal of the individual from the funded project
     quote_provenance: raw_bytes
 coherence: []
 metadata_inconsistency:

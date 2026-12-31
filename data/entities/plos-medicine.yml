@@ -1,0 +1,521 @@
+id: plos-medicine
+name: PLOS Medicine
+type: journal
+parent: plos
+platform: null
+policy_owner: plos-medicine
+delegates_to_journal: false
+policy_architecture: rule_with_exemptions
+homepage: null
+notes: The staff editors give journal-specific instructions in Box 1 of their 2 December 2026 editorial.
+  The journal’s ethics page also carries the general PLOS FAQ. These sources disagree on language editing.
+  This record follows the explicit journal instructions for the comparison and shows both sources. Describe
+  the tools, versions, tasks and any substantive use. The editors also ask for a statement of non-use
+  where relevant. The general FAQ recommends disclosing translation. Box 1 covers all use without spelling
+  out a translation exception. For this journal the safer course is to disclose translation too.
+sources:
+- id: staff-editors
+  url: https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005305
+  role: policy
+  audience: all
+  status: current
+  authoritative: true
+  fetch_method: http
+  date_source: stated
+  last_verified: '2026-12-31'
+  content_sha256: 57235c3ad97d7756386f3da529e208074bca0ae0f68128493c142ca773361742
+  adjudicated_sha256: null
+  note: Staff editors, Box 1, published 2 December 2026. DOI 10.1371/journal.pmed.1005305. This is the
+    source of the journal-specific disclosure requirements.
+  stated_date: '2026-12-02'
+- id: publishing-ethics
+  url: https://journals.plos.org/plosmedicine/s/ethical-publishing-practice
+  role: policy
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: http
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: 6f1121b2696cb61953d213e3c7467e63760f964fdaf40e968c9136b05758ba81
+  adjudicated_sha256: null
+  note: The PLOS Medicine site carries the PLOS-wide ethics text and FAQ. Compare the language-editing
+    exception with Box 1.
+policies:
+- axis: language_refinement
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - methods
+  - acknowledgements
+  rationale: accountability
+  conditions: Box 1 requires disclosure even for language help. The general FAQ on the journal site exempts
+    spelling, grammar and rephrasing for clarity. This comparison follows the journal’s specific rule.
+    Outline use in the cover letter. Give the full AI disclosure in Methods, or Acknowledgements for a
+    non-research article without Methods. Name tools, versions, tasks and substantive contributions. State
+    non-use where relevant.
+  evidence:
+  - source: staff-editors
+    quote: For PLOS Medicine submissions, all use of AI must be disclosed in the Methods section under
+      an “AI disclosure” subheading and outlined in the cover letter.
+    quote_provenance: raw_bytes
+  - source: publishing-ethics
+    quote: We do not require disclosure of AI use for language improvements, such as to correct spelling
+      or grammar, or to rephrase content for clarity or conciseness.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: As per ICMJE guidelines , AI assistance for any aspects of manuscript preparation or revision
+      should be disclosed.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: AI tools may be used to support development or revision of a PLOS submission, for example,
+      for improving grammar, language/phrasing, and the structure or flow of an article.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: However, articles should report the listed authors’ own work and ideas and authors are accountable
+      for all content in their submissions.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For non-research article types without a Methods section, the declaration should be included
+      in the Acknowledgements.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI. Where AI has been used substantively in the research, analysis, or development of the manuscript,
+      its use should also be described.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For transparency, authors should also state when AI tools were not used in the research or
+      preparation of the manuscript, where relevant.
+    quote_provenance: raw_bytes
+  location_note: Outline in the cover letter. Full statement in Methods or, for non-research articles
+    without Methods, Acknowledgements.
+- axis: writing_drafting
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - methods
+  - acknowledgements
+  rationale: accountability
+  conditions: AI may help with development, structure and revision. Authors must supply their own ideas,
+    remain responsible for the content and verify the output. Outline use in the cover letter. Give the
+    full AI disclosure in Methods, or Acknowledgements for a non-research article without Methods. Name
+    tools, versions, tasks and substantive contributions. State non-use where relevant.
+  evidence:
+  - source: staff-editors
+    quote: AI tools may be used to support development or revision of a PLOS submission, for example,
+      for improving grammar, language/phrasing, and the structure or flow of an article.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: However, articles should report the listed authors’ own work and ideas and authors are accountable
+      for all content in their submissions.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For PLOS Medicine submissions, all use of AI must be disclosed in the Methods section under
+      an “AI disclosure” subheading and outlined in the cover letter.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For non-research article types without a Methods section, the declaration should be included
+      in the Acknowledgements.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Where AI has been used substantively in the research, analysis, or development of the manuscript,
+      its use should also be described.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For transparency, authors should also state when AI tools were not used in the research or
+      preparation of the manuscript, where relevant.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI. Where AI has been used substantively in the research, analysis, or development of the manuscript,
+      its use should also be described.
+    quote_provenance: raw_bytes
+  location_note: Outline in the cover letter. Full statement in Methods or, for non-research articles
+    without Methods, Acknowledgements.
+- axis: data_presentation
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - methods
+  - acknowledgements
+  - figure_caption
+  rationale: accountability
+  conditions: Report help with formatting and presenting results. Represent data accurately and meet CC
+    BY requirements. Describe any figure assistance in its legend. Outline use in the cover letter. Give
+    the full AI disclosure in Methods, or Acknowledgements for a non-research article without Methods.
+    Name tools, versions, tasks and substantive contributions. State non-use where relevant.
+  evidence:
+  - source: staff-editors
+    quote: AI may be used to assist with the formatting, presentation, and graphical visualisation of
+      results, provided that its use complies with PLOS’ CC-BY licence and is fully declared.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Authors must ensure that any AI-assisted figures accurately represent the underlying data and
+      results and do not mislead readers.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Authors remain responsible for the accuracy, transparency, and integrity of all data and figures.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Any AI use for figure preparation should be clearly disclosed in the figure legend.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For PLOS Medicine submissions, all use of AI must be disclosed in the Methods section under
+      an “AI disclosure” subheading and outlined in the cover letter.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For non-research article types without a Methods section, the declaration should be included
+      in the Acknowledgements.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI. Where AI has been used substantively in the research, analysis, or development of the manuscript,
+      its use should also be described.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For transparency, authors should also state when AI tools were not used in the research or
+      preparation of the manuscript, where relevant.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Any use of AI in figures must be disclosed in the figure legend.
+    quote_provenance: raw_bytes
+  location_note: Outline in the cover letter. Full statement in Methods or, for non-research articles
+    without Methods, Acknowledgements. Add the figure legend.
+- axis: data_visualisation
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - methods
+  - acknowledgements
+  - figure_caption
+  rationale: accountability
+  conditions: AI-assisted visualisations must represent the data accurately and comply with CC BY. Describe
+    any assistance in each figure legend. Outline use in the cover letter. Give the full AI disclosure
+    in Methods, or Acknowledgements for a non-research article without Methods. Name tools, versions,
+    tasks and substantive contributions. State non-use where relevant.
+  evidence:
+  - source: staff-editors
+    quote: AI may be used to assist with the formatting, presentation, and graphical visualisation of
+      results, provided that its use complies with PLOS’ CC-BY licence and is fully declared.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Authors must ensure that any AI-assisted figures accurately represent the underlying data and
+      results and do not mislead readers.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Authors remain responsible for the accuracy, transparency, and integrity of all data and figures.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Any AI use for figure preparation should be clearly disclosed in the figure legend.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For PLOS Medicine submissions, all use of AI must be disclosed in the Methods section under
+      an “AI disclosure” subheading and outlined in the cover letter.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For non-research article types without a Methods section, the declaration should be included
+      in the Acknowledgements.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI. Where AI has been used substantively in the research, analysis, or development of the manuscript,
+      its use should also be described.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For transparency, authors should also state when AI tools were not used in the research or
+      preparation of the manuscript, where relevant.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Any use of AI in figures must be disclosed in the figure legend.
+    quote_provenance: raw_bytes
+  location_note: Outline in the cover letter. Full statement in Methods or, for non-research articles
+    without Methods, Acknowledgements. Add the figure legend.
+- axis: illustrative_images
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - methods
+  - acknowledgements
+  - figure_caption
+  rationale: accountability
+  conditions: Human-created images are preferred. AI illustrations must be accurate and compatible with
+    CC BY 4.0. Explain any AI help in the figure legend. Editors may discuss alternatives for unsuitable
+    images. Outline use in the cover letter. Give the full AI disclosure in Methods, or Acknowledgements
+    for a non-research article without Methods. Name tools, versions, tasks and substantive contributions.
+    State non-use where relevant.
+  evidence:
+  - source: staff-editors
+    quote: AI-generated graphical figures or images (e.g. summative figures used in non-research articles)
+      are permitted, provided they present correct and accurate information, for which the authors are
+      accountable, and are compliant with PLOS copyright (publishable under a CC-BY 4.0 license).
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Any AI use for figure preparation should be clearly disclosed in the figure legend.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: However, human-generated images are preferred where possible.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: If AI-generated images are considered unsuitable for publication, an Editor may discuss alternative
+      options with you.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For PLOS Medicine submissions, all use of AI must be disclosed in the Methods section under
+      an “AI disclosure” subheading and outlined in the cover letter.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For non-research article types without a Methods section, the declaration should be included
+      in the Acknowledgements.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI. Where AI has been used substantively in the research, analysis, or development of the manuscript,
+      its use should also be described.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For transparency, authors should also state when AI tools were not used in the research or
+      preparation of the manuscript, where relevant.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Any use of AI in figures must be disclosed in the figure legend.
+    quote_provenance: raw_bytes
+  location_note: Outline in the cover letter. Full statement in Methods or, for non-research articles
+    without Methods, Acknowledgements. Add the figure legend.
+- axis: research_process_ai
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - methods
+  - acknowledgements
+  rationale: accountability
+  conditions: For data analysis, describe tools, versions, purpose and human oversight in Methods. Explain
+    how much AI contributed to code. Verify the analysis and check code for correctness, functionality,
+    security and reproducibility. Outline use in the cover letter. Give the full AI disclosure in Methods,
+    or Acknowledgements for a non-research article without Methods. Name tools, versions, tasks and substantive
+    contributions. State non-use where relevant.
+  evidence:
+  - source: staff-editors
+    quote: AI tools may be used to assist with data analysis, provided that authors fully describe in
+      the Methods section the AI tool(s) and version(s) used, the type and purpose of the analysis performed,
+      and the nature and extent of human oversight.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Authors remain fully responsible for verifying the accuracy, validity and reproducibility of
+      AI-assisted analyses and for ensuring the integrity of the reported results.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: AI tools may be used to assist with the development, modification, or optimisation of code,
+      provided that their use is fully declared.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Authors should identify the AI tool(s) and version(s) used, describe how and for what purpose
+      they were used, and specify the extent to which the code was AI-generated, human-generated, or AI-assisted.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Authors remain responsible for verifying the accuracy, functionality, security, and reproducibility
+      of all code, as well as the integrity of any results generated using AI-assisted code.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For PLOS Medicine submissions, all use of AI must be disclosed in the Methods section under
+      an “AI disclosure” subheading and outlined in the cover letter.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For non-research article types without a Methods section, the declaration should be included
+      in the Acknowledgements.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI. Where AI has been used substantively in the research, analysis, or development of the manuscript,
+      its use should also be described.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For transparency, authors should also state when AI tools were not used in the research or
+      preparation of the manuscript, where relevant.
+    quote_provenance: raw_bytes
+  location_note: Outline in the cover letter. Full statement in Methods or, for non-research articles
+    without Methods, Acknowledgements.
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - review_report
+  rationale: confidentiality
+  conditions: Reviewers may polish their own report if confidentiality and intellectual authorship are
+    preserved. Do not upload manuscripts, summaries or other submitted material, including to closed systems.
+    Never delegate evaluation. Disclose assistance in the review form so authors can see it.
+  evidence:
+  - source: staff-editors
+    quote: AI tools are permitted for improving the language, grammar, and structure of a reviewer report,
+      provided that such use (i) does not place the confidentiality of manuscript content or data at risk,
+      and (ii) would not misrepresent the reviewer’s own intellectual contributions.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Manuscripts, manuscript summaries, and other submitted content are confidential and must not
+      be uploaded to LLMs or other AI tools, including closed or internal systems.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: AI must not be used to evaluate manuscripts.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Reviewer reports should reflect the reviewer’s own judgement, insight and critical assessment.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Any AI assistance in peer review must be disclosed (see “Disclosures” below).
+    quote_provenance: raw_bytes
+  - source: publishing-ethics
+    quote: For AI use by editors or reviewers, the disclosure should be in the review form or decision
+      letter so that the information about AI use is available to authors when they receive their decision
+      letter.
+    quote_provenance: raw_bytes
+- axis: due_process
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: unstated
+  conditions: Any noncompliance, including failure to disclose, can prompt requests for clarification
+    or notification of the author’s institution. The journal may reject the manuscript, issue a correction
+    or editorial notice, or retract a published article. Box 1 specifies no AI-specific appeal.
+  evidence:
+  - source: staff-editors
+    quote: Noncompliance with this policy, including failure to disclose AI use, may be considered misrepresentation
+      of methods, contributions, and/or results and may be considered a breach of PLOS Medicine ’s publication
+      policies.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Where concerns arise, PLOS Medicine may seek clarification from the authors and/or notify their
+      institution(s).
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Depending on the circumstances, the journal may reject a manuscript before publication or,
+      following publication, take appropriate corrective action, including issuing a correction, editorial
+      notice or retraction.
+    quote_provenance: raw_bytes
+- axis: reference_gathering
+  permission: discouraged
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - methods
+  - acknowledgements
+  rationale: quality
+  conditions: PLOS Medicine discourages generative AI for preparing reference lists. If used, check that
+    each citation is accurate, appropriate and supports the claim. This rule concerns the reference list,
+    separate from literature discovery for research. Outline use in the cover letter. Give the full AI
+    disclosure in Methods, or Acknowledgements for a non-research article without Methods. Name tools,
+    versions, tasks and substantive contributions. State non-use where relevant.
+  evidence:
+  - source: staff-editors
+    quote: We discourage the use of generative AI for preparing reference lists as this may introduce
+      inaccurate, fabricated, and/or inappropriate references.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: If you use an AI tool to support reference list preparation, you must carefully review the
+      resultant reference list to ensure that all references are appropriate, accurate, and support the
+      content as reported in your article.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For PLOS Medicine submissions, all use of AI must be disclosed in the Methods section under
+      an “AI disclosure” subheading and outlined in the cover letter.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For non-research article types without a Methods section, the declaration should be included
+      in the Acknowledgements.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: Disclosures should specify the AI tool(s) and version(s) used and the tasks performed or assisted
+      by AI. Where AI has been used substantively in the research, analysis, or development of the manuscript,
+      its use should also be described.
+    quote_provenance: raw_bytes
+  - source: staff-editors
+    quote: For transparency, authors should also state when AI tools were not used in the research or
+      preparation of the manuscript, where relevant.
+    quote_provenance: raw_bytes
+  location_note: Outline in the cover letter. Full statement in Methods or, for non-research articles
+    without Methods, Acknowledgements.
+- axis: passing_off
+  permission: prohibited
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: unstated
+  conditions: Using AI to fabricate or misrepresent primary research data breaches publication ethics.
+    The rule concerns how the data are represented.
+  evidence:
+  - source: publishing-ethics
+    quote: The use of AI tools and technologies to fabricate or otherwise misrepresent primary research
+      data is unacceptable and will be considered by PLOS to be a breach of publication ethics.
+    quote_provenance: raw_bytes
+- axis: publisher_own_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - decision_letter
+  rationale: quality
+  conditions: Editors must keep confidential material out of AI tools. AI cannot issue decisions and should
+    not evaluate or summarise submissions. Report assistance in the decision letter. PLOS separately uses
+    vetted systems for submission checks, screening and integrity investigations.
+  evidence:
+  - source: publishing-ethics
+    quote: AI tools cannot serve as peer reviewers or as decision-issuing editors, and should not be used
+      by reviewers or editors to summarize or evaluate submission content.
+    quote_provenance: raw_bytes
+  - source: publishing-ethics
+    quote: Editorial board members and reviewers must not upload submissions, submission summaries, or
+      any comments that would reveal information about unpublished submissions to generative AI tools,
+      web platforms, databases, or other services.
+    quote_provenance: raw_bytes
+  - source: publishing-ethics
+    quote: Any AI use by a reviewer or editor must be disclosed as discussed in the AI use disclosures
+      section of this policy.
+    quote_provenance: raw_bytes
+  - source: publishing-ethics
+    quote: For AI use by editors or reviewers, the disclosure should be in the review form or decision
+      letter so that the information about AI use is available to authors when they receive their decision
+      letter.
+    quote_provenance: raw_bytes
+  - source: publishing-ethics
+    quote: PLOS uses AI tools to support submission checks, screening, and integrity investigations, and
+      we may also integrate AI tools to further support our publishing processes, communications, and
+      author services.
+    quote_provenance: raw_bytes
+  - source: publishing-ethics
+    quote: We carefully vet all AI tools used by PLOS to ensure that they meet strict internal standards
+      for efficacy and data security.
+    quote_provenance: raw_bytes
+  permission_label: Support only · No AI decisions
+  disclosure_label: Editors disclose assistance
+- axis: detection_screening
+  permission: permitted
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: unstated
+  conditions: PLOS may use AI detection tools to assess individual articles and follows up reports of
+    suspected undisclosed use. This does not establish routine AI-text screening of every submission.
+  evidence:
+  - source: publishing-ethics
+    quote: We may use available AI detection tools in article-level checks or assessments, and we follow
+      up if editors, reviewers, staff, or readers report concerns about undisclosed AI use.
+    quote_provenance: raw_bytes
+coherence:
+- axis: language_refinement
+  sources:
+  - staff-editors
+  - publishing-ethics
+  summary: The staff editors say “all use of AI must be disclosed” and give an example for language editing
+    alone. The FAQ states “We do not require disclosure of AI use for language improvements”. The two
+    instructions give different answers for the same task.
+metadata_inconsistency: []

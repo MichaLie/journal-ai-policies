@@ -4,10 +4,10 @@
   "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-editors.html",
   "final_url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-editors.html",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "d9a56daf56e6de5493b24d2670f84dad5497bdd5f060de446f83dbd1f255503f",
+  "fetched": "2026-12-31",
+  "sha256": "b0225174cc4b606307e1f6e27afbbba47490294b7eede3ea77a0ffacdc2fbbcc",
   "text_sha256": "9156241b91cd5c3a9b464387e97de0a37af7ec8ed4c1ca790a8c4d321df1ec58",
-  "bytes": 21563,
+  "bytes": 21199,
   "adjudicated_sha256": "9156241b91cd5c3a9b464387e97de0a37af7ec8ed4c1ca790a8c4d321df1ec58",
   "history": [
     {

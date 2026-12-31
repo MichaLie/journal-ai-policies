@@ -1,0 +1,19 @@
+{
+  "entity": "wiley",
+  "source": "licensing",
+  "url": "https://www.wiley.com/en-us/research-intelligence/ai-solutions/licensing",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "4d6021808120c00c79d0f38aee3969a7656ac17812383fc6d0f8b38c3e30b090",
+  "bytes": 135,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "4d6021808120c00c79d0f38aee3969a7656ac17812383fc6d0f8b38c3e30b090"
+    }
+  ]
+}

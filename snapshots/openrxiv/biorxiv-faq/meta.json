@@ -1,0 +1,19 @@
+{
+  "entity": "openrxiv",
+  "source": "biorxiv-faq",
+  "url": "https://www.biorxiv.org/about/FAQ",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "b4ef63e3d1144ca067f92ab29084c35eeb72cf197e0b06c1ea471052a92f2c86",
+  "bytes": 285,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "b4ef63e3d1144ca067f92ab29084c35eeb72cf197e0b06c1ea471052a92f2c86"
+    }
+  ]
+}

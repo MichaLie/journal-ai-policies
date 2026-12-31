@@ -1,0 +1,3 @@
+Reviewers should not upload the manuscript, or any part of it, into an AI tool as this may violate the authors’ confidentiality and proprietary rights, and—where the manuscript contains personally identifiable information—may breach data privacy rights.
+
+reviewers should not upload their peer review comments into an AI tool, even if it is for the purpose of improving language and readability.

@@ -1,0 +1,7 @@
+If generative AI tools have been used in the analysis, we expect requests to have appropriate human oversight; the extent and nature of AI use in identifying, investigating, and describing the issue should therefore be declared.
+
+Reviewers should not use AI tools to generate their reviews as these cannot substitute for the reviewer’s own critical thinking and professional insights.
+
+Editors may occasionally utilise secure, Elsevier-approved AI tools to support their work—for example creating summaries for internal use and checking for adherence to reporting guidelines and editorial policies.
+
+All AI outputs are carefully reviewed by editors for accuracy. Importantly, AI is not used for critical evaluation of papers or to make editorial decisions, and editors retain full responsibility for all content and publication choices.

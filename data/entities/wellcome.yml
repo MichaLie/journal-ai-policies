@@ -19,8 +19,8 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2026-04-08'
-  last_verified: '2026-11-20'
-  content_sha256: 94682017a094bb4c04efced5fc96f5c754000c37f5e6e618ba69774263269bd0
+  last_verified: '2026-12-31'
+  content_sha256: 573ab99bcbe18b0cc3ea89b7fbba77000e98a3a86907d1c4b493328df838b7b2
   note: null
 policies:
 - axis: writing_drafting
@@ -64,26 +64,38 @@ policies:
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: Applies to grant applications, not manuscripts. Improving the standard of English, formatting
-    and reducing word count are listed as minimal use, which need not be declared.
+  conditions: Improving English, formatting or reducing the word count in an application counts as minimal
+    use and need not be declared. Do not enter confidential information or personal data. Check the output
+    and remove false, misleading or invented material.
   evidence:
   - source: ai-guidance
     quote: 'Applicants are not required to disclose any minimal use of generative AI tools on their application
-      form. Examples of minimal use include: translating applications from other languages to English improving
-      the standard of English formatting or reducing word count'
+      form. Examples of minimal use include: translating applications from other languages to English
+      improving the standard of English formatting or reducing word count'
+    quote_provenance: raw_bytes
+  - source: ai-guidance
+    quote: protect confidential information and personal data by not inputting it into generative AI tools
+      ensure the outputs from generative AI tools used in their applications are valid (this includes
+      removing any false, misleading or hallucinated information)
     quote_provenance: raw_bytes
 - axis: translation
   permission: permitted
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: Applies to grant applications, not manuscripts. Translating an application into English counts
-    as minimal use and need not be declared.
+  conditions: Translating the application into English counts as minimal use and need not be declared.
+    Do not enter confidential information or personal data. Check the output and remove false, misleading
+    or invented material.
   evidence:
   - source: ai-guidance
     quote: 'Applicants are not required to disclose any minimal use of generative AI tools on their application
-      form. Examples of minimal use include: translating applications from other languages to English improving
-      the standard of English formatting or reducing word count'
+      form. Examples of minimal use include: translating applications from other languages to English
+      improving the standard of English formatting or reducing word count'
+    quote_provenance: raw_bytes
+  - source: ai-guidance
+    quote: protect confidential information and personal data by not inputting it into generative AI tools
+      ensure the outputs from generative AI tools used in their applications are valid (this includes
+      removing any false, misleading or hallucinated information)
     quote_provenance: raw_bytes
 - axis: passing_off
   permission: prohibited
@@ -192,19 +204,22 @@ policies:
       may be entered into them for processing purposes, for example, to assess scheme eligibility or remit.
     quote_provenance: raw_bytes
 - axis: due_process
-  permission: permitted_with_conditions
+  permission: not_addressed
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: Applies to grant applications. Any concerns raised that generative AI has been misused will
-    be investigated. A trigger for review is stated. Notification of the applicant and a route of appeal
-    are not stated.
+  conditions: Wellcome says concerns about misuse in applications will be investigated. It specifies no
+    further threshold, individual notice, penalty or appeal. An investigation alone does not establish
+    one of these procedures.
   evidence:
   - source: ai-guidance
     quote: Any concerns raised that generative AI has been misused will be investigated.
     quote_provenance: raw_bytes
+    evidence_role: documents_absence
   - source: ai-guidance
     quote: Clarified that any concerns raised that generative AI has been misused in our application process
       will be investigated.
     quote_provenance: raw_bytes
+    evidence_role: documents_absence
+  permission_label: Investigation stated · No specific remedy
 coherence: []

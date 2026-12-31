@@ -1,0 +1,238 @@
+id: hfsp
+name: Human Frontier Science Program (HFSP)
+type: funder
+parent: null
+platform: null
+policy_owner: hfsp
+delegates_to_journal: false
+policy_architecture: rule_with_exemptions
+homepage: null
+notes: Preliminary guidance dated 14 December 2026 for funding applicants, reviewers and staff. Describe
+  generative AI use in the application or review report. HFSP requires human oversight and asks users
+  to consider energy use and environmental impact.
+sources:
+- id: generative-ai
+  url: https://www.hfsp.org/preliminary-guidance-responsible-use-generative-ai
+  role: guidance
+  audience: all
+  status: current
+  authoritative: true
+  fetch_method: http
+  date_source: stated
+  last_verified: '2026-12-31'
+  content_sha256: 8ac38b1e38928cc1bb624359b863ac14bb48500afcc940a7d09900a0d7c3dbe0
+  adjudicated_sha256: null
+  note: Preliminary guidance on the application and review process. The stated date is the update date
+    on the page.
+  stated_date: '2026-12-14'
+policies:
+- axis: language_refinement
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - submission_field
+  rationale: accountability
+  conditions: Applicants may improve English, adjust formatting or shorten text. Declare use in the application
+    form. Check the output and keep confidential and personal data out of tools.
+  evidence:
+  - source: generative-ai
+    quote: Applicants for HFSP funding may responsibly use generative AI tools when preparing a funding
+      proposal, however, applicants must inform HFSP of their use of generative AI in their application.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: improving the standard of English formatting or reducing word count.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: to generate an entire application, or sections of an application, without human involvement.
+      without disclosing their use in the application form.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: protect confidential information and personal data by not inputting it into generative AI tools
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Applicants are responsible for the content of their applications.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: ensure the outputs from generative AI tools used in their applications are valid
+    quote_provenance: raw_bytes
+- axis: translation
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - submission_field
+  rationale: accountability
+  conditions: Translation into English is allowed. Disclose use in the application form, verify the output
+    and keep confidential and personal data out of AI tools.
+  evidence:
+  - source: generative-ai
+    quote: Applicants for HFSP funding may responsibly use generative AI tools when preparing a funding
+      proposal, however, applicants must inform HFSP of their use of generative AI in their application.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: translating applications from other languages to English
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: to generate an entire application, or sections of an application, without human involvement.
+      without disclosing their use in the application form.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: protect confidential information and personal data by not inputting it into generative AI tools
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Applicants are responsible for the content of their applications.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: ensure the outputs from generative AI tools used in their applications are valid
+    quote_provenance: raw_bytes
+- axis: writing_drafting
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - submission_field
+  rationale: accountability
+  conditions: Applicants may use generative AI for assistance. Never generate an entire application or
+    section without human involvement. Declare use in the form. Verify output and take responsibility
+    for the proposal. Protect confidential and personal information. Respect third-party rights, credit
+    sources and obtain the copyright holder’s consent.
+  evidence:
+  - source: generative-ai
+    quote: Applicants for HFSP funding may responsibly use generative AI tools when preparing a funding
+      proposal, however, applicants must inform HFSP of their use of generative AI in their application.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: to generate an entire application, or sections of an application, without human involvement.
+      without disclosing their use in the application form.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: protect confidential information and personal data by not inputting it into generative AI tools
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Applicants are responsible for the content of their applications.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: ensure the outputs from generative AI tools used in their applications are valid
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: be aware of third-party intellectual property rights (where the rights to the material belong
+      to someone else) when using AI tools in an application and only use information from third-party
+      sources with consent from the relevant copyright holder.
+    quote_provenance: raw_bytes
+- axis: research_process_ai
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - submission_field
+  rationale: accountability
+  conditions: In preparing an application, examples include comparing sources, analysing data and generating
+    or refining code. This guidance concerns the application stage. Disclose use in the application form,
+    verify the output and keep confidential and personal data out of AI tools.
+  evidence:
+  - source: generative-ai
+    quote: Applicants for HFSP funding may responsibly use generative AI tools when preparing a funding
+      proposal, however, applicants must inform HFSP of their use of generative AI in their application.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: comparing literature sources interpreting, analysing or summarising data (including audio,
+      image files) and text generating or refining code
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: to generate an entire application, or sections of an application, without human involvement.
+      without disclosing their use in the application form.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: protect confidential information and personal data by not inputting it into generative AI tools
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Applicants are responsible for the content of their applications.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: ensure the outputs from generative AI tools used in their applications are valid
+    quote_provenance: raw_bytes
+- axis: passing_off
+  permission: prohibited
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: unstated
+  conditions: Grant applicants must not fabricate or alter original data, images or results. Faking references
+    also breaches the rules.
+  evidence:
+  - source: generative-ai
+    quote: 'Applicants must not use generative AI tools: for uses that would breach research integrity
+      expectations.'
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: fabricating, falsifying, manipulating, duplicating, altering original data, images or results
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: faking citations or references
+    quote_provenance: raw_bytes
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - review_report
+  rationale: confidentiality
+  conditions: No assessment involving confidential material. Support such as refining a review or identifying
+    literature is conditional on confidentiality and use of an enterprise or local tool that does not
+    train on prompts. Declare all AI assistance in the report. Reviewers remain accountable.
+  evidence:
+  - source: generative-ai
+    quote: The use of generative AI is not permitted in the assessment of applications where it involves
+      confidential material.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: HFSPO recognises that reviewers may wish to use AI tools to help organise and refine a peer
+      review report, to identify relevant literature or to ask general questions about research methods
+      or directions.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Such use is permitted if it does not breach HFSP’s Confidentiality Agreement.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: For this reason, HFSP requires that reviewers only use enterprise or locally installed AI tools
+      that do not use prompts for training purposes.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Any use of AI tools needs to be transparently declared in the reviewer’s report.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Reviewers are fully accountable for all content in their reports.
+    quote_provenance: raw_bytes
+- axis: publisher_own_use
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: confidentiality
+  conditions: The secretariat may screen literature and check aspects of eligibility in a confidential,
+    in-house system. Humans make all funding decisions.
+  evidence:
+  - source: generative-ai
+    quote: The HFSP secretariat may use AI support to check aspects of eligibility and for literature
+      screening.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Any such evaluation will be done in an in-house system and strictly respecting confidentiality
+      rules.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: No decisions will be made using AI, all decisions are taken by human experts.
+    quote_provenance: raw_bytes
+  - source: generative-ai
+    quote: Responsibility for HFSP funding decisions rests exclusively with the HFSP Secretariat, the
+      Review Committees, and the HFSPO Board of Trustees.
+    quote_provenance: raw_bytes
+- axis: due_process
+  permission: not_addressed
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: unstated
+  conditions: The applicant guidance says concerns about misuse will be investigated. It specifies no
+    additional threshold, notice, penalty or appeal for applicants.
+  evidence:
+  - source: generative-ai
+    quote: Any concerns regarding the misuse of generative AI will be investigated.
+    quote_provenance: raw_bytes
+    evidence_role: documents_absence
+  permission_label: Investigation stated · No specific remedy
+coherence: []
+metadata_inconsistency: []

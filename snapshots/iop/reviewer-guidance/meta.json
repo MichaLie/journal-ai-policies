@@ -1,0 +1,19 @@
+{
+  "entity": "iop",
+  "source": "reviewer-guidance",
+  "url": "https://publishingsupport.iopscience.iop.org/ethics-for-reviewers/",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "ecded9214aa4dc9201c2381d61c6189c918ceb84a691299920eaa6cf352ae989",
+  "bytes": 842,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "ecded9214aa4dc9201c2381d61c6189c918ceb84a691299920eaa6cf352ae989"
+    }
+  ]
+}

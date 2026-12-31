@@ -1,0 +1,23 @@
+Last updated: November 2026, we review this guidance regularly as AI tools and practices evolve.
+
+Wiley journals are expected to follow this guidance consistently.
+
+The Machine-Generated Content Detection tool in Research Exchange generates two different outputs for each manuscript: detection for the title+abstract and output for the main body of text.
+
+These outputs will either read “Low probability of machine-generated content” or “High probability of machine-generated content.”
+
+Generative AI detection tools should not be used as a primary decision-making tool given they have statistically significant chances to produce false positives.
+
+You must not upload peer reviewer reports or manuscripts under review to AI detection tools.
+
+COPE (Committee on Publication Ethics) retraction guidelines and Wiley policies do not consider undisclosed AI use to be a sole criterion for retraction.
+
+Retractions may however be necessary if there are major errors introduced by AI which compromise or invalidate the conclusions of an article.
+
+Corrections may be more suitable for errors introduced through AI use that do not affect the conclusions of an article.
+
+You MUST NOT Upload a manuscript under review, in full or in part, to a third-party AI tool. Share confidential manuscript content with a third-party AI tool.
+
+If you use AI to help draft or substantially develop your editorial feedback, you should disclose that use.
+
+Your disclosure should identify: the AI tool and version you used; the date or year you used it; how the tool supported you; that you reviewed and approved the resulting content. Include the disclosure in your manuscript decision letter.

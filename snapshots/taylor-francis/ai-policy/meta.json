@@ -4,11 +4,11 @@
   "url": "https://taylorandfrancis.com/our-policies/ai-policy/",
   "final_url": "https://taylorandfrancis.com/our-policies/ai-policy/",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "7f1c4fc962b7571dcd57676de8a58b098486c0b5e5554901e4c5a4c24d6eff41",
+  "fetched": "2026-12-31",
+  "sha256": "aee57b04099bc976481bef09da607b8d76671e1a0e7d3e311ac753609158860c",
   "text_sha256": "4e7a915e74b31dc25d6a51f9d0d48af6f96cb5db2ca3f93eb581d7de7b3c3a26",
   "bytes": 112302,
-  "adjudicated_sha256": null,
+  "adjudicated_sha256": "4e7a915e74b31dc25d6a51f9d0d48af6f96cb5db2ca3f93eb581d7de7b3c3a26",
   "history": [
     {
       "fetched": "2026-11-20",

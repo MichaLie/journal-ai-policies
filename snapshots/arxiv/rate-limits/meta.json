@@ -1,0 +1,19 @@
+{
+  "entity": "arxiv",
+  "source": "rate-limits",
+  "url": "https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "6e49ba6f737aa853cf4b9b8513bd6a6234e220205a03e0b2d7be51317c1ae106",
+  "bytes": 139,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "6e49ba6f737aa853cf4b9b8513bd6a6234e220205a03e0b2d7be51317c1ae106"
+    }
+  ]
+}

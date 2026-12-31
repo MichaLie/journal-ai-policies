@@ -1,0 +1,19 @@
+{
+  "entity": "wiley",
+  "source": "sample-ccbyncnd",
+  "url": "https://authors.wiley.com/asset/Open-Access-Agreement-Sample-CC-BY-NC-ND.pdf",
+  "capture_method": "pdf_excerpt",
+  "capture_scope": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "2497bdf52fa686c0a2a043d17865ff871f2a0c5cc7dcce8cb5cfa27f1bc044b8",
+  "bytes": 543,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "2497bdf52fa686c0a2a043d17865ff871f2a0c5cc7dcce8cb5cfa27f1bc044b8"
+    }
+  ]
+}

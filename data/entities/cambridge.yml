@@ -7,11 +7,13 @@ policy_owner: cambridge
 delegates_to_journal: true
 policy_architecture: prose
 homepage: null
-notes: 'Cambridge sets one general rule for any AI use: it must be declared and explained, authors are accountable
-  for it, it should not replace human critical thinking, judgement and oversight, and it must not breach
-  Cambridge''s plagiarism policy. AI does not meet Cambridge''s requirements for authorship, and AI and
-  LLM tools may not be listed as an author. Individual journals may add their own requirements. The policy says: "Please note, individual journals may have more specific requirements
-  or guidelines for upholding this policy."'
+notes: 'Cambridge sets one general rule for any AI use: it must be declared and explained, authors are
+  accountable for it, it should not replace human critical thinking, judgement and oversight, and it must
+  not breach Cambridge''s plagiarism policy. AI does not meet Cambridge''s requirements for authorship,
+  and AI and LLM tools may not be listed as an author. Individual journals may add their own requirements.
+  The policy says: "Please note, individual journals may have more specific requirements or guidelines
+  for upholding this policy." In peer review, humans make editorial decisions and suspected AI misconduct
+  follows the misconduct procedures.'
 sources:
 - id: ai-policy
   url: https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals
@@ -21,10 +23,22 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-12-02'
-  content_sha256: 93f96ad7220372b5783d74311f15caf61a7f7d58f254fc714533f28a5eff33f9
+  last_verified: '2026-12-31'
+  content_sha256: 0d6206598b5d552413737b81a1691821cde5555ebd0e2e1d373cf83d72743682
   note: null
   adjudicated_sha256: 0c55f8682822670bb10d9a0f60b5175adf415709c08636d13c84e53f6a33a960
+- id: peer-review
+  url: https://www.cambridge.org/core/services/publishing-ethics/core-editorial-policies-journals
+  role: guidance
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Peer review and editorial process guidance, including confidentiality and misconduct.
+  label: Core editorial policies
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -93,5 +107,27 @@ policies:
   - source: ai-policy
     quote: Please note, individual journals may have more specific requirements or guidelines for upholding
       this policy.
+    quote_provenance: raw_bytes
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: confidentiality
+  conditions: Unless Cambridge and the journal agree otherwise, keep every part of an unpublished manuscript,
+    including passages in reviewer reports, out of non-approved tools. Approval alone does not authorise
+    delegation. Confidentiality breaches may be reported to the reviewer’s institution.
+  evidence:
+  - source: peer-review
+    quote: Unless otherwise specified or agreed by Cambridge and the journal, no part of an unpublished
+      manuscript should be shared with non-Cambridge approved generative artificial intelligence (AI)
+      tool.
+    quote_provenance: raw_bytes
+  - source: peer-review
+    quote: This extends to reviewer reports which contain information and material from the manuscript
+      under review.
+    quote_provenance: raw_bytes
+  - source: peer-review
+    quote: Any breach of confidentiality will be considered peer review misconduct, and may be reported
+      to the reviewer’s institution.
     quote_provenance: raw_bytes
 coherence: []

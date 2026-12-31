@@ -1,0 +1,7 @@
+Not to submit any manuscript, supplementary information or related materials, to any Large Language Models (LLMs) or Generative Artificial Intelligence (GenAI) chatbots, such as ChatGPT as this may violate the authors’ confidentiality and proprietary rights and may breach data privacy rights.
+
+Not to use an AI tool to generate the content of a peer review report.
+
+To use an AI tool solely for the purposes of copy editing or improving the quality of the language in a peer review report only if the system does not save or use inputs to train the model.
+
+You must disclose this usage to the editor via the ‘Confidential Comments to the Editor’ box on the reviewer report form and state the purpose of the usage, and that you have confirmed that the system does not save or use your input to train the model.

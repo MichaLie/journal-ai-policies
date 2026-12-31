@@ -7,10 +7,10 @@ policy_owner: bmj
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
 homepage: null
-notes: One AI policy covers all BMJ titles, content types and formats, and is built on transparent declaration.
-  Authors describe in the contributor section what AI was used, why and how, and are also expected to
-  disclose AI use in key cited sources, to the best of their knowledge. The site's copyright notice reserves
-  rights including for AI training; this notice is separate from the AI-use policy.
+notes: BMJ covers all content types and formats. For written material, report the technology, purpose
+  and task in the contributor section. Add fuller Methods detail for research use. The general declaration
+  applies to language help without an express editing exemption. Authors should also report known AI use
+  in key cited sources.
 sources:
 - id: ai-policy
   url: https://www.bmj.com/content/ai-use
@@ -20,20 +20,44 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-11-11'
-  content_sha256: c1bc68ca35d0e3f661f940f212215c1962a19c41079cd6b22a197d985900b100
+  last_verified: '2026-12-31'
+  content_sha256: a90d738af4480933cf041d853d03f4a44ec96ae82bfcfc984b754d2df8f89267
   note: Downloaded directly on 11 November 2026. Automated downloads were blocked on 20 November 2026, so every
     quoted sentence was checked on the live page in a browser that day.
+- id: author-hub
+  url: https://authors.bmj.com/policies/ai-use/
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: BMJ Author Hub policy on the declaration, optional supplementary material and follow-up.
+  label: Author Hub
+- id: contributorship
+  url: https://authors.bmj.com/policies/bmj-policy-on-authorship/
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Authorship and contributorship instructions for written work.
+  label: Authorship and contributorship
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - contributor_section
   rationale: accountability
-  conditions: AI use is described in the contributor section, stating what was used, why and how. Editors
-    consider whether the use is suitable. Authors are responsible for AI-produced content. Only humans
-    are recognised as authors, since they must be accountable for the work.
+  conditions: Authors remain responsible for all AI-produced text. Only people qualify for authorship.
+    For written material, identify the technology, purpose and task in the contributor section. For research
+    use also provide fuller details in Methods.
   evidence:
   - source: ai-policy
     quote: BMJ will consider content where AI technologies are used.
@@ -57,16 +81,26 @@ policies:
     quote: BMJ only recognises humans as being capable of authorship since they must be accountable for
       the work.
     quote_provenance: raw_bytes
+  - source: contributorship
+    quote: Include an acknowledgement of AI use in the ‘contributor’ section of written material. If the
+      AI use was in the course of research, a fuller description should be included in the methods section.
+    quote_provenance: raw_bytes
+  - source: author-hub
+    quote: 'Transparent declaration includes a description of: What AI technology was used (the name of
+      the technology) Why this AI technology was used (the reason for its use) How the AI technology was
+      used (what the task of the technology was)'
+    quote_provenance: raw_bytes
+  location_note: Contributor section for written material. Add Methods for research use
 - axis: illustrative_images
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - contributor_section
   rationale: accountability
-  conditions: The policy applies to all formats, including diagrams, photographs and other images or illustrative
-    materials. AI use is described in the contributor section, stating what was used, why and how. Editors
-    consider whether the use is suitable. Authors are responsible for AI-produced content. Only humans
-    are recognised as authors, since they must be accountable for the work.
+  conditions: The policy includes diagrams, photographs and illustrations. Authors remain responsible
+    for the content. For written material, identify the technology, purpose and task in the contributor
+    section. For research use also provide fuller details in Methods. The guidance names no equivalent
+    section for standalone non-written material.
   evidence:
   - source: ai-policy
     quote: It applies to all formats, including, without limitation, all text, audio, video and audio-visual
@@ -92,16 +126,25 @@ policies:
     quote: BMJ only recognises humans as being capable of authorship since they must be accountable for
       the work.
     quote_provenance: raw_bytes
+  - source: contributorship
+    quote: Include an acknowledgement of AI use in the ‘contributor’ section of written material. If the
+      AI use was in the course of research, a fuller description should be included in the methods section.
+    quote_provenance: raw_bytes
+  - source: author-hub
+    quote: 'Transparent declaration includes a description of: What AI technology was used (the name of
+      the technology) Why this AI technology was used (the reason for its use) How the AI technology was
+      used (what the task of the technology was)'
+    quote_provenance: raw_bytes
+  location_note: Contributor section for written material. Add Methods for research use
 - axis: data_presentation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - contributor_section
   rationale: accountability
-  conditions: The policy applies to all formats, including tables and data. AI use is described in the
-    contributor section, stating what was used, why and how. Editors consider whether the use is suitable.
-    Authors are responsible for AI-produced content. Only humans are recognised as authors, since they
-    must be accountable for the work.
+  conditions: Report help with presenting data. Authors must check the content. For written material,
+    identify the technology, purpose and task in the contributor section. For research use also provide
+    fuller details in Methods. The guidance names no equivalent section for standalone non-written material.
   evidence:
   - source: ai-policy
     quote: It applies to all formats, including, without limitation, all text, audio, video and audio-visual
@@ -127,16 +170,26 @@ policies:
     quote: BMJ only recognises humans as being capable of authorship since they must be accountable for
       the work.
     quote_provenance: raw_bytes
+  - source: contributorship
+    quote: Include an acknowledgement of AI use in the ‘contributor’ section of written material. If the
+      AI use was in the course of research, a fuller description should be included in the methods section.
+    quote_provenance: raw_bytes
+  - source: author-hub
+    quote: 'Transparent declaration includes a description of: What AI technology was used (the name of
+      the technology) Why this AI technology was used (the reason for its use) How the AI technology was
+      used (what the task of the technology was)'
+    quote_provenance: raw_bytes
+  location_note: Contributor section for written material. Add Methods for research use
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
+  - contributor_section
   rationale: accountability
-  conditions: The policy applies to all formats, including data and diagrams. AI use is described in the
-    contributor section, stating what was used, why and how. Editors consider whether the use is suitable.
-    Authors are responsible for AI-produced content. Only humans are recognised as authors, since they
-    must be accountable for the work.
+  conditions: The policy covers visual material. Authors remain responsible for the content. For written
+    material, identify the technology, purpose and task in the contributor section. For research use also
+    provide fuller details in Methods. The guidance names no equivalent section for standalone non-written
+    material.
   evidence:
   - source: ai-policy
     quote: It applies to all formats, including, without limitation, all text, audio, video and audio-visual
@@ -162,17 +215,26 @@ policies:
     quote: BMJ only recognises humans as being capable of authorship since they must be accountable for
       the work.
     quote_provenance: raw_bytes
+  - source: contributorship
+    quote: Include an acknowledgement of AI use in the ‘contributor’ section of written material. If the
+      AI use was in the course of research, a fuller description should be included in the methods section.
+    quote_provenance: raw_bytes
+  - source: author-hub
+    quote: 'Transparent declaration includes a description of: What AI technology was used (the name of
+      the technology) Why this AI technology was used (the reason for its use) How the AI technology was
+      used (what the task of the technology was)'
+    quote_provenance: raw_bytes
+  location_note: Contributor section for written material. Add Methods for research use
 - axis: research_process_ai
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
+  - contributor_section
   - methods
-  - unspecified
   rationale: accountability
-  conditions: AI use in the course of research is acknowledged in the contributor section and described
-    more fully in the methods section. Disclosure also covers other work by the authors that underpins
-    the submitted content. Authors are responsible for AI-produced content. Only humans are recognised
-    as authors, since they must be accountable for the work.
+  conditions: Explain research use, including underlying work on which the submission relies. Authors
+    remain accountable. For written material, identify the technology, purpose and task in the contributor
+    section. For research use also provide fuller details in Methods.
   evidence:
   - source: ai-policy
     quote: Include an acknowledgement of AI use in the ‘contributor’ section of written material. If the
@@ -190,6 +252,16 @@ policies:
     quote: BMJ only recognises humans as being capable of authorship since they must be accountable for
       the work.
     quote_provenance: raw_bytes
+  - source: contributorship
+    quote: Include an acknowledgement of AI use in the ‘contributor’ section of written material. If the
+      AI use was in the course of research, a fuller description should be included in the methods section.
+    quote_provenance: raw_bytes
+  - source: author-hub
+    quote: 'Transparent declaration includes a description of: What AI technology was used (the name of
+      the technology) Why this AI technology was used (the reason for its use) How the AI technology was
+      used (what the task of the technology was)'
+    quote_provenance: raw_bytes
+  location_note: Contributor section and Methods
 - axis: reviewer_use
   permission: permitted_with_conditions
   disclosure: required
@@ -221,15 +293,26 @@ policies:
   permission: permitted_with_conditions
   disclosure: encouraged
   disclosure_location:
-  - unspecified
+  - supplement
+  - other_relevant_section
   rationale: unstated
-  conditions: Authors are asked to consider supplying a summary of AI input, output and how the output was
-    reviewed, as supplementary files or additional information for the editor.
+  conditions: Consider supplying a summary of inputs, outputs and how you reviewed them. Use supplementary
+    files or give the editor additional information. Further details may be requested. This is not a routine
+    requirement to submit every prompt.
   evidence:
   - source: ai-policy
     quote: Consider including a summary of the input, output, and the way in which the AI output was reviewed
       on the part of the authors as supplementary files or additional information for the editor to review.
     quote_provenance: raw_bytes
+  - source: author-hub
+    quote: Consider including a summary of the input, output, and the way in which the AI output was reviewed
+      on the part of the authors as supplementary files or additional information for the editor to review.
+    quote_provenance: raw_bytes
+  - source: author-hub
+    quote: The editor may ask for more information and/or for information to be added to the content for
+      internal use and/or for publication.
+    quote_provenance: raw_bytes
+  location_note: Supplementary files or information for the editor
 - axis: detection_screening
   permission: permitted
   disclosure: not_addressed
@@ -250,11 +333,9 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: BMJ considers whether the way AI was used and declared is reasonable and consistent with
-    its publication policies and practice. Trigger and consequence are stated, as content may be rejected
-    or changed after publication on the basis of inadequate declaration or the circumstances of use. Contact
-    with the author is stated, as the editor may ask for more information or for information to be added
-    to the content. A route of appeal is not stated.
+  conditions: Editors may ask for more information or request additions for internal use or publication.
+    Inadequate declaration or the way AI was used can lead to rejection or action after publication. This
+    process does not guarantee contact.
   evidence:
   - source: ai-policy
     quote: BMJ will consider whether the way in which AI was used and declared is reasonable and consistent
@@ -267,5 +348,9 @@ policies:
   - source: ai-policy
     quote: Content may be rejected or be subject to post-publication changes on the basis of inadequate
       declaration or on the particular circumstances of its use.
+    quote_provenance: raw_bytes
+  - source: author-hub
+    quote: The editor may ask for more information and/or for information to be added to the content for
+      internal use and/or for publication.
     quote_provenance: raw_bytes
 coherence: []

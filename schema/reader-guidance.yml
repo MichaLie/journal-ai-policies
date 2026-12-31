@@ -19,17 +19,20 @@ citations:
     doi: 10.5334/pme.2431
     pmid: '41800434'
   plos2026:
-    text: PLOS. Ethical Publishing Practice — AI tools and technologies. Checked 20 November 2026.
+    text: PLOS. Ethical Publishing Practice, including the language-editing FAQ. Checked 31 December 2026.
     url: https://journals.plos.org/plosone/s/ethical-publishing-practice
   springer2026:
     text: Springer Nature. Announcement on responsible AI use, 10 September 2026. The framework is also
       present in the 4 August archive held here.
     url: https://group.springernature.com/de/group/media/press-releases/sn-policy-responsible-ai-use/53209516
   science2026:
-    text: Science journals. Editorial policies — AI and peer review. Checked 20 November 2026.
+    text: Science journals. Editorial policies — AI and peer review. Checked 31 December 2026.
     url: https://www.science.org/content/page/science-journals-editorial-policies
+  scienceTasks:
+    text: Science journals. Guidelines on AI use by task, pages 1–2. Checked 31 December 2026.
+    url: https://www.science.org/cms/asset/90bfdd0e-1aa3-474a-8421-041efd87cb4e/sept26_science_journals_guidelines_ai_use.pdf
 reassurance:
-  headline: You have almost certainly not done anything wrong.
+  headline: Before you submit
   # The opening counts are computed from the records by tools/build.py (opening_counts);
   # only the closing advice below is fixed wording.
   body: Describe permitted use plainly. A disclosure does not make a prohibited use acceptable.
@@ -111,15 +114,14 @@ boundary:
     A declaration helps readers understand the work, but does not override a prohibition.
 cases:
 - axis: language_refinement
-  worry: some
+  worry: check_first
   you_did: I used AI to fix my English, or to tidy up my writing
-  do_this: Check what the tool changed and what your journal exempts. Some publishers exempt all language
-    editing (PLOS exempts spelling, grammar and rephrasing for clarity or conciseness). Others exempt only
+  do_this: Check what the tool changed and what your journal exempts. The general PLOS FAQ exempts language help. PLOS Medicine’s staff editors ask for disclosure even for language editing. Some journals exempt only
     basic spelling and grammar checkers and ask you to declare fuller editing. If the model introduced
     arguments or interpretations, use the drafting guidance below.
   example:
     needed: false
-    text: '[Tool and version] was used for language editing only; no content was generated. The authors
+    text: '[Tool and version] was used for language editing only. No content was generated. The authors
       are responsible for the final text.'
     note: Use this optional wording only when it accurately describes the work and your journal does not
       require a fuller statement.
@@ -129,9 +131,10 @@ cases:
 - axis: writing_drafting
   worry: some
   you_did: I used AI to draft or substantially rewrite sections
-  do_this: Check that your journal permits the kind of drafting you used. Then name the tool, version
-    and sections, and explain your own verification. A declaration describes the work; it does not make
-    a prohibited use acceptable.
+  do_this: Check the rules for the article type and stage of submission. Science bars entering manuscript
+    text during revision and feeding reviews into AI to generate responses. Where drafting is allowed,
+    report the tool, version, affected sections and checks the journal requires.
+  body_cite: scienceTasks
   example:
     needed: true
     text: '[Tool and version] was used to draft [which sections], accessed [date]. All generated text
@@ -145,9 +148,9 @@ cases:
 - axis: reference_gathering
   worry: some
   you_did: I used AI to find papers or build my reference list
-  do_this: 'Check every reference against the original source before you submit: that it exists, says
-    what you claim, and supports the sentence you cite it for. Declare the assistance where your journal
-    asks for it.'
+  do_this: Check which task the journal covers. Finding papers for a research review, generating citations
+    and formatting a verified list can have different rules. Open each source and verify the details and
+    the claim it supports. Disclose the assistance where required.
   example:
     needed: true
     text: '[Tool and version] was used to identify candidate references, accessed [date]. Every reference
@@ -158,8 +161,7 @@ cases:
 - axis: translation
   worry: some
   you_did: I wrote in my own language and used AI to translate
-  do_this: Check the translation and your target journal’s rule. PLOS recommends disclosure but does not
-    require it; other policies ask for a declaration or specify how the translation should be checked.
+  do_this: Check the translation and your target journal’s rule. The general PLOS FAQ recommends disclosure for translation. PLOS Medicine’s editors ask authors to disclose all AI assistance. Check for any required human verification.
   example:
     needed: true
     text: The manuscript was drafted in [language] and translated into English using [tool and version]
@@ -174,20 +176,16 @@ cases:
 - axis: research_process_ai
   worry: some
   you_did: I used AI to write, debug or tidy analysis code
-  do_this: Report AI assistance with analysis scripts or software code in your methods, including what
-    the tool did and how you checked the result. PLOS explicitly requires disclosure for generating or
-    developing analysis code. This is research-process use; STM’s separate code-presentation category
-    covers formatting code for publication.
+  do_this: Check whether the tool changed what the code does. Science requires the model name and version
+    in Methods for new code or changes to its functionality. It exempts formatting that preserves functionality.
+    Check your journal’s own requirements for testing, disclosure and sharing the code.
   example:
     needed: true
     text: '[Tool and version] was used to assist with writing and debugging analysis code, accessed [date].
       All code was reviewed and tested by the authors; analysis scripts are available at [repository].'
-    note: 'Report it as software, beside your other tool versions. That is the register it belongs in.
-
-      '
-    placement_fallback: Follow the journal’s instructions; the methods section is a useful place to describe
-      analysis software and validation.
-  body_cite: plos2026
+    note: Describe the tests you actually ran and give the repository link if the code is available.
+    placement_fallback: Follow the journal’s instructions for Methods and any separate AI declaration.
+  body_cite: scienceTasks
 - axis: research_process_ai
   worry: some
   you_did: I let an AI agent run analyses, searches or multi-step work for me
@@ -253,11 +251,9 @@ cases:
 - axis: passing_off
   worry: check_first
   you_did: I am wondering whether generated content can stand in for data I do not have
-  do_this: 'No. Every publisher and journal here that addresses this forbids it, and it is the thing all
-    the other rules exist to protect against. If a figure, a value or a participant did not come from your research, it
-    cannot appear as though it did.
-
-    '
+  do_this: Never present generated content as observed data. If your study examines a model’s outputs,
+    identify them as such and explain how you collected them. For plots of real observations, check the
+    data visualisation rules.
   example:
     needed: false
     text: null

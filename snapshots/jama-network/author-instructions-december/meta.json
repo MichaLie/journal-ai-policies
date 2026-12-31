@@ -1,0 +1,19 @@
+{
+  "entity": "jama-network",
+  "source": "author-instructions-december",
+  "url": "https://jamanetwork.com/journals/jama/pages/instructions-for-authors",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "458f1102d7455aebee5100f0476a9506578e4ff182a5f38e3645997b1c1b51cd",
+  "bytes": 7571,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "458f1102d7455aebee5100f0476a9506578e4ff182a5f38e3645997b1c1b51cd"
+    }
+  ]
+}

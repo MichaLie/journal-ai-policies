@@ -16,6 +16,7 @@ with no publisher and no activity is not an evidence grid.
 """
 from __future__ import annotations
 import json, html, re, yaml
+import reader
 from urllib.parse import urlsplit
 from consensus import compute as compute_consensus, in_comparison, MIN_CONFIDENT
 from common import (DOCS, SCHEMA, load_entities, load_axes, axis_index, age_days,
@@ -30,9 +31,7 @@ DISC = {"required": "required", "encouraged": "encouraged",
 WORRY = {"low": ("usually nothing to do", "w-low"),
          "some": ("declare it", "w-some"),
          "check_first": ("check before you do it", "w-check")}
-SECTIONS = [("fine", "You are probably fine"), ("cases", "Find what you did"),
-            ("do", "What to do"), ("summary", "What applies"),
-            ("grid", "The grid"), ("records", "Sources"), ("method", "Method")]
+SECTIONS = [("check", "Check & Compare"), ("changes", "Changes"), ("records", "Sources & method")]
 # Filter groups for the grid and the records, derived from `type`. A missing type
 # means publisher, as in consensus.in_comparison. A national standard (GB/Z) sits
 # with the standards bodies; it is not a publisher, funder or preprint server.
@@ -47,7 +46,7 @@ ROLE_LABEL = {"policy": "Policy page", "guidance": "Guidance", "announcement": "
               "information": "Information page"}
 # Audience is shown only where it narrows who the page is for; "all" is the default.
 SPECIFIC_AUDIENCE = ("authors", "reviewers", "editors")
-PROV_LABEL = {"raw_bytes": "checked against the page",
+PROV_LABEL = {"raw_bytes": "checked against the stored text",
               "browser_dom": "checked against a saved browser extract",
               "summariser_relayed": "relayed, not directly checked",
               "unverified": "not verified"}
@@ -61,8 +60,14 @@ def domain(url: str) -> str:
 def source_label(s: dict) -> str:
     """'elsevier.com · Policy page', with the audience when it is a specific role."""
     label = "Policy page" if s.get("authoritative") else ROLE_LABEL.get(s.get("role"), "Page")
+    if s.get("id") == "staff-editors":
+        label = "Staff editorial, Box 1"
+    elif s.get("id") == "publishing-ethics":
+        label = "Ethics policy and FAQ"
     aud = s.get("audience", "all")
-    if aud in SPECIFIC_AUDIENCE:
+    if s.get("label"):
+        label = s["label"]
+    elif aud in SPECIFIC_AUDIENCE:
         label += f" for {aud}"
     url = s.get("live_url") or s.get("url")
     return f"{domain(url)} · {label}" if url else label
@@ -115,18 +120,28 @@ def filter_bar(scope: str, entities) -> str:
             f'<p class="fstat"></p></div>')
 
 
+def disclosure_places(p) -> str:
+    """Preserve unnamed locations without inferring a manuscript section."""
+    if p.get("location_note"):
+        return p["location_note"]
+    locations = p.get("disclosure_location") or []
+    names = [name.replace("_", " ") for name in locations if name != "unspecified"]
+    if "unspecified" in locations:
+        names.append("another location unspecified" if names else "no specific location recorded")
+    return ", ".join(names)
+
+
 def verdict_badges(p) -> str:
     """The grid cell's two values, in the grid's own classes and words, plus
     where the declaration goes. Hidden words keep it from reading as
     "conditional required" to a screen reader."""
     label, klass = PERM[p["permission"]]
     d = DISC[p["disclosure"]]
-    locs = [l for l in (p.get("disclosure_location") or []) if l != "unspecified"]
-    out = (f'<span class="verdict"><span class="p {klass}">{label}</span>'
-           f'<span class="vh">, disclosure </span><span class="d d-{d}">{d}</span>')
-    if locs:
-        out += '<span class="vh">, declared in </span>' + '<span class="vh">, </span>'.join(
-            f'<span class="loc">{esc(l.replace("_", " "))}</span>' for l in locs)
+    places = disclosure_places(p)
+    out = (f'<span class="verdict"><span class="p {klass}">{esc(p.get("permission_label", label))}</span>'
+           f'<span class="vh">, disclosure </span><span class="d d-{d}">{esc(p.get("disclosure_label", d))}</span>')
+    if places:
+        out += f'<span class="vh">, disclosure location </span><span class="loc">{esc(places)}</span>'
     return out + '</span>'
 
 
@@ -188,26 +203,29 @@ def opening_counts(entities) -> str:
     n_silent = len(d.get("not_addressed", []))
     n = n_allow + n_disc + n_ban + n_silent
     declared = sum(1 for p in allow if p.get("disclosure") == "required")
-    share = declared / n_allow if n_allow else 0
-    how = "nearly always" if share >= .9 else "usually" if share >= .6 else "often"
     parts = []
-    if n_ban == 0:
-        lead = f"Of the {n} publishers and journals assessed here on manuscript writing, none imposes a blanket ban on AI-assisted drafting: "
-    else:
-        lead = f"Of the {n} publishers and journals assessed here on manuscript writing, {n_ban} ban AI-assisted drafting, "
-    parts.append(f"{n_allow} allow it under conditions ({how} with a declaration, and some set stricter "
-                 "rules for particular article types or journals)")
+    lead = f"Of the {n} publishers and journals assessed here on manuscript writing, "
+    if n_ban:
+        parts.append(f"{n_ban} {'prohibits' if n_ban == 1 else 'prohibit'} AI-assisted first drafts")
+    elif n:
+        parts.append("none imposes a blanket ban on AI-assisted drafting")
+    if n_allow:
+        parts.append(f"{n_allow} {'allows' if n_allow == 1 else 'allow'} some use")
     if n_disc:
-        parts.append(f"{n_disc} ask you to keep AI to language and readability")
+        parts.append(f"{n_disc} {'discourages' if n_disc == 1 else 'discourage'} drafting")
     if n_silent:
-        parts.append(f"{n_silent} say nothing on it")
-    body = lead + (", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else parts[0]) + "."
+        parts.append(f"{n_silent} {'gives' if n_silent == 1 else 'give'} no permission rule")
+    body = "Manuscript writing has yet to be assessed."
+    if n:
+        body = lead + (", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else parts[0]) + "."
+    if n_allow:
+        body += (f" Of the {n_allow} allowing some use, {declared} "
+                 f"{'requires' if declared == 1 else 'require'} a declaration. Check the exceptions for your article type.")
     po = tally("passing_off")
     m = sum(len(v) for v in po.values()); k = len(po.get("prohibited", []))
     if m:
-        body += (f" What every one of the {m} that address it forbids is presenting AI output as your own data."
-                 if k == m else
-                 f" {k} of the {m} that address it forbid presenting AI output as your own data.")
+        body += (f" {k} of {m} assessed on data integrity {'forbids' if k == 1 else 'forbid'} "
+                 "presenting generated output as original observations.")
     return body
 
 
@@ -223,7 +241,7 @@ def cite_html(guide, key) -> str:
 
 def where_it_goes(axis: str, entities: list[dict]) -> list[tuple[str, list[str]]]:
     """Who wants this declared where, from the records. Never hand-written:
-    Wiley routes by purpose, Elsevier fixes one position, ICMJE wants two at
+    Locations vary by task. Some organisations ask for more than one at
     once. A single generic instruction would be wrong for most readers.
     Counts the same population as the consensus panel, and never names an
     organisation that prohibits the activity as a place to declare it."""
@@ -245,6 +263,9 @@ def where_it_goes(axis: str, entities: list[dict]) -> list[tuple[str, list[str]]
 
 def build() -> None:
     entities = load_entities()
+    changes = reader.load_changes(entities)
+    checks = {(e["id"], s["id"]): reader.verification(e["id"], s)
+              for e in entities for s in e["sources"]}
     axes_raw = load_axes()
     axes = axis_index(axes_raw)
     plain = {a["key"]: a.get("plain") or a["title"]
@@ -277,6 +298,8 @@ def build() -> None:
                  if s.get("fetch_method") == "archive")
     n_browser = sum(1 for e in entities for s in e.get("sources", [])
                     if s.get("fetch_method") == "browser")
+    n_manual = sum(1 for e in entities for s in e.get("sources", [])
+                   if s.get("fetch_method") == "manual")
 
     P = []
     A = P.append
@@ -287,7 +310,7 @@ def build() -> None:
     A('<title>What Journals Actually Require</title>')
     A('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>')
     A('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">')
-    A("<style>" + CSS + "</style>")
+    A("<style>" + CSS + reader.CSS + "</style>")
     A('<body>')
     A('<a class="skip" href="#main">Skip to content</a>')
     A('<div class="wrap">')
@@ -295,21 +318,8 @@ def build() -> None:
     A('<header>')
     A('<p class="eyebrow">Generative AI in the natural &amp; life sciences</p>')
     A('<h1>What Journals Actually Require</h1>')
-    A('<p class="lede">What publishers, journals, funders, preprint servers and research-ethics bodies have actually written down, '
-      'quoted word for word and re-checked on a schedule &mdash; so the answer to &ldquo;am I allowed to '
-      'do this?&rdquo; comes from a source rather than a rumour.</p>')
-    A(f'<p class="meta-row"><span>{len(entities)} organisations</span>'
-      f'<span>{n_quotes} quotes, all checked against the stored copy of the page they came from</span>'
-      f'<span>updated {today().isoformat()}</span></p>')
+    A(f'<p class="meta-row"><span>{len(entities)} organisations &middot; {n_src} sources</span><span>Built {today().isoformat()}</span></p>')
     A('</header>')
-
-    # A quiet lookup for the reader who came for one journal. It hands the query
-    # to the records filter, so there is one search behaviour, not two. Without
-    # JavaScript there is nothing to operate, so it stays hidden.
-    A('<form class="lookup" data-lookup hidden role="search" action="#records">'
-      '<label class="vh" for="q-top">Jump to a journal, publisher or funder</label>'
-      '<input type="search" id="q-top" class="lq" autocomplete="off" '
-      'placeholder="Jump to a journal, publisher or funder&hellip;"></form>')
 
     A('<nav class="toc" aria-label="Sections">')
     for sid, label in SECTIONS:
@@ -326,10 +336,12 @@ def build() -> None:
 
     A('<main id="main">')
 
-    # 1 ─ reassurance. One reading column; one box, for the lines that matter.
+    A(reader.controls(plain, entities))
+    A(reader.history(changes, entities, checks))
+    A('<div class="reference"><details class="guide-block"><summary>Disclosure guidance and examples</summary>')
     r = guide["reassurance"]
     A('<section id="fine" class="prose" aria-labelledby="h-fine"><div class="sec-head">'
-      '<p class="eyebrow">Read this first</p>'
+      '<p class="eyebrow">Editorial guidance</p>'
       f'<h2 id="h-fine">{esc(r["headline"])}</h2></div>')
     A(f'<p class="lede">{esc(opening_counts(entities))} {esc(r["body"].strip())}</p>')
     if r.get("body_cite"):
@@ -359,12 +371,14 @@ def build() -> None:
           f'<div class="reg reg-bad"><p class="reg-tag">Reads as a confession</p><p>{esc(rc["confession"].strip())}</p></div>'
           f'<div class="reg reg-good"><p class="reg-tag">Reads as a method</p><p>{esc(rc["methods"].strip())}</p></div>'
           f'</div><p class="muted">{esc(rc["note"].strip())}</p>')
-    A('<div class="part"><p class="muted">Ordered by how often life scientists actually do these things. Verdicts and '
-      'placement come from the records further down; the advice and the example wording are ours.</p>'
+    A('<div class="part"><p class="muted">Verdicts and '
+      'placement come from the records. The advice and example wording are ours.</p>'
       f'<p class="muted small">{esc(guide["templates"]["bracket_contract"].strip())}</p></div>')
     A('<div class="cases">')
     for c in guide["cases"]:
         label, wcls = WORRY[c["worry"]]
+        if c["axis"] == "language_refinement":
+            label = "check the exemption"
         rr = con_by_axis.get(c["axis"])
         if rr and rr["band"] == "void":
             src = f'none of the {rr["n"]} organisations recorded here states a position'
@@ -381,9 +395,7 @@ def build() -> None:
         if ex.get("text"):
             places = where_it_goes(c["axis"], entities)
             A('<div class="tmpl"><div class="tmpl-head"><span class="tmpl-tag">'
-              + ('example wording' if ex.get("needed") else 'optional wording') + '</span>'
-              + ('' if ex.get("needed") else
-                 '<span class="tmpl-opt">you probably need to write nothing</span>')
+              + 'example wording</span>'
               + '<button type="button" class="copy" data-copy hidden '
                 'aria-label="Copy example wording">Copy</button></div>')
             A(f'<blockquote class="tmpl-text">{esc(ex["text"])}</blockquote>')
@@ -486,6 +498,7 @@ def build() -> None:
               "finding, so no claim is made."),
              ("unassessed", ("unassessed",), "Not yet assessed",
               "No organisation recorded here has a record on this yet. It is work still to do.")]
+    A('</details><details class="guide-block"><summary>How publishers and journals compare</summary>')
     A('<section id="summary" aria-labelledby="h-sum"><div class="sec-head">'
       '<p class="eyebrow">What applies</p>'
       '<h2 id="h-sum">Where the policies agree</h2></div>')
@@ -515,6 +528,10 @@ def build() -> None:
                 A(f'<li><p class="rule-line">{frac}<span class="rule-txt">{esc(x["plain"])} &mdash; '
                   f'<em>{x["n"]} assessed: too few to call</em></span></p></li>'); continue
             detail = []
+            conflicts = [e["name"] for e in entities if in_comparison(e) and
+                         any(c.get("axis") == x["axis"] for c in e.get("coherence", []))]
+            if conflicts:
+                detail.append(f'Conflicting guidance at {name_links(conflicts, ids)}.')
             # An override sentence counts who states a safeguard or a screen; a
             # disclosure note or a placement would describe something it does not say.
             if x.get("disclosure_varies") and x.get("stance") == "allows" and not x.get("override"):
@@ -554,6 +571,7 @@ def build() -> None:
         A('</ul></div>')
     A('</div></section>')
 
+    A('</details><details class="guide-block"><summary>Full evidence grid</summary>')
     # 5 ─ grid
     A('<section id="grid" aria-labelledby="h-grid"><div class="sec-head">'
       '<p class="eyebrow">The grid</p>'
@@ -562,15 +580,15 @@ def build() -> None:
       '<p class="intro">Rows follow the nine activities in STM&rsquo;s 2025 classification, then the ones it '
       'leaves out (in italics). Each cell carries two values: whether the use is <strong>permitted</strong>, and '
       'whether it <strong>must be declared</strong>. <span class="p silent">silent</span> means we '
-      'checked and the organisation publishes nothing. <span class="p none">&mdash;</span> means '
-      'something weaker: not yet assessed here. Treating those as the same would let unfinished work '
+      'found no rule on that point in the sources checked. <span class="p none">&mdash;</span> means '
+      'we have not assessed it. Treating those as the same would let unfinished work '
       'read as a finding.</p>'
       f'<p class="muted small">{esc(guide["silence_note"].strip())}</p></div>')
-    A('<div class="legend" role="group" aria-label="Legend">'
+    A('<div class="legend" role="group" aria-label="Legend"><strong>Permission</strong>'
       '<span class="p ok">permitted</span><span class="p cond">conditional</span>'
       '<span class="p no">discouraged</span><span class="p no">prohibited</span>'
       '<span class="p silent">silent</span>'
-      '<span class="p none">&mdash;</span><span class="sep"></span>'
+      '<span class="p none">&mdash;</span><span class="sep"></span><strong>Disclosure</strong>'
       '<span class="d d-required">required</span><span class="d d-encouraged">encouraged</span>'
       '<span class="d d-exempt">exempt</span><span class="d d-silent">silent</span></div>')
     A(filter_bar("grid", entities))
@@ -605,15 +623,17 @@ def build() -> None:
             needs = p["permission"] != "not_addressed" and not p.get("evidence")
             gap = (' <span class="gap">?<span class="vh"> quote still needed</span></span>'
                    if needs else "")
-            bits = [f'{e["name"]}: {meta["title"]}', f'{label}', f'disclosure {d}']
+            label = p.get("permission_label", label)
+            declaration = p.get("disclosure_label", d)
+            bits = [f'{e["name"]}: {meta["title"]}', label, f'disclosure {declaration}']
             if p.get("disclosure_location"):
-                bits.append("declared in " + ", ".join(p["disclosure_location"]).replace("_", " "))
+                bits.append("disclosure location " + disclosure_places(p))
             if p.get("rationale") and p["rationale"] != "unstated":
                 bits.append("ground: " + p["rationale"])
             aria = "; ".join(bits)
-            A(f'<td class="cell"><span class="stack" aria-label="{esc(aria)}">'
-              f'<span class="p {klass}">{label}</span>'
-              f'<span class="d d-{d}">{d}</span>{gap}</span></td>')
+            A(f'<td class="cell" aria-label="{esc(aria)}"><span class="stack">'
+              f'<span class="p {klass}">{esc(label)}</span>'
+              f'<span class="d d-{d}">{esc(declaration)}</span>{gap}</span></td>')
         A('</tr>')
     A('</tbody></table></div></div>')
     # A zero counter is hidden: "0 remain" tells a reader nothing she can act on.
@@ -622,10 +642,15 @@ def build() -> None:
           f'whose quote is not yet captured. {n_gaps} remain, published rather than hidden.</p>')
     A('</section>')
 
+    A('</details></div>')
     # 6 ─ records
     A('<section id="records" aria-labelledby="h-rec"><div class="sec-head">'
-      '<p class="eyebrow">Sources</p><h2 id="h-rec">Organisations, and what to cite</h2></div>')
+      '<p class="eyebrow">Sources</p><h2 id="h-rec">Sources &amp; method</h2>'
+      '<p class="intro"><a href="#method">How we assess policies</a> &middot; <a href="data.json" download>Download the data</a></p>'
+      f'<p class="small muted"><span>{n_quotes} quotations checked against the stored copy of the page they came from</span>. '
+      'Stored evidence, live checks and maintainer sign-off have separate dates.</p></div>')
     A(filter_bar("records", entities))
+    parent_names = {e["id"]: e["name"] for e in entities}
     for e in entities:
         lv = entity_last_verified(e); f = freshness(age_days(lv))
         A(f'<details class="ent-card" id="{esc(e["id"])}"><summary>')
@@ -637,11 +662,19 @@ def build() -> None:
         A(f'<span class="f {f}">{checked_label(lv)}</span>')
         A('</summary><div class="ent-body">')
         A(verdict_strip(e, len(used)))
+        if e.get("parent") in parent_names:
+            A(f'<p>Publisher policy · <a href="#{esc(e["parent"])}">{esc(parent_names[e["parent"]])}</a></p>')
+        for related in e.get("related", []):
+            A(f'<p>Related policy · <a href="#{esc(related)}">{esc(parent_names[related])}</a></p>')
+        if any(c.get("entity") == e["id"] for c in changes["items"]):
+            A('<p class="small"><a href="#changes">See recent changes and coverage notes</a></p>')
+        if any(checks[e["id"], s["id"]]["unavailable"] for s in e["sources"]):
+            A('<p class="unresolved">The latest live check failed for one or more sources. Earlier evidence is shown.</p>')
         pols = sorted(e.get("policies", []), key=lambda p: rank.get(p["axis"], 99))
         if pols:
-            A(rules_table(e, pols, plain))
+            A(rules_table(e, pols, plain, checks))
         if e.get("delegates_to_journal"):
-            A('<p class="inline-flag">Individual journals genuinely differ from this policy &mdash; '
+            A('<p class="inline-flag">This publisher allows journal-specific guidance. Please '
               'check your specific journal as well.</p>')
         if e.get("notes"):
             A(f'<p class="note">{esc(e["notes"].strip())}</p>')
@@ -650,15 +683,13 @@ def build() -> None:
         others = [s for s in e.get("sources", []) if not s.get("authoritative")]
         A('<h3>Cite this</h3><ul class="srcs">')
         for s in auth:
-            A(src_li(s, True))
+            A(src_li(s, True, checks[e["id"], s["id"]]))
         A('</ul>')
         if others:
             pl = len(others) != 1
-            A(f'<h3>Other page{"s" if pl else ""} we hold '
-              f'<span class="h-note">(cite the {"ones" if len(auth) > 1 else "one"} above)</span></h3>'
-              '<ul class="srcs">')
+            A(f'<h3>Other page{"s" if pl else ""} and supporting guidance</h3><ul class="srcs">')
             for s in others:
-                A(src_li(s, False))
+                A(src_li(s, False, checks[e["id"], s["id"]]))
             A('</ul>')
         if e.get("coherence"):
             A('<h3>Where this organisation contradicts itself</h3>')
@@ -673,14 +704,16 @@ def build() -> None:
             A('<h3>What it says, word for word</h3><div class="quotes">')
             for p in quoted:
                 A(f'<details class="q"><summary><span class="q-act">{esc(plain[p["axis"]])}</span>'
-                  f'{verdict_badges(p)}</summary><div class="q-body">')
+                  f'{verdict_badges(p)}</summary><div class="q-body" id="evidence-{esc(e["id"])}-{esc(p["axis"])}">')
                 for ev in p["evidence"]:
                     prov = ev["quote_provenance"]
                     role = ("" if ev.get("evidence_role", "supports") == "supports"
                             else '<span class="prov absence">what is said instead</span> &middot; ')
                     s = srcs.get(ev["source"])
                     where = source_label(s) if s else ev["source"]
-                    A(f'<blockquote>{esc(ev["quote"])}<cite>{role}{esc(where)} &middot; '
+                    url = (s.get("live_url") or s.get("url")) if s else None
+                    ref = f'<a href="{esc(url)}">{esc(where)}</a>' if url else esc(where)
+                    A(f'<blockquote>{esc(ev["quote"])}<cite>{role}{ref} &middot; '
                       f'<span class="prov {prov}">{PROV_LABEL[prov]}</span></cite></blockquote>')
                 if p.get("conditions"):
                     A(f'<p class="cond-note">{esc(p["conditions"].strip())}</p>')
@@ -691,19 +724,15 @@ def build() -> None:
 
     # 7 ─ method: three short unboxed columns.
     A('<section id="method" aria-labelledby="h-meth"><div class="sec-head">'
-      '<p class="eyebrow">Method</p><h2 id="h-meth">What this does and does not claim</h2></div><div class="cols">')
+      '<p class="eyebrow">Method</p><h2 id="h-meth">How to read the evidence</h2></div><div class="cols">')
     A('<div class="col"><h3>Word for word, or not at all</h3>'
       f'<p>Every verdict carries a short quote, its source, and how it was obtained. All {n_quotes} quotes '
       'are checked automatically against the stored copy of the page they came from; the build fails if '
       'any quote cannot be found. An earlier version of this site carried a sentence in quotation marks '
       'that turned out to be a research assistant’s paraphrase. That is what this check exists to prevent.</p>'
-      f'<p>{n_src - n_arch - n_browser} of {n_src} sources are fetched directly. {n_arch} '
-      + ('retains a dated Internet Archive capture; its current page is checked separately and carries '
-         if n_arch == 1 else
-         'retain dated Internet Archive captures; their current pages are checked separately and carry ')
-      + f'a live-check date. {n_browser} {"uses" if n_browser == 1 else "use"} a saved excerpt '
-      'from the rendered browser page, labelled as such. A fixed archive capture does not establish '
-      'that the live policy is unchanged. Missing live checks enter the monitoring queue.</p></div>')
+      f'<p>Of {n_src} source records, {n_src - n_arch - n_browser - n_manual} use direct downloads, '
+      f'{n_browser} use browser text, {n_manual} use selected document extracts and {n_arch} retain dated archive copies. '
+      'Live checks are dated separately. Missing live checks enter the monitoring queue.</p></div>')
     coh = (f'{n_coh} substantive internal contradiction{"s" if n_coh != 1 else ""}' if n_coh
            else 'No substantive internal contradictions')
     meta_txt = (f' and {n_meta} dating or tagging oddit{"ies" if n_meta != 1 else "y"}' if n_meta else '')
@@ -739,10 +768,10 @@ def build() -> None:
       '<a href="https://michalie.github.io/agent-risk-atlas/">Agent Risk Atlas</a>: how research with AI agents goes wrong, and what protects you.</p>'
       '<p>Data CC0. Code MIT. Quoted policy text still belongs to the publishers, and is reproduced here '
       'as short excerpts for comparison and criticism, with attribution and a link to the source.</p>'
-      '<p class="muted">The reassurance and advice on this page are our own wording. Every verdict, '
-      'fraction and named organisation is calculated from the records.</p></footer>')
+      '<p class="muted">The change notes and advice on this page are our own wording. Every verdict '
+      'and fraction in the comparison comes from the records.</p></footer>')
     A('</div>')
-    A("<script>" + JS + "</script>")
+    A("<script>" + JS + reader.JS + "</script>")
     A('</body></html>')
 
     DOCS.mkdir(exist_ok=True)
@@ -750,7 +779,8 @@ def build() -> None:
     dump = {"generated": today().isoformat(),
             "rights": ("Records CC0. Quoted policy text remains the property of the publishers named and "
                        "is reproduced as short excerpts for comparison and criticism."),
-            "consensus": con, "axes": axes_raw,
+            "consensus": con, "axes": axes_raw, "changes": changes,
+            "source_checks": {f"{eid}/{sid}": status for (eid, sid), status in checks.items()},
             "entities": [{k: v for k, v in e.items() if not k.startswith("_")} for e in entities]}
     dump = _clean_tree(dump)
     (DOCS / "data.json").write_text(json.dumps(dump, indent=2, ensure_ascii=False, default=str),
@@ -766,11 +796,9 @@ def checked_label(iso) -> str:
     return f"checked {esc(iso)}" if iso else "check date unknown"
 
 
-def rules_table(e: dict, pols: list[dict], plain: dict) -> str:
-    """The card's first answer: one row per assessed activity, in plain words.
-    The conditions column shows the first sentence of the record's own summary;
-    the full text and the verbatim quotes follow below the table. Explicit roles
-    keep the table semantics when narrow screens restack the cells."""
+def rules_table(e: dict, pols: list[dict], plain: dict, checks: dict) -> str:
+    """Full rule text doubles as the accessible, offline comparison data."""
+    sources = {s["id"]: s for s in e["sources"]}
     out = [f'<table class="rt" role="table"><caption class="vh">Rules recorded for {esc(e["name"])}</caption>'
            '<thead><tr role="row"><th scope="col" role="columnheader">Activity</th>'
            '<th scope="col" role="columnheader">Verdict</th>'
@@ -779,30 +807,41 @@ def rules_table(e: dict, pols: list[dict], plain: dict) -> str:
     for p in pols:
         label, klass = PERM[p["permission"]]
         d = DISC[p["disclosure"]]
-        locs = [l for l in (p.get("disclosure_location") or []) if l != "unspecified"]
-        where = (f' <span class="rt-where">in {esc(", ".join(locs).replace("_", " "))}</span>'
-                 if locs and p["disclosure"] in ("required", "encouraged") else "")
-        cond = ""
-        if p.get("conditions"):
-            head, more = first_sentence(p["conditions"])
-            cond = esc(head) + ('<span class="more" aria-hidden="true"> &hellip;</span>' if more else "")
+        places = disclosure_places(p)
+        where = (f' <span class="rt-where">{esc(places)}</span>'
+                 if places and p["disclosure"] in ("required", "encouraged") else "")
+        cond = esc(p.get("conditions") or "")
+        cited = {q["source"] for q in p.get("evidence", [])} or set(sources)
+        pending = any(checks[e["id"], sid]["unavailable"] for sid in cited)
+        page_text = any(checks[e["id"], sid]["page_text_only"] for sid in cited)
+        conflict = any(c.get("axis") == p["axis"] for c in e.get("coherence", []))
+        dates = [str(sources[i].get("last_live_verified") or sources[i].get("last_verified") or "") for i in cited]
+        meta = (f'data-axis="{esc(p["axis"])}" data-permission="{esc(p["permission"])}" '
+                f'data-disclosure="{esc(p["disclosure"])}" data-checked="{esc(min(dates, default=""))}" '
+                f'data-locations="{esc(places)}"'
+                + (f' data-permission-label="{esc(p["permission_label"])}"' if p.get("permission_label") else '')
+                + (f' data-disclosure-label="{esc(p["disclosure_label"])}"' if p.get("disclosure_label") else '')
+                + (' data-web="true"' if page_text else '')
+                + (' data-conflict="true"' if conflict else '')
+                + (' data-pending="true"' if pending else ''))
         out.append(f'<tr role="row"><th scope="row" role="rowheader">{esc(plain.get(p["axis"], p["axis"]))}</th>'
-                   f'<td role="cell"><span class="p {klass}">{label}</span></td>'
-                   + (f'<td role="cell" class="rt-d"><span class="muted">&mdash;</span><span class="vh">nothing to declare</span></td>'
-                      if p["permission"] in ("prohibited", "not_addressed") and p["disclosure"] == "not_addressed"
-                      else f'<td role="cell" class="rt-d"><span class="d d-{d}">{d}</span>{where}</td>')
-                   + f'<td role="cell" class="rt-c">{cond}</td></tr>')
+                   f'<td role="cell"><span class="p {klass}">{esc(p.get("permission_label", label))}</span></td>'
+                   + f'<td role="cell" class="rt-d"><span class="d d-{d}">{esc(p.get("disclosure_label", d))}</span>{where}</td>'
+                   + f'<td role="cell" class="rt-c" {meta}>{cond}</td></tr>')
     out.append('</tbody></table>')
     return "".join(out)
 
 
-def src_li(s: dict, authoritative: bool) -> str:
+def src_li(s: dict, authoritative: bool, check=None) -> str:
     """Domain and a short label as the link text, the full address in href and
     title. The provenance line stays, small and muted."""
     lv = s.get("last_verified"); f = freshness(age_days(lv))
     url = s.get("url")
     label = source_label(s)
-    if s.get("live_url"):
+    if s.get("status") == "superseded" and s.get("live_url") and url:
+        link = (f'<a href="{esc(url)}" title="{esc(url)}">{esc(label)}</a> '
+                f'<span class="src-alt">(<a href="{esc(s["live_url"])}">current page</a>)</span>')
+    elif s.get("live_url"):
         link = (f'<a href="{esc(s["live_url"])}" title="{esc(s["live_url"])}">{esc(label)}</a> '
                 f'<span class="src-alt">(<a href="{esc(url)}" title="{esc(url)}">archived copy</a>)</span>')
     elif url:
@@ -817,12 +856,20 @@ def src_li(s: dict, authoritative: bool) -> str:
     if method == "browser":
         prov.append("browser copy")
     elif method == "archive":
-        prov.append("archive copy; live page checked " + esc(s.get("last_live_verified") or "not yet"))
+        prov.append("archive copy · live page checked " + esc(s.get("last_live_verified") or "not yet"))
     elif method == "manual":
-        prov.append("copied by hand")
+        prov.append("selected document extract")
     prov.append(f'page dated {esc(s["stated_date"])}' if s.get("stated_date")
                 else '<span class="undated">no stated date</span>')
     prov.append(f'<span class="ck {f}">{checked_label(lv)}</span>')
+    if check:
+        prov.append(esc(check["status"]))
+        if check["page_text_only"]:
+            prov.append(f'Quoted passages matched official page text {esc(check["attempted"])}. Direct browser check pending.')
+        if check["unavailable"]:
+            prov.append(f'<strong class="unresolved">Live check failed {esc(check["attempted"])}</strong>')
+    if s.get("stated_date") and lv and str(s["stated_date"]) > str(lv):
+        prov.append('<strong class="unresolved">Check this version. Its date is later than the recorded verification.</strong>')
     note = f'<p class="src-note">{esc(s["note"].strip())}</p>' if s.get("note") else ""
     return (f'<li class="{"auth" if authoritative else ""}"><p class="src-link">{"".join(head)}{link}</p>'
             f'<p class="src-prov">{" &middot; ".join(prov)}</p>{note}</li>')
@@ -942,7 +989,7 @@ section.prose>*{max-width:var(--measure);width:100%}
 .d-required{color:var(--req);font-weight:600}
 .d-encouraged{color:var(--live)}
 .d-exempt{color:var(--ok)}
-.d-silent{color:var(--muted);opacity:.8}
+.d-silent{color:var(--muted)}
 .gap{color:var(--cond);border:1px solid var(--cond);cursor:help}
 .f{border:1px solid currentColor;white-space:nowrap;font-weight:400}
 .f.fresh{color:var(--muted);border-color:var(--rule-soft)}.f.aging{color:var(--cond)}.f.stale{color:var(--accent)}
@@ -1239,7 +1286,7 @@ JS = r"""
     });
     var msg = shown === total ? 'Showing all ' + total + ' organisations'
       : shown ? 'Showing ' + shown + ' of ' + total + ' organisations'
-      : 'No organisation matches. Showing 0 of ' + total;
+      : 'No match. Check the journal’s own instructions or try a publisher. Showing 0 of ' + total;
     bars.forEach(function (b) {
       var inp = b.querySelector('.fq');
       if (inp.value !== state.q) inp.value = state.q;
@@ -1261,26 +1308,10 @@ JS = r"""
     });
   });
 
-  // The top lookup hands its query to the records filter: same search, one
-  // place. The reader keeps typing in the records box, which now has focus.
-  var look = document.querySelector('[data-lookup]');
-  var rq = document.getElementById('q-records'), recs = document.getElementById('records');
-  if (look && rq && recs) {
-    look.hidden = false;
-    var lq = look.querySelector('input');
-    function handoff() {
-      state.q = lq.value; state.g = ''; lq.value = ''; apply(true);
-      var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      recs.scrollIntoView({behavior: still ? 'auto' : 'smooth', block: 'start'});
-      rq.focus({preventScroll: true});
-      try { rq.setSelectionRange(rq.value.length, rq.value.length); } catch (e) {}
-    }
-    lq.addEventListener('input', function () { if (lq.value) handoff(); });
-    look.addEventListener('submit', function (ev) { ev.preventDefault(); handoff(); });
-  }
-
   function reveal(id) {
     var t = id && document.getElementById(id);
+    var parent = t && t.closest('.guide-block');
+    if (parent) parent.open = true;
     if (!t || !t.classList.contains('ent-card')) return;
     if (t.hidden) { state.q = ''; state.g = ''; apply(true); }
     t.open = true;
@@ -1289,8 +1320,13 @@ JS = r"""
     var a = ev.target.closest && ev.target.closest('a[href^="#"]');
     if (a) reveal(a.getAttribute('href').slice(1));
   });
-  window.addEventListener('hashchange', function () { reveal(decodeURIComponent(location.hash.slice(1))); });
-  reveal(decodeURIComponent(location.hash.slice(1)));
+  function revealHash() {
+    var id = location.hash.slice(1);
+    try { id = decodeURIComponent(id); } catch (_) { return; }
+    reveal(id);
+  }
+  window.addEventListener('hashchange', revealHash);
+  revealHash();
   apply(false);
 })();
 """

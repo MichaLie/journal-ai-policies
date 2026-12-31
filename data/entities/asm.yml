@@ -22,21 +22,33 @@ sources:
   fetch_method: browser
   date_source: none
   stated_date: null
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   adjudicated_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (full body text of the page). It is a browser
     copy and was not downloaded directly.
+- id: reviewer-guidelines
+  url: https://journals.asm.org/reviewer-guidelines
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: true
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: ASM reviewer guidelines on confidential remarks and use of AI tools.
+  label: Reviewer policies and ethics
 policies:
 - axis: language_refinement
-  permission: permitted
+  permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - cover_letter
-  rationale: unstated
-  conditions: Improving the language, accessibility or quality of human-generated text is the use the
-    page allows. Any AI use is disclosed in the cover letter at submission. Authors may be asked for the
-    tool name and version, purpose, prompts and input in the manuscript.
+  rationale: accountability
+  conditions: AI may improve the language, accessibility or quality of human-written text. Authors remain
+    responsible for accuracy. Disclose use in the cover letter at submission. The journal may request
+    the tool, version, purpose, prompts and input in the manuscript.
   evidence:
   - source: generative-ai
     quote: AI tools should only be used to improve the language, accessibility, or quality of human-generated
@@ -49,18 +61,19 @@ policies:
     quote: You can and may be requested to provide additional details (name and version of AI tool, purpose,
       prompts, input) in the manuscript.
     quote_provenance: browser_dom
+  - source: generative-ai
+    quote: Authors are responsible for the accuracy of the text, figures, and references in their manuscript.
+    quote_provenance: browser_dom
 - axis: writing_drafting
   permission: discouraged
   disclosure: required
   disclosure_location:
   - cover_letter
   rationale: accountability
-  conditions: AI tools should be used only to improve the language, accessibility or quality of
-    human-generated text. Content generated entirely by AI without significant human contribution is not
-    allowed. Staff may allow exceptions case by case, for example for manuscripts about AI tools or machine
-    learning. Any AI use is disclosed in the cover letter at submission. Authors are responsible for the
-    accuracy of text, figures and references. To keep work original and prevent plagiarism, authors should
-    avoid copying content and remove biases AI tools may have introduced.
+  conditions: Use AI only to improve human-written text. Content entirely generated without significant
+    human contribution is prohibited. Authors remain responsible for accuracy. Staff can consider exceptions
+    individually, for example for research about AI. Disclose use in the cover letter at submission. Additional
+    details can be supplied or requested in the manuscript.
   evidence:
   - source: generative-ai
     quote: AI tools should only be used to improve the language, accessibility, or quality of human-generated
@@ -87,15 +100,20 @@ policies:
     quote: To maintain originality and prevent plagiarism, avoid copying content, and eliminate any biases
       potentially introduced by AI tools.
     quote_provenance: browser_dom
+  - source: generative-ai
+    quote: You can and may be requested to provide additional details (name and version of AI tool, purpose,
+      prompts, input) in the manuscript.
+    quote_provenance: browser_dom
 - axis: illustrative_images
   permission: prohibited
   disclosure: required
   disclosure_location:
   - cover_letter
   rationale: unstated
-  conditions: AI tools should not be used for images, cover art, videos or schematics. Staff may allow
-    exceptions case by case, for example for manuscripts about AI tools or machine learning. Any AI use
-    is disclosed in the cover letter at submission.
+  conditions: ASM says not to use AI for images, cover art, videos or schematics. This restriction is
+    not limited to illustrations. Staff can consider exceptions individually, for example for research
+    about AI. Disclose use in the cover letter at submission. Additional details can be supplied or requested
+    in the manuscript.
   evidence:
   - source: generative-ai
     quote: AI tools should not be used for images, cover art, videos, or schematics.
@@ -109,6 +127,10 @@ policies:
     quote_provenance: browser_dom
   - source: generative-ai
     quote: If you use AI tools in your manuscript, it must be disclosed at submission in the cover letter.
+    quote_provenance: browser_dom
+  - source: generative-ai
+    quote: You can and may be requested to provide additional details (name and version of AI tool, purpose,
+      prompts, input) in the manuscript.
     quote_provenance: browser_dom
 - axis: data_visualisation
   permission: prohibited
@@ -116,9 +138,10 @@ policies:
   disclosure_location:
   - cover_letter
   rationale: unstated
-  conditions: AI tools should not be used for images, cover art, videos or schematics. The page does not
-    limit this to illustrative images. Staff may allow exceptions case by case, for example for manuscripts
-    about AI tools or machine learning. Any AI use is disclosed in the cover letter at submission.
+  conditions: ASM says not to use AI for images, cover art, videos or schematics. This restriction is
+    not limited to illustrations. Staff can consider exceptions individually, for example for research
+    about AI. Disclose use in the cover letter at submission. Additional details can be supplied or requested
+    in the manuscript.
   evidence:
   - source: generative-ai
     quote: AI tools should not be used for images, cover art, videos, or schematics.
@@ -132,6 +155,10 @@ policies:
     quote_provenance: browser_dom
   - source: generative-ai
     quote: If you use AI tools in your manuscript, it must be disclosed at submission in the cover letter.
+    quote_provenance: browser_dom
+  - source: generative-ai
+    quote: You can and may be requested to provide additional details (name and version of AI tool, purpose,
+      prompts, input) in the manuscript.
     quote_provenance: browser_dom
 - axis: audit_trail
   permission: permitted_with_conditions
@@ -143,6 +170,45 @@ policies:
     the manuscript, and may be asked to provide these details. The page does not mention keeping session
     records.
   evidence:
+  - source: generative-ai
+    quote: You can and may be requested to provide additional details (name and version of AI tool, purpose,
+      prompts, input) in the manuscript.
+    quote_provenance: browser_dom
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - review_report
+  rationale: confidentiality
+  conditions: Use AI only for help with the language of your review, such as clarity, tone or translation.
+    Keep manuscript material out of AI tools. Acknowledge any use on the review form. You remain responsible
+    for accuracy and professionalism.
+  evidence:
+  - source: reviewer-guidelines
+    quote: Reviewers can use an AI tool to help with the review's language (for example, to improve clarity,
+      tone, translation, or other aspects).
+    quote_provenance: browser_dom
+  - source: reviewer-guidelines
+    quote: However, to maintain confidentiality of the manuscript, please avoid copying and pasting the
+      manuscript itself into an AI tool.
+    quote_provenance: browser_dom
+  - source: reviewer-guidelines
+    quote: Reviewers must acknowledge any use of AI tools in the review form. The reviewer is solely responsible
+      for the accuracy, tone, and professionalism of their review.
+    quote_provenance: browser_dom
+- axis: due_process
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: unstated
+  conditions: Authors may be asked for the tool and version, purpose, prompts and input. Reviewers report
+    concerns about suspected author use in confidential remarks to the editor. These provisions specify
+    no threshold, automatic penalty or guaranteed appeal.
+  evidence:
+  - source: reviewer-guidelines
+    quote: If you suspect an author has used generative AI, please include that information in the “Confidential
+      Remarks for the Editor” box in the review form.
+    quote_provenance: browser_dom
   - source: generative-ai
     quote: You can and may be requested to provide additional details (name and version of AI tool, purpose,
       prompts, input) in the manuscript.

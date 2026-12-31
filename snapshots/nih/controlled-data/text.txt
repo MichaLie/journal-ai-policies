@@ -1,0 +1,7 @@
+The GDS Policy and the Genomic Data User Code of Conduct state that sharing controlled-access data with public generative AI tools (e.g., third party tools) via prompts or other user interfaces is in violation of the provision on Non-Transferability, and by extension, the DUC.
+
+Additionally, NIH considers generative AI models, including model parameters, developed by Approved Users of controlled-access data to constitute Data Derivatives as defined in the DUC
+
+Approved Users of controlled-access data may continue to develop generative AI models using the controlled-access data so long as the use is approved by NIH
+
+(1) may not share the model, including model parameters, except with collaborators who are also Approved Users and (2) may not retain the generative AI model, including model parameters, upon closeout of the project

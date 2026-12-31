@@ -1,0 +1,19 @@
+{
+  "entity": "jmir",
+  "source": "figures",
+  "url": "https://support.jmir.org/hc/en-us/articles/115002199367",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "f87d97e97c01ca3904dd9748bcdd69f1c22309b77de8a2b8eb219e9bcaa22ee3",
+  "bytes": 200,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "f87d97e97c01ca3904dd9748bcdd69f1c22309b77de8a2b8eb219e9bcaa22ee3"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+Writing code or editing code in a way that changes functionality Yes, with conditions Must be described in the methods section, with model name and version number provided
+
+Data generation or analysis Yes, with conditions Must be described in the methods section, with model name and version number provided
+
+Literature searches Yes No declaration needed
+
+Refinement, correction, editing, or formatting to improve clarity of language Yes No declaration needed
+
+Writing or drafting manuscript content Yes, with conditions Must be declared in the acknowledgments section, with model name and version number provided
+
+Translation of manuscript text Yes, with conditions Must be declared in the acknowledgments section, with model name and version number provided
+
+Formatting of data reported in the manuscript Yes No declaration needed
+
+Generation, refinement, correction, editing, or formatting of images, diagrams, or other figures for illustrative purposes only No Not allowed; exceptions must be discussed with the editor
+
+Editing or formatting of visualizations of research data or results Yes, with conditions Must be declared in the acknowledgments section, with model name and version number provided
+
+Refinement or formatting of code Yes No declaration needed, as long as functionality remains unchanged
+
+Assisting with gathering references Yes No declaration needed
+
+Presenting AI-generated content as though it were original research from non-AI sources No Not allowed
+
+Entering all or part of the manuscript into an LLM or other AI tool to generate or augment a review No Not allowed
+
+Refining or revising language in the review Yes, with conditions Allowed if the system does not save or use inputs for model training; the name of the tool and how it was used must be declared in the review
+
+Entering all or part of the review into an LLM or other AI tool to generate or augment a response No Not allowed
+
+Refining or revising language in the response Yes, with conditions Allowed if the system does not save or use inputs for model training; the name of the tool and how it was used must be declared in the response
+
+Revising the manuscript Entering all or part of the manuscript into an LLM or other AI tool No Not allowed
+
+Using AI tools in a way that maintains confidentiality (i.e., closed LLMs) Yes, with conditions The name of the tool and how it is used must be posted on the journal website

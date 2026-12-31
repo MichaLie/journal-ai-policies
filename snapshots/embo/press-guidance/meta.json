@@ -1,0 +1,19 @@
+{
+  "entity": "embo",
+  "source": "press-guidance",
+  "url": "https://www.embo.org/about-embo/embo-policies/",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "7b664458e9cca2067fd3d2df3d96338217810ed92c225097d5250c8e0bcac5c5",
+  "bytes": 1677,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "7b664458e9cca2067fd3d2df3d96338217810ed92c225097d5250c8e0bcac5c5"
+    }
+  ]
+}

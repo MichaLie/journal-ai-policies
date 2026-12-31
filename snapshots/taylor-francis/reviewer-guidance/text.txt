@@ -1,0 +1,5 @@
+Reviewers must not use artificial intelligence tools to generate manuscript review reports, including LLM based tools like ChatGPT.
+
+Generative AI can be used only to assist with improving language of the completed review, and may not be used for translation of the review.
+
+In this case, a copy of the original report should be retained. Use of generative AI should be declared to the editor, including how it was used, the name of the tool, and the version number.

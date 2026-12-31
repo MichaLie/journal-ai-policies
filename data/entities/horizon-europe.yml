@@ -23,8 +23,8 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2026-12-01'
-  last_verified: '2026-11-20'
-  content_sha256: 9af85191d7fb11e07c424b3b8fa6a6dda361038629fd923794dd4d3d0e858264
+  last_verified: '2026-12-31'
+  content_sha256: a88ec92af53873f18b8563407ba6fb5088f9b43c1a01399125f208d4259e3e4b
   adjudicated_sha256: null
   note: Standard briefing slides for experts who evaluate Horizon Europe proposals; they also restate the
     applicant guidance from the Part B template.
@@ -37,11 +37,38 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2025-11-05'
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-31'
   content_sha256: 4df50a6f9755505d16f207949418548ac7dd40837ab74c3bba41047482c88c37
   adjudicated_sha256: null
-  note: Application form template for first-stage RIA and IA proposals; the AI guidance for applicants is
-    in Part B.
+  note: Application form template for first-stage RIA and IA proposals; the AI guidance for applicants
+    is in Part B.
+  label: Stage 1 application template
+- id: full-application
+  url: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/af/af_he-ria-ia_en.pdf
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Full RIA/IA application form, Part A, ethics questions, item 8. This differs from the first-stage
+    template.
+  label: Full RIA/IA application, Part A
+- id: expert-guidance
+  url: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/experts/guidance-note-instructions-for-use-of-AI-tools-by-experts_en.pdf
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: stated
+  stated_date: '2026-09-01'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Instructions for use of AI tools by experts, version 1.0, 1 September 2026.
+  label: Guidelines for experts
 policies:
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -119,25 +146,22 @@ policies:
   disclosure_location:
   - unspecified
   rationale: confidentiality
-  conditions: Applies to expert evaluators of funding proposals. Evaluation must not be delegated to AI
-    tools. AI may be used only for side tasks, such as collecting background information, only where the
-    confidentiality of proposal information and personal data is ensured, and only where evaluators take
-    precautions for the limitations of AI tools, such as hallucinations and biases. Evaluators must document
-    their AI use and make the documentation available to the contracting authority on request. Evaluators
-    remain responsible for keeping proposal information confidential and protecting personal data. Processing
-    proposal information in AI tools that do not respect confidentiality rules, particularly online tools,
-    must be avoided. A breach of confidentiality or personal-data obligations may lead to rejection or reduction
-    of remuneration or costs, or to suspension or termination of the contract.
+  conditions: Experts must read the material and evaluate it themselves. Do not substitute a summary,
+    generate arguments or delegate the assessment. Limited background research, language polishing, translation
+    or secure expansion of your own points is possible under confidentiality and data safeguards. Verify
+    output and watch for bias. Document use and make records available to the contracting authority on
+    request.
   evidence:
   - source: evaluator-briefing
     quote: must not delegate the evaluation of proposals to AI tools
     quote_provenance: raw_bytes
   - source: evaluator-briefing
-    quote: only for side tasks (e.g. to collect background information) and not for the assessment of proposals
+    quote: only for side tasks (e.g. to collect background information) and not for the assessment of
+      proposals
     quote_provenance: raw_bytes
   - source: evaluator-briefing
-    quote: only if the confidentiality of all the proposal information and the protection of personal data
-      are ensured
+    quote: only if the confidentiality of all the proposal information and the protection of personal
+      data are ensured
     quote_provenance: raw_bytes
   - source: evaluator-briefing
     quote: only if they take necessary precautions for potential limitations of AI tools (i.e. hallucinations
@@ -148,20 +172,35 @@ policies:
       contracting authority on request)
     quote_provenance: raw_bytes
   - source: evaluator-briefing
-    quote: Please be aware that the use of generative AI tools for evaluation, particularly generative AI
-      online tools, may represent a breach of the confidentiality requirements of your contract
+    quote: Please be aware that the use of generative AI tools for evaluation, particularly generative
+      AI online tools, may represent a breach of the confidentiality requirements of your contract
     quote_provenance: raw_bytes
   - source: evaluator-briefing
     quote: the processing of this information in an AI tool, particularly online, that do not respect
       confidentiality rules must be avoided
     quote_provenance: raw_bytes
   - source: evaluator-briefing
-    quote: are responsible for keeping the confidentiality of proposal information and the protection of
-      personal data
+    quote: are responsible for keeping the confidentiality of proposal information and the protection
+      of personal data
     quote_provenance: raw_bytes
   - source: evaluator-briefing
-    quote: must be aware that breaching confidentiality or personal data obligations may have serious consequences,
-      such as rejection/reduction of the remuneration/costs, suspension or termination of the contract
+    quote: must be aware that breaching confidentiality or personal data obligations may have serious
+      consequences, such as rejection/reduction of the remuneration/costs, suspension or termination of
+      the contract
+    quote_provenance: raw_bytes
+  - source: expert-guidance
+    quote: Using an AI- generated summary instead of the whole proposal /project documentation prevents
+      you from evaluating the work as described by the applicant/beneficiary.
+    quote_provenance: raw_bytes
+  - source: expert-guidance
+    quote: 'You may use AI tools to polish your language or translate your review, provided that you do
+      not: − disclose personal information to a third party (data protection) − disclose parts of the
+      proposal/project to the AI tool (confidentiality) and − ask the AI tool to generate arguments for
+      you (non-delegation).'
+    quote_provenance: raw_bytes
+  - source: expert-guidance
+    quote: If the AI tool is local and secure, this is acceptable, provided that the resulting text reflects
+      your original ideas and does not add new judgements or interpretations.
     quote_provenance: raw_bytes
 - axis: audit_trail
   permission: permitted_with_conditions
@@ -176,5 +215,20 @@ policies:
   - source: evaluator-briefing
     quote: must appropriately document the use of AI tools (and make the documentation available to the
       contracting authority on request)
+    quote_provenance: raw_bytes
+- axis: research_process_ai
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - submission_field
+  rationale: unstated
+  conditions: On the full RIA/IA form, answer the ethics question on developing, deploying or using AI
+    systems. If yes, address possible concerns for human rights and values and your response in the ethics
+    self-assessment. This applies to project activities, separate from help drafting the proposal.
+  evidence:
+  - source: full-application
+    quote: Does this activity involve the development, deployment and/or use of Artificial Intelligence
+      based systems? (if yes, detail in the self-assessment whether that could raise ethical concerns
+      related to human rights and values and detail how this will be addressed).
     quote_provenance: raw_bytes
 coherence: []

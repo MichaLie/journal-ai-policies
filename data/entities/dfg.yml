@@ -6,11 +6,10 @@ platform: null
 policy_owner: dfg
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
-notes: DFG's rules cover reviewers of funding proposals and apply from 16 April 2026. AI may be used only
-  in a supporting role, proposal content may be processed only in systems that guarantee secure and purpose-specific
-  use, and reviewers must disclose AI use. This summary is based on DFG's announcement of 12 March 2026
-  (Information for Researchers, No. 18); the full Guideline on the Use of Artificial Intelligence in the
-  Review Process is linked from it and has not been read here. The announcement does not mention AI training.
+notes: The DFG distinguishes preparing funding proposals, assisting reviewers and processing applications
+  in the Head Office. Reviewer rules apply from 16 April 2026. The German forms govern discrepancies with
+  the translations. Proposal disclosure covers uses such as summarising research, developing methods or
+  generating hypotheses during preparation. These are grant application rules.
 sources:
 - id: ai-guidance
   url: https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-18
@@ -21,10 +20,85 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2026-03-12'
-  last_verified: '2026-11-20'
-  content_sha256: 2905d0be81a287c49ee5ef95b3534c3afa9d9fbfe273cf40f16dfeb0a9996c3c
-  note: DFG's announcement summarising the guideline; the guideline itself is linked from this page and has
-    not been read here.
+  last_verified: '2026-12-31'
+  content_sha256: 6347bf1ef2cbd38e93deb8dbb5098600c0e84d06a0e51ce741e14550bce5dc02
+  note: The announcement summarises the review guideline. See Form 4.04 below for the German text
+    and its English translation.
+  label: Review guidance announcement
+- id: proposals
+  url: https://www.dfg.de/en/basics-topics/digital-topics/ai/proposals
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: true
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Proposal preparation, applicant disclosure and AI support in the Head Office.
+  label: AI in proposal preparation
+- id: review-faq
+  url: https://www.dfg.de/en/basics-topics/digital-topics/ai/review
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Review FAQ, including examples and the elan questions.
+  label: AI in the review process
+- id: review-en
+  url: https://www.dfg.de/resource/blob/390262/4-04-en.pdf
+  role: policy
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: stated
+  stated_date: 2026-03
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Form 4.04 on review, English translation. The German text takes precedence.
+  label: Form 4.04, English translation
+- id: review-de
+  url: https://www.dfg.de/resource/blob/387664/4-04-de.pdf
+  role: policy
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Form 4.04 on review, controlling German text.
+  label: Leitlinie 4.04, German version
+- id: proposal-rights-en
+  url: https://www.dfg.de/resource/blob/392952/4-06-en.pdf
+  role: policy
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: stated
+  stated_date: 2026-04
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Form 4.06 on rights to proposal content, English translation.
+  label: Form 4.06 on proposal content, English
+- id: proposal-rights-de
+  url: https://www.dfg.de/resource/blob/387670/4-06-de.pdf
+  role: policy
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Form 4.06 on rights to proposal content, controlling German text.
+  label: Nutzungsrechte, Form 4.06 in German
 policies:
 - axis: reviewer_use
   permission: permitted_with_conditions
@@ -32,19 +106,15 @@ policies:
   disclosure_location:
   - submission_field
   rationale: accountability
-  conditions: Applies to reviews of funding proposals, from 16 April 2026. AI may be used only in a supporting
-    role. The guideline links such use to four principles (confidentiality, transparency, quality
-    assurance and responsibility). Proposal content may be processed only in systems that guarantee secure
-    and purpose-specific use. All AI-generated content must be critically reviewed. Reviewers must disclose AI use. They will indicate
-    it when submitting the review in the elan portal; the stated purpose is verifiability in the later
-    evaluation and decision-making process. Responsibility for the review stays with the reviewer. elan
-    users must actively consent to observing the guideline when they first log in. elan users must also
-    give a one-off confirmation of a declaration granting the rights needed to use proposal content,
-    including its processing in AI systems in accordance with the guideline.
+  conditions: Since 16 April 2026, AI may support review, for example by turning a reviewer’s own points
+    into prose. Reviewers make all substantive judgements and must check outputs. Prevent uncontrolled
+    processing, storage or reuse of proposal content. In elan state whether AI was used. If so, indicate
+    whether proposal documents were uploaded and whether generated output entered the report. An additional
+    free-text field is optional. The German guideline controls.
   evidence:
   - source: ai-guidance
-    quote: 'When the guideline enters into force on 16 April 2026, there will also be technical adjustments
-      to the elan portal (the DFG’s proposal processing system).'
+    quote: When the guideline enters into force on 16 April 2026, there will also be technical adjustments
+      to the elan portal (the DFG’s proposal processing system).
     quote_provenance: raw_bytes
   - source: ai-guidance
     quote: 'The guideline allows the use of AI systems in the review process exclusively in a supporting
@@ -78,8 +148,148 @@ policies:
       AI use.
     quote_provenance: raw_bytes
   - source: ai-guidance
-    quote: 'In addition, elan users will have to provide one-off confirmation of a declaration granting
-      the necessary rights to the use of proposal content, thereby ensuring legally secure processing –
-      including permissible processing in AI systems in accordance with the guideline.'
+    quote: In addition, elan users will have to provide one-off confirmation of a declaration granting
+      the necessary rights to the use of proposal content, thereby ensuring legally secure processing
+      – including permissible processing in AI systems in accordance with the guideline.
     quote_provenance: raw_bytes
+  - source: review-en
+    quote: In the event of a discrepancy between the English and the German versions, the German text
+      takes precedence.
+    quote_provenance: raw_bytes
+  - source: review-en
+    quote: AI systems may be used only where care is taken to ensure that confidential content of funding
+      proposals is not processed without oversight, stored, or used for purposes other than the conduct
+      of the review process.
+    quote_provenance: raw_bytes
+  - source: review-de
+    quote: Die Nutzung von KI-Systemen bei der Erstellung von Gutachten ist daher ausschließlich im unterstützenden
+      Sinn gestattet.
+    quote_provenance: raw_bytes
+  - source: review-faq
+    quote: expanding one’s own bullet points or notes, formal checks (e.g. clarity, readability).
+    quote_provenance: raw_bytes
+  - source: review-faq
+    quote: When submitting a review via the DFG’s electronic proposal processing system (elan), reviewers
+      are asked whether AI was used in preparing the review.
+    quote_provenance: raw_bytes
+  - source: review-faq
+    quote: If the use of AI is indicated, additional questions follow asking whether proposal documents
+      (e.g. the funding proposal or other documents) were uploaded to an AI system and whether generated
+      output was used in the review text. Additional information may be provided in a free-text field.
+    quote_provenance: raw_bytes
+- axis: writing_drafting
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - proposal
+  rationale: unstated
+  conditions: Generative text creation is generally permitted for proposals. State the model, purpose
+    and extent of use in the proposal. You need not label individual passages.
+  evidence:
+  - source: proposals
+    quote: The use of artificial intelligence (AI) is generally permitted when preparing a funding proposal.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: If, in preparing your proposal, you used AI in the form of generative models for text and image
+      creation, please disclose this fact in a scientifically appropriate manner in your proposal.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: “Disclosure” currently means specifying which generative models were used, for what purpose
+      and to what extent, for example in summarising the state of research, developing a research method,
+      analysing data or generating hypotheses.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: Specific marking of the passages in question in the proposal is not required.
+    quote_provenance: raw_bytes
+- axis: illustrative_images
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - proposal
+  rationale: unstated
+  conditions: For generative image creation in a proposal, identify the model, purpose and extent in the
+    proposal. This instruction does not authorise changing underlying data.
+  evidence:
+  - source: proposals
+    quote: The use of artificial intelligence (AI) is generally permitted when preparing a funding proposal.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: If, in preparing your proposal, you used AI in the form of generative models for text and image
+      creation, please disclose this fact in a scientifically appropriate manner in your proposal.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: “Disclosure” currently means specifying which generative models were used, for what purpose
+      and to what extent, for example in summarising the state of research, developing a research method,
+      analysing data or generating hypotheses.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: Specific marking of the passages in question in the proposal is not required.
+    quote_provenance: raw_bytes
+- axis: translation
+  permission: permitted_with_conditions
+  disclosure: not_required
+  disclosure_location: []
+  rationale: unstated
+  conditions: Translation tools need no declaration when proposal content stays unchanged. Substantive
+    changes fall outside the exemption.
+  evidence:
+  - source: proposals
+    quote: The use of artificial intelligence (AI) is generally permitted when preparing a funding proposal.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: AI tools that do not affect the content of the proposal (e.g. grammar, style or spell checks,
+      translation tools) need not be disclosed.
+    quote_provenance: raw_bytes
+- axis: language_refinement
+  permission: permitted_with_conditions
+  disclosure: not_required
+  disclosure_location: []
+  rationale: unstated
+  conditions: Grammar, style and spelling checks need no declaration when proposal content stays unchanged.
+    Substantive changes fall outside the exemption.
+  evidence:
+  - source: proposals
+    quote: The use of artificial intelligence (AI) is generally permitted when preparing a funding proposal.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: AI tools that do not affect the content of the proposal (e.g. grammar, style or spell checks,
+      translation tools) need not be disclosed.
+    quote_provenance: raw_bytes
+- axis: publisher_own_use
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: control
+  conditions: Head Office staff may use AI for formal checks, reviewer selection, review summaries and
+    drafting recommendations. Staff check results and humans make decisions. DFG gives no case-by-case
+    notice. Form 4.06 grants rights for defined proposal processing, including guideline-compliant AI
+    use. This is separate from rights to train models on published articles.
+  evidence:
+  - source: proposals
+    quote: 'AI systems may provide support at the following stages of the process: formal checks on incoming
+      proposals; assistance with the selection of reviewers; summarising reviews and preparing funding
+      recommendations.'
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: Texts and results generated with the assistance of AI are always checked by DFG Head Office
+      staff before being used in the subsequent procedure. Decisions on funding proposals are not made
+      automatically by AI systems.
+    quote_provenance: raw_bytes
+  - source: proposals
+    quote: No indication is provided on a case-by-case basis of whether, or to what extent, AI-assisted
+      tools were used to process a specific proposal.
+    quote_provenance: raw_bytes
+  - source: proposal-rights-en
+    quote: The right of use you grant to the DFG is limited in scope to acts associated with the administration,
+      review and evaluation of the proposal and the funding decision.
+    quote_provenance: raw_bytes
+  - source: proposal-rights-en
+    quote: guideline-compliant processing in AI systems by the DFG Head Office, reviewers and members
+      of DFG statutory bodies
+    quote_provenance: raw_bytes
+  - source: proposal-rights-de
+    quote: die Verarbeitung in KI-Systemen gemäß der Leitlinie durch die Geschäftsstelle, Gutachter*innen
+      oder Gremienmitglieder
+    quote_provenance: raw_bytes
+  disclosure_label: No case-by-case notice
 coherence: []

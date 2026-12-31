@@ -20,8 +20,8 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: '2023-12-14'
-  last_verified: '2026-11-20'
-  content_sha256: c7a1f782be9fc90bf1fe0233824c2c68bee85d37c19df09ffcbbacb8131dcf4d
+  last_verified: '2026-12-31'
+  content_sha256: 9383438dea5520dabee1d2a9a5f844117a50d1830207faebc15caa88d2cf67b1
   note: The page states a publication date of December 14, 2023 and a last update of May 21, 2026.
 policies:
 - axis: reviewer_use
@@ -76,24 +76,15 @@ policies:
   permission: permitted_with_conditions
   disclosure: encouraged
   disclosure_location:
-  - unspecified
+  - project_description
   rationale: accountability
-  conditions: Applies to grant proposals, not manuscripts. NSF states that its guidelines for reviewers and
-    proposers are meant to safeguard the integrity of the development and evaluation of proposals in merit
-    review. Proposers are encouraged to state in the project description whether and how generative AI was
-    used. The disclosure encouragement also covers content not developed by the proposer. NSF states that it
-    is examining the use of generative AI in proposal preparation and first seeks to understand how the
-    community uses it, to minimise administrative requirements and build appropriate processes and resources
-    for merit review. Proposers are responsible for the accuracy and authenticity of the proposal, including
-    AI-assisted content. NSF states that the source and accuracy of information derived from generative AI is
-    not always clear, which can lead to research integrity concerns including the authenticity of authorship.
-    NSF states that generative AI tools may create risks of research misconduct, which the PAPPG describes as
-    including fabrication, falsification or plagiarism. Proposers and awardees are responsible for the
-    integrity of their proposal and of their reporting of research results.
+  conditions: NSF encourages proposers to state in the project description whether and how generative
+    AI was used. This includes content developed by others. Proposers remain responsible for accuracy,
+    authenticity and integrity. Check sources and guard against fabrication, falsification and plagiarism.
   evidence:
   - source: ai-guidance
-    quote: "To safeguard the integrity of the development and evaluation of proposals in the merit review
-      process, this memo establishes guidelines for its use by reviewers and proposers:"
+    quote: 'To safeguard the integrity of the development and evaluation of proposals in the merit review
+      process, this memo establishes guidelines for its use by reviewers and proposers:'
     quote_provenance: raw_bytes
   - source: ai-guidance
     quote: Proposers are encouraged to indicate in the project description the extent to which, if any,
@@ -112,14 +103,14 @@ policies:
       always clear, which can lead to research integrity concerns including the authenticity of authorship.
     quote_provenance: raw_bytes
   - source: ai-guidance
-    quote: NSF is examining the use of GAI in proposal preparation and seeks to first understand how it is
-      used by the community to minimize administrative requirements and build appropriate processes and
-      resources for the merit review process.
+    quote: NSF is examining the use of GAI in proposal preparation and seeks to first understand how it
+      is used by the community to minimize administrative requirements and build appropriate processes
+      and resources for the merit review process.
     quote_provenance: raw_bytes
   - source: ai-guidance
     quote: NSF's Proposal and Award Policies and Procedures Guide (PAPPG) addresses research misconduct,
-      which includes fabrication, falsification, or plagiarism in proposing or performing NSF-funded
-      research, or in reporting results funded by NSF.
+      which includes fabrication, falsification, or plagiarism in proposing or performing NSF-funded research,
+      or in reporting results funded by NSF.
     quote_provenance: raw_bytes
   - source: ai-guidance
     quote: Generative AI tools may create these risks, and proposers and awardees are responsible for

@@ -1,0 +1,19 @@
+{
+  "entity": "dfg",
+  "source": "review-de",
+  "url": "https://www.dfg.de/resource/blob/387664/4-04-de.pdf",
+  "capture_method": "pdf_excerpt",
+  "capture_scope": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "9391186043391438b5265f380f408aac7b5bc3d53594cb3eec7e7bedcdbbfc25",
+  "bytes": 123,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "9391186043391438b5265f380f408aac7b5bc3d53594cb3eec7e7bedcdbbfc25"
+    }
+  ]
+}

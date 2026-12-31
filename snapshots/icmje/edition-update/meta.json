@@ -1,0 +1,19 @@
+{
+  "entity": "icmje",
+  "source": "edition-update",
+  "url": "https://www.icmje.org/news-and-editorials/updated_recommendations_jan2026.html",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "a1786a44524d691800d812561d18006567e498822ad10d16825de1ca545e0c80",
+  "bytes": 302,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "a1786a44524d691800d812561d18006567e498822ad10d16825de1ca545e0c80"
+    }
+  ]
+}

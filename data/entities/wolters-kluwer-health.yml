@@ -22,7 +22,7 @@ sources:
   fetch_method: browser
   date_source: none
   stated_date: null
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   adjudicated_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (the two generative AI sections only).
@@ -100,14 +100,14 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: Reviewers must not upload a submitted manuscript or any part of it into a generative AI tool.
-    They must not upload their reviews into an AI tool, even to improve language and readability. Reviewers
-    should not use AI as the sole mechanism for evaluating or making decisions about a manuscript.
+  conditions: Do not upload manuscripts, excerpts or review reports to AI tools, even to improve language
+    or readability. The warning against sole reliance on AI for evaluation or decisions gives no affirmative
+    permission to delegate assessment.
   evidence:
   - source: ethical-best-practices
-    quote: Editors, editorial office staff, or reviewers must not upload a submitted manuscript or any part
-      of it into a generative AI tool, as this may violate confidentiality and proprietary rights and, where
-      the paper contains personally identifiable information, may violate data privacy rights.
+    quote: Editors, editorial office staff, or reviewers must not upload a submitted manuscript or any
+      part of it into a generative AI tool, as this may violate confidentiality and proprietary rights
+      and, where the paper contains personally identifiable information, may violate data privacy rights.
     quote_provenance: browser_dom
   - source: ethical-best-practices
     quote: For this reason, reviewers and editors must not upload their reviews and letters, respectively,
@@ -117,6 +117,7 @@ policies:
     quote: AI technologies should not be used by editors or reviewers as the sole mechanism in evaluating
       or making decisions about a manuscript.
     quote_provenance: browser_dom
+  permission_label: No manuscript or report uploads
 - axis: publisher_own_use
   permission: permitted_with_conditions
   disclosure: not_addressed

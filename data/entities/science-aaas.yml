@@ -5,13 +5,14 @@ parent: null
 platform: science.org
 policy_owner: science-aaas
 delegates_to_journal: false
-policy_architecture: prose
+policy_architecture: per_task_matrix
 homepage: https://www.science.org
-notes: The Science journals' editorial policies cover AI use by authors and reviewers. AI tools cannot
-  be authors, and AI-generated images need explicit permission from the editors. Authors who use AI in
-  the research or as an aid in writing or presenting the manuscript should note this in the cover letter
-  and in the methods or acknowledgments. The page points to separate AI usage guidelines for details by
-  use case; those guidelines are not yet included here, so some activities are not yet assessed.
+notes: The Science journals distinguish research, preparation, revision and peer review. General editorial
+  guidance calls for noting AI use in the cover letter. The linked table specifies which tasks need a
+  declaration and which are exempt. AI cannot be an author. During revision, never put manuscript text
+  into an AI tool. Do not feed a review into a tool to draft a response. You may polish your response
+  only if the system neither saves inputs nor uses them for training. In the response, name the tool and
+  explain its use.
 sources:
 - id: editorial-policies
   url: https://web.archive.org/web/20260614001840/https://www.science.org/content/page/science-journals-editorial-policies
@@ -24,11 +25,23 @@ sources:
   stated_date: null
   last_verified: '2026-10-15'
   content_sha256: 0db401065af068666b61a8b3b97928d2701d4638e7b8e800e7240e33f449b5a5
-  note: A dated Internet Archive copy of the page from 14 June 2026; the live page was last checked on 20
-    November 2026.
+  note: A dated Internet Archive copy of the page from 14 June 2026.
   adjudicated_sha256: 71b0012bd7fc6c12a7ced1ca183b3ddddee5dc5d845fae74c7583f88c0dadc52
   live_url: https://www.science.org/content/page/science-journals-editorial-policies
-  last_live_verified: '2026-12-02'
+  last_live_verified: '2026-12-31'
+- id: ai-usage
+  url: https://www.science.org/cms/asset/90bfdd0e-1aa3-474a-8421-041efd87cb4e/sept26_science_journals_guidelines_ai_use.pdf
+  role: guidance
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Science journals’ two-page task table. The file name suggests September 2026. The table gives
+    no effective date.
+  label: AI use by task, pages 1–2
 policies:
 - axis: reviewer_use
   permission: permitted_with_conditions
@@ -48,19 +61,27 @@ policies:
   - source: editorial-policies
     quote: Reviewers are solely accountable for outputs created with the help of generative AI tools.
     quote_provenance: raw_bytes
-  conditions: Reviewers must not enter any part of the manuscript into an AI tool. They may use AI to revise
-    their own writing if the system neither saves inputs nor uses them for training, and they declare this
-    in the review. Reviewers are solely accountable for outputs created with generative AI tools.
+  - source: ai-usage
+    quote: Entering all or part of the manuscript into an LLM or other AI tool to generate or augment
+      a review No Not allowed
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Refining or revising language in the review Yes, with conditions Allowed if the system does
+      not save or use inputs for model training; the name of the tool and how it was used must be declared
+      in the review
+    quote_provenance: raw_bytes
+  conditions: Never enter the manuscript or any part of it in an AI tool. You may polish the language
+    of your own review if the system neither saves inputs nor uses them for training. Name the tool and
+    explain its use in the report. You remain responsible for the review.
 - axis: illustrative_images
   permission: prohibited
   disclosure: required
   disclosure_location:
   - unspecified
   rationale: unstated
-  conditions: AI-generated images and other multimedia need explicit permission from the editors. Exceptions,
-    such as images or videos in manuscripts about AI or machine learning, are judged case by case and should
-    be disclosed at submission. The journals say this position may change with copyright law and industry
-    standards.
+  conditions: Do not generate, refine, correct, edit or format illustrations with AI. Discuss any exception
+    with the editor, obtain explicit permission and disclose at submission. The separate permission for
+    editing or formatting visualisations of research data does not cover illustrations.
   evidence:
   - source: editorial-policies
     quote: AI-generated images and other multimedia are not permitted in the Science journals without
@@ -75,23 +96,27 @@ policies:
       of submission.
     quote_provenance: raw_bytes
   - source: editorial-policies
-    quote: our position on AI-generated multimedia may change with the evolution of copyright law and industry
-      standards on ethical use.
+    quote: our position on AI-generated multimedia may change with the evolution of copyright law and
+      industry standards on ethical use.
     quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Generation, refinement, correction, editing, or formatting of images, diagrams, or other figures
+      for illustrative purposes only No Not allowed; exceptions must be discussed with the editor
+    quote_provenance: raw_bytes
+  permission_label: Prohibited without editor approval
+  disclosure_label: Disclose exceptions
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - cover_letter
-  - methods
   - acknowledgements
   rationale: accountability
-  conditions: AI tools may not be listed as authors or coauthors, and sources cited in Science journal content
-    may not be authored or coauthored by AI tools. Authors should note AI use in the cover letter and in
-    the methods or acknowledgments section. The location and details of the declaration depend on use case,
-    as set out in the linked AI usage guidelines. Authors are accountable for the accuracy of the work and
-    for ensuring there is no plagiarism. They must ensure all sources are appropriately cited and should
-    review the work for bias introduced by AI. Editors may decline manuscripts where AI is used inappropriately.
+  conditions: During preparation, note use in the cover letter and give model name and version in Acknowledgments.
+    Authors must verify accuracy, citations and originality and check for bias. AI cannot be an author.
+    During revision, enter no manuscript text into an AI tool. Do not enter review text to generate or
+    expand a reply. To polish your own reply, use a system that neither saves inputs nor trains on them.
+    Name the tool and explain its use in the response.
   evidence:
   - source: editorial-policies
     quote: AI-assisted technologies [such as large language models (LLMs), chatbots, and image creators]
@@ -111,25 +136,41 @@ policies:
     quote: Authors are accountable for the accuracy of the work and for ensuring that there is no plagiarism.
     quote_provenance: raw_bytes
   - source: editorial-policies
-    quote: They must also ensure that all sources are appropriately cited and should carefully review the
-      work to guard against bias that may be introduced by AI.
+    quote: They must also ensure that all sources are appropriately cited and should carefully review
+      the work to guard against bias that may be introduced by AI.
     quote_provenance: raw_bytes
   - source: editorial-policies
     quote: Editors may decline to move forward with manuscripts if AI is used inappropriately.
     quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Writing or drafting manuscript content Yes, with conditions Must be declared in the acknowledgments
+      section, with model name and version number provided
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Revising the manuscript Entering all or part of the manuscript into an LLM or other AI tool
+      No Not allowed
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Entering all or part of the review into an LLM or other AI tool to generate or augment a response
+      No Not allowed
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Refining or revising language in the response Yes, with conditions Allowed if the system does
+      not save or use inputs for model training; the name of the tool and how it was used must be declared
+      in the response
+    quote_provenance: raw_bytes
+  permission_label: Preparation only · No manuscript input at revision
 - axis: research_process_ai
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - cover_letter
   - methods
-  - acknowledgements
   rationale: accountability
-  conditions: Authors should note AI use in the cover letter and in the methods or acknowledgments section.
-    The location and details of the declaration depend on use case, as set out in the linked AI usage
-    guidelines. Authors are accountable for the accuracy of the work and for ensuring there is no plagiarism.
-    They must ensure all sources are appropriately cited and should review the work for bias introduced
-    by AI. Editors may decline manuscripts where AI is used inappropriately.
+  conditions: For data generation or analysis, writing code or changing code functionality, note use in
+    the cover letter and give the model name and version in Methods. The task table exempts literature
+    searches and code formatting that preserves functionality from declaration. Check accuracy, citations,
+    originality and bias.
   evidence:
   - source: editorial-policies
     quote: Authors who use AI-assisted technologies as components of their research study or as aids in
@@ -144,11 +185,26 @@ policies:
     quote: Authors are accountable for the accuracy of the work and for ensuring that there is no plagiarism.
     quote_provenance: raw_bytes
   - source: editorial-policies
-    quote: They must also ensure that all sources are appropriately cited and should carefully review the
-      work to guard against bias that may be introduced by AI.
+    quote: They must also ensure that all sources are appropriately cited and should carefully review
+      the work to guard against bias that may be introduced by AI.
     quote_provenance: raw_bytes
   - source: editorial-policies
     quote: Editors may decline to move forward with manuscripts if AI is used inappropriately.
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Writing code or editing code in a way that changes functionality Yes, with conditions Must
+      be described in the methods section, with model name and version number provided
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Data generation or analysis Yes, with conditions Must be described in the methods section,
+      with model name and version number provided
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Literature searches Yes No declaration needed
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Refinement or formatting of code Yes No declaration needed, as long as functionality remains
+      unchanged
     quote_provenance: raw_bytes
 - axis: due_process
   permission: permitted_with_conditions
@@ -161,4 +217,159 @@ policies:
   - source: editorial-policies
     quote: Editors may decline to move forward with manuscripts if AI is used inappropriately.
     quote_provenance: raw_bytes
+- axis: code_presentation
+  permission: permitted_with_conditions
+  disclosure: not_required
+  disclosure_location: []
+  rationale: unstated
+  conditions: No declaration is needed for refining or formatting code if functionality stays unchanged.
+    Writing new code or changing its function requires Methods reporting with model name and version.
+  evidence:
+  - source: ai-usage
+    quote: Refinement or formatting of code Yes No declaration needed, as long as functionality remains
+      unchanged
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Writing code or editing code in a way that changes functionality Yes, with conditions Must
+      be described in the methods section, with model name and version number provided
+    quote_provenance: raw_bytes
+- axis: data_presentation
+  permission: permitted
+  disclosure: not_required
+  disclosure_location: []
+  rationale: unstated
+  conditions: The task table exempts formatting reported data from declaration. Data generation, analysis
+    and work on visualisations have separate requirements.
+  evidence:
+  - source: ai-usage
+    quote: Formatting of data reported in the manuscript Yes No declaration needed
+    quote_provenance: raw_bytes
+- axis: reference_gathering
+  permission: permitted
+  disclosure: not_required
+  disclosure_location: []
+  rationale: accountability
+  conditions: The table exempts gathering references from declaration. It lists literature searches separately
+    and exempts those too. Authors remain responsible for accuracy and appropriate citation.
+  evidence:
+  - source: ai-usage
+    quote: Assisting with gathering references Yes No declaration needed
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Literature searches Yes No declaration needed
+    quote_provenance: raw_bytes
+  - source: editorial-policies
+    quote: Authors are accountable for the accuracy of the work and for ensuring that there is no plagiarism.
+    quote_provenance: raw_bytes
+  - source: editorial-policies
+    quote: They must also ensure that all sources are appropriately cited and should carefully review
+      the work to guard against bias that may be introduced by AI.
+    quote_provenance: raw_bytes
+- axis: language_refinement
+  permission: permitted
+  disclosure: not_required
+  disclosure_location: []
+  rationale: unstated
+  conditions: During preparation the task table exempts editing for clarity from declaration. General
+    guidance asks authors to mention AI in the cover letter. During revision, no part of the manuscript
+    may be entered into an AI tool.
+  evidence:
+  - source: ai-usage
+    quote: Refinement, correction, editing, or formatting to improve clarity of language Yes No declaration
+      needed
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Revising the manuscript Entering all or part of the manuscript into an LLM or other AI tool
+      No Not allowed
+    quote_provenance: raw_bytes
+  - source: editorial-policies
+    quote: Authors who use AI-assisted technologies as components of their research study or as aids in
+      the writing or presentation of the manuscript should note this in the cover letter and in the methods
+      section or acknowledgments section of the manuscript
+    quote_provenance: raw_bytes
+  - source: editorial-policies
+    quote: the location and details of the declaration will depend on use case; see our AI usage guidelines
+      for specifics
+    quote_provenance: raw_bytes
+  permission_label: Clarity edits during preparation only
+  disclosure_label: Task table exemption
+- axis: passing_off
+  permission: prohibited
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: unstated
+  conditions: Never present AI-generated content as original research from non-AI sources.
+  evidence:
+  - source: ai-usage
+    quote: Presenting AI-generated content as though it were original research from non-AI sources No
+      Not allowed
+    quote_provenance: raw_bytes
+- axis: publisher_own_use
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - journal_website
+  rationale: confidentiality
+  conditions: The editorial office may use systems that preserve confidentiality, such as closed language
+    models. The journal must publish the tool name and how it is used on its website.
+  evidence:
+  - source: ai-usage
+    quote: Using AI tools in a way that maintains confidentiality (i.e., closed LLMs) Yes, with conditions
+      The name of the tool and how it is used must be posted on the journal website
+    quote_provenance: raw_bytes
+  disclosure_label: Journal disclosure required
+- axis: translation
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - acknowledgements
+  rationale: unstated
+  conditions: For manuscript preparation, note use in the cover letter and declare translation in Acknowledgments
+    with model name and version. During revision, no part of the manuscript may be entered into an AI
+    tool.
+  evidence:
+  - source: ai-usage
+    quote: Translation of manuscript text Yes, with conditions Must be declared in the acknowledgments
+      section, with model name and version number provided
+    quote_provenance: raw_bytes
+  - source: ai-usage
+    quote: Revising the manuscript Entering all or part of the manuscript into an LLM or other AI tool
+      No Not allowed
+    quote_provenance: raw_bytes
+  - source: editorial-policies
+    quote: Authors who use AI-assisted technologies as components of their research study or as aids in
+      the writing or presentation of the manuscript should note this in the cover letter and in the methods
+      section or acknowledgments section of the manuscript
+    quote_provenance: raw_bytes
+  - source: editorial-policies
+    quote: the location and details of the declaration will depend on use case; see our AI usage guidelines
+      for specifics
+    quote_provenance: raw_bytes
+  permission_label: Preparation only
+- axis: data_visualisation
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - cover_letter
+  - acknowledgements
+  rationale: unstated
+  conditions: For editing or formatting a visualisation of study data or results, note use in the cover
+    letter and give the model name and version in Acknowledgments. This permission covers editing and
+    formatting only.
+  evidence:
+  - source: ai-usage
+    quote: Editing or formatting of visualizations of research data or results Yes, with conditions Must
+      be declared in the acknowledgments section, with model name and version number provided
+    quote_provenance: raw_bytes
+  - source: editorial-policies
+    quote: Authors who use AI-assisted technologies as components of their research study or as aids in
+      the writing or presentation of the manuscript should note this in the cover letter and in the methods
+      section or acknowledgments section of the manuscript
+    quote_provenance: raw_bytes
+  - source: editorial-policies
+    quote: the location and details of the declaration will depend on use case; see our AI usage guidelines
+      for specifics
+    quote_provenance: raw_bytes
+  permission_label: Editing and formatting only
 coherence: []

@@ -4,10 +4,10 @@
   "url": "https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html",
   "final_url": "https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "f5d6ef41b950aca86ca60f7d2d0125037b8ed7208b1113e8b315008e19b5eedd",
+  "fetched": "2026-12-31",
+  "sha256": "f50b253c77b4d6b41009d92d8e07c63b6412162da4395419ac3b66e294bb4c28",
   "text_sha256": "b4269a64e5ab152eb2c8a494c285763768fb89c90ca0c37e7dfbd8c6d9aa53bd",
-  "bytes": 48219,
+  "bytes": 47855,
   "adjudicated_sha256": "b4269a64e5ab152eb2c8a494c285763768fb89c90ca0c37e7dfbd8c6d9aa53bd",
   "history": [
     {

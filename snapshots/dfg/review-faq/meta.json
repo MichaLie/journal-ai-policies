@@ -1,0 +1,19 @@
+{
+  "entity": "dfg",
+  "source": "review-faq",
+  "url": "https://www.dfg.de/en/basics-topics/digital-topics/ai/review",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "9964b2335d578b0265c320e67902b6653e3f5c8cf3177e684b1ca955e0b9d0c4",
+  "bytes": 532,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "9964b2335d578b0265c320e67902b6653e3f5c8cf3177e684b1ca955e0b9d0c4"
+    }
+  ]
+}

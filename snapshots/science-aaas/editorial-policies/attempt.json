@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-02",
-  "url": "https://web.archive.org/web/20260614001840/https://www.science.org/content/page/science-journals-editorial-policies",
+  "attempted": "2026-12-31",
+  "url": "https://www.science.org/content/page/science-journals-editorial-policies",
   "method": "archive",
-  "status": "manual_review_due",
-  "detail": "https://www.science.org/content/page/science-journals-editorial-policies"
+  "status": "manual",
+  "detail": "Checked against the current page. Earlier extract retained."
 }

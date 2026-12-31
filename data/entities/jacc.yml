@@ -1,0 +1,173 @@
+id: jacc
+name: JACC Journals
+type: journal
+parent: null
+platform: null
+policy_owner: jacc
+delegates_to_journal: false
+policy_architecture: rule_with_exemptions
+homepage: null
+notes: This record covers the American College of Cardiology’s JACC journal family. The operating policy
+  exempts writing assistance from disclosure and requires reproducible reporting of research use. AI cannot
+  be an author. Both the author and editor tabs give the same rule. The October and December editorials
+  explain it. Neither the general 2018 policy banner nor either editorial dates adoption of the AI clauses.
+sources:
+- id: operating-policy
+  url: https://www.jacc.org/policies/editorial-operating-policies
+  role: policy
+  audience: all
+  status: current
+  authoritative: true
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: JACC Journals editorial and operating policies, sections I.A and II.A. Both tabs were checked.
+  label: Editorial and operating policies, both tabs
+- id: writing-guidance
+  url: https://www.jacc.org/doi/full/10.1016/j.jacc.2026.08.032
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: stated
+  stated_date: '2026-10-06'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Editorial explaining the writing-assistance exemption.
+  label: AI in medical writing, 6 October 2026
+- id: practical-guidance
+  url: https://www.jacc.org/doi/10.1016/j.jacc.2026.11.116
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: stated
+  stated_date: '2026-12-15'
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Practical guidance on responsible use, including research methods and figures.
+  label: Responsible use in publishing, 15 December 2026
+policies:
+- axis: language_refinement
+  permission: permitted_with_conditions
+  disclosure: not_required
+  disclosure_location: []
+  rationale: accountability
+  conditions: Authors may use AI to improve the language of a manuscript without disclosure and remain
+    accountable for every word. AI cannot be listed as an author. Report research uses separately.
+  evidence:
+  - source: operating-policy
+    quote: AI tools may be used to support manuscript preparation, peer review, and editorial processes.
+    quote_provenance: browser_dom
+  - source: operating-policy
+    quote: Authors are accountable for their submissions, reviewers for their reviews, and editors for
+      editorial decisions. Authors are not required to disclose AI used for writing assistance.
+    quote_provenance: browser_dom
+  - source: operating-policy
+    quote: AI tools may not be listed as authors.
+    quote_provenance: browser_dom
+  - source: writing-guidance
+    quote: Authors may use them to improve manuscript writing without disclosure, provided they accept
+      responsibility for every word.
+    quote_provenance: browser_dom
+- axis: writing_drafting
+  permission: permitted_with_conditions
+  disclosure: not_required
+  disclosure_location: []
+  rationale: accountability
+  conditions: Authors may use AI to assist with medical writing without disclosure and remain accountable
+    for every word. AI cannot be listed as an author. Report research uses separately.
+  evidence:
+  - source: operating-policy
+    quote: AI tools may be used to support manuscript preparation, peer review, and editorial processes.
+    quote_provenance: browser_dom
+  - source: operating-policy
+    quote: Authors are accountable for their submissions, reviewers for their reviews, and editors for
+      editorial decisions. Authors are not required to disclose AI used for writing assistance.
+    quote_provenance: browser_dom
+  - source: operating-policy
+    quote: AI tools may not be listed as authors.
+    quote_provenance: browser_dom
+  - source: writing-guidance
+    quote: Authors may use them to improve manuscript writing without disclosure, provided they accept
+      responsibility for every word.
+    quote_provenance: browser_dom
+- axis: research_process_ai
+  permission: permitted_with_conditions
+  disclosure: required
+  disclosure_location:
+  - methods
+  - supplement
+  rationale: reproducibility
+  conditions: Report AI research use in enough detail to reproduce it. The December guidance puts study
+    selection for evidence synthesis, data extraction, analytical code and analysis in Methods and supporting
+    materials. Identify tool, version, role, relevant prompts, settings, code and verification steps.
+  evidence:
+  - source: operating-policy
+    quote: AI used as part of the research process must be reported in sufficient detail to support transparency
+      and reproducibility.
+    quote_provenance: browser_dom
+  - source: practical-guidance
+    quote: If AI helps select studies for an evidence synthesis, extract research data, write code used
+      to produce results, or perform analyses, its contribution belongs in the Methods and supporting
+      materials.
+    quote_provenance: browser_dom
+  - source: practical-guidance
+    quote: Authors should identify the tool and version, explain its role, and provide relevant prompts,
+      settings, code, and verification procedures in sufficient detail to support evaluation and reproducibility.
+    quote_provenance: browser_dom
+- axis: illustrative_images
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: quality
+  conditions: The December guidance allows help with illustrations if authors check scientific accuracy
+    and clearly distinguish them from images documenting results. AI may create or alter images showing
+    results only as a reported research method.
+  evidence:
+  - source: practical-guidance
+    quote: AI must not be used to create or alter images that present research results, except when AI
+      image processing is part of the research methods and is reported as such.
+    quote_provenance: browser_dom
+  - source: practical-guidance
+    quote: AI may assist with illustrative figures, provided authors verify their scientific accuracy
+      and clearly distinguish them from images documenting study findings.
+    quote_provenance: browser_dom
+- axis: reviewer_use
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: confidentiality
+  conditions: Protect confidentiality. Use only tools that do not retain, train on or share manuscript
+    content. Reviewers remain accountable for the review.
+  evidence:
+  - source: operating-policy
+    quote: Reviewers may use AI tools but must protect manuscript confidentiality and use only tools that
+      do not retain, train on, or share manuscript content.
+    quote_provenance: browser_dom
+  - source: operating-policy
+    quote: Authors are accountable for their submissions, reviewers for their reviews, and editors for
+      editorial decisions.
+    quote_provenance: browser_dom
+- axis: publisher_own_use
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: accountability
+  conditions: Editors may use AI for support. Human editors make and remain responsible for every editorial
+    decision.
+  evidence:
+  - source: operating-policy
+    quote: Editors may use AI tools to support editorial processes, but human editors make all editorial
+      decisions.
+    quote_provenance: browser_dom
+  - source: operating-policy
+    quote: Authors are accountable for their submissions, reviewers for their reviews, and editors for
+      editorial decisions.
+    quote_provenance: browser_dom
+coherence: []
+related:
+- elsevier

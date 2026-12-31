@@ -1,0 +1,19 @@
+{
+  "entity": "frontiers",
+  "source": "review-decision-making",
+  "url": "https://www.frontiersin.org/ai-playbook/research-stages/review-decision-making",
+  "final_url": "https://www.frontiersin.org/ai-playbook/research-stages/review-decision-making",
+  "http_status": "200",
+  "fetched": "2026-12-31",
+  "sha256": "6ec034aff382592ecad393131502fef17503a809c3860b9a2aa9a46554fb6608",
+  "text_sha256": "b46a7eb3bf6af08ad5e0199a03974f1f96931e88a759d321a6a09f6ac05b8b6a",
+  "bytes": 198682,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": "6ec034aff382592ecad393131502fef17503a809c3860b9a2aa9a46554fb6608",
+      "text_sha256": "b46a7eb3bf6af08ad5e0199a03974f1f96931e88a759d321a6a09f6ac05b8b6a"
+    }
+  ]
+}

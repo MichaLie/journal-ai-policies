@@ -1,0 +1,19 @@
+{
+  "entity": "jmir",
+  "source": "review-form",
+  "url": "https://support.jmir.org/hc/en-us/articles/115001364048-What-does-the-review-form-look-like-for-JMIR-Publications-journals",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "4b4f77eb6890c7f493f1f2ac0c1e2c5457758556c077f3aa215dde3c0d342dc1",
+  "bytes": 343,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "4b4f77eb6890c7f493f1f2ac0c1e2c5457758556c077f3aa215dde3c0d342dc1"
+    }
+  ]
+}

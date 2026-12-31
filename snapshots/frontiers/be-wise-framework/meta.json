@@ -1,0 +1,19 @@
+{
+  "entity": "frontiers",
+  "source": "be-wise-framework",
+  "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework",
+  "final_url": "https://www.frontiersin.org/ai-playbook/be-wise-framework",
+  "http_status": "200",
+  "fetched": "2026-12-31",
+  "sha256": "7258c0ff3c4caddd93ac4143aed0dac575668381ff502f7090eeea562ca00390",
+  "text_sha256": "52f12a4d02de9f102b6049058b50dc78fae024005deb544f9c95f98d30306567",
+  "bytes": 174297,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": "7258c0ff3c4caddd93ac4143aed0dac575668381ff502f7090eeea562ca00390",
+      "text_sha256": "52f12a4d02de9f102b6049058b50dc78fae024005deb544f9c95f98d30306567"
+    }
+  ]
+}

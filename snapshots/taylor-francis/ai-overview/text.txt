@@ -1,0 +1,11 @@
+AI tools we use include: Cactus PaperPal to support language editing Journal Suggester to match authors and manuscripts to the most appropriate journals CrossRef Similarity Check to check for plagiarism Imagetwin to check images for plagiarism, duplication, and manipulation
+
+Under human supervision, AI can aid peer review by matching manuscripts with suitable reviewers. We use Reviewer Locator , a Clarivate tool, to find reviewers.
+
+Academic knowledge has a fundamental role to play in the development of AI models, including LLMs, that are used both by researchers and the world at large.
+
+LLMs are trained on massive amounts of data. Academic knowledge is essential for improving the relevance and performance of AI models for academic stakeholders and the wider world.
+
+We are working with trusted technology partners to improve AI models. This work involves ensuring proper safeguards are applied which include: Protecting content from unauthorized access or use Limiting the reproduction of verbatim text
+
+Ensuring authors and other rightsholders receive royalties in accordance with the licensing terms and royalty statement periods in their contracts

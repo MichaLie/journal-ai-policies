@@ -1,0 +1,7 @@
+Reviewers should not upload a submitted manuscript or any part of it into any public or private generative AI tool or AI-assisted technologies
+
+Private generative AI tools may be used only in a supportive context, for example to improve language and structure of a review report.
+
+Reviewers are responsible for the scientific assessment and judgement of the manuscripts they are evaluating.
+
+Reviewers should disclose any AI use in their review reports, including the tool used and purpose of the use. Basic checks for spelling and grammar do not need to be disclosed.

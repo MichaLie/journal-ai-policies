@@ -22,8 +22,8 @@ sources:
   fetch_method: http
   date_source: none
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: 124cb820653554bb55a0a3140a9a55d3e9db847c1e77edd15d87a098e6475239
+  last_verified: '2026-12-31'
+  content_sha256: d1028fa8b4ad97bb0d54d46d26fb21bcab9c0ce4459cc4c159aab94df4222948
   adjudicated_sha256: 4f55901fed920706827d050ab75caea7cb79758ea26a1ef8898c9d9ad5023320
   note: This public reviewer-guide address redirects to a page in the eLife submission system; cite the
     public address.
@@ -35,8 +35,8 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-11-20'
-  content_sha256: 3f6a8d2b89761a1fbdb564f400b79848637e9c39063ff0bf38f6673b14e399fe
+  last_verified: '2026-12-31'
+  content_sha256: ef183366283a2664bfffc6271205bb625cdc5ba40d83bb84cc9e18d47fc870cb
   note: null
 policies:
 - axis: reviewer_use
@@ -79,15 +79,13 @@ policies:
       high-quality public review.
     quote_provenance: raw_bytes
 - axis: illustrative_images
-  permission: permitted_with_conditions
-  disclosure: required
-  disclosure_location:
-  - methods
+  permission: prohibited
+  disclosure: not_addressed
+  disclosure_location: []
   rationale: licensing
-  conditions: Use of generative AI tools to generate article content must be clearly described in the
-    Materials and Methods section. The author instructions state no AI rule specific to figures within
-    the manuscript. AI-generated images cannot be used as the optional striking image that highlights
-    the article, because striking images must be available under the Creative Commons Attribution Licence.
+  conditions: AI-generated images are excluded as the optional striking image because they must qualify
+    for CC BY. The cited article-content guidance discusses generative text tools. It gives no specific
+    permission for AI-made figures in the manuscript.
   evidence:
   - source: author-instructions
     quote: Generative artificial intelligence tools such as ChatGPT or AI using large language models
@@ -105,6 +103,7 @@ policies:
     quote: These files must be available to use under the terms of the Creative Commons Attribution Licence
       , which means that we cannot include images generated using artificial intelligence.
     quote_provenance: raw_bytes
+  permission_label: Prohibited for the optional highlight image
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
@@ -129,10 +128,10 @@ policies:
   disclosure_location:
   - methods
   rationale: accountability
-  conditions: AI tools may be used to aid researchers and authors in doing their work. The author instructions
-    treat them as tools, comparable to imaging or statistical software. Their use must be clearly described
-    in the Materials and Methods section. Authors are responsible for the proper use of AI tools and the
-    reporting of their output.
+  conditions: The author instructions discuss generative tools such as large language models for producing
+    article content. Explain such use in Materials and Methods. Authors are responsible for proper use
+    and reporting. This comparison covers those tools and does not infer a general rule for every analytical
+    or imaging method.
   evidence:
   - source: author-instructions
     quote: are at an essential level just tools as, for example, imaging or statistical software.
@@ -174,13 +173,9 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: 'Trigger: staff perform quality and integrity checks on submissions in line with eLife''s
-    integrity policies, which include its policy on use of artificial intelligence. No threshold for review
-    is stated. Author contact: the AI section expects authors to cooperate with questions about the accuracy
-    or integrity of the work, and the integrity section expects them to cooperate while eLife attempts
-    to resolve questions or concerns. Consequence: if issues are identified after publication, eLife will
-    investigate and, where appropriate, publish a post-publication notice. Appeal: no appeal route tied
-    to AI concerns is stated. The general appeals route covers decisions not to review a submission.'
+  conditions: Authors must cooperate with questions about accuracy and integrity. General submission checks
+    and post-publication investigation may lead to a notice. These provisions specify no AI-specific threshold
+    or appeal. General appeals concern decisions against reviewing a submission.
   evidence:
   - source: author-instructions
     quote: Authors are required to comply with our policies intended to safeguard the integrity of the

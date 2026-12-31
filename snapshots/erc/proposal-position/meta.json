@@ -1,0 +1,19 @@
+{
+  "entity": "erc",
+  "source": "proposal-position",
+  "url": "https://erc.europa.eu/news-events/news/current-position-erc-scientific-council-ai",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "16ee697d6382aafb733a296ab5516fda5b257b63781c51b4987de3b073def480",
+  "bytes": 454,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "16ee697d6382aafb733a296ab5516fda5b257b63781c51b4987de3b073def480"
+    }
+  ]
+}

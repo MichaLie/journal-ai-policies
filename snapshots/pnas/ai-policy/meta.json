@@ -1,11 +1,19 @@
 {
-  "name": "PNAS",
-  "url": "https://www.pnas.org/author-center/editorial-and-journal-policies",
-  "capture_method": "browser_dom",
-  "capture_scope": "Selected visible policy passages, captured 11 November 2026. Excerpt, not a full page or raw HTTP response.",
-  "sha256": null,
-  "text_sha256": "3b342298cd12b2a121ac1666c6725e286a130984cb29941b7c1e121bd7c000ec",
   "entity": "pnas",
   "source": "ai-policy",
-  "fetched": "2026-11-11"
+  "url": "https://www.pnas.org/author-center/editorial-and-journal-policies",
+  "capture_method": "browser_dom",
+  "capture_scope": "Browser text captured on 31 December 2026. The editorial screening and AI paragraphs through the prohibition on altering research images. Also includes the opening survey reporting requirements through the AI workflow clause. Other sections omitted. Whitespace normalised. No raw HTTP response is claimed.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "f75378139f04a8e474eba854b0f6b14652014293110cfae9e09d5e0339570fbe",
+  "bytes": 2190,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "f75378139f04a8e474eba854b0f6b14652014293110cfae9e09d5e0339570fbe"
+    }
+  ]
 }

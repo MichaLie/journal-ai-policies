@@ -15,7 +15,7 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-11-20'
-  content_sha256: f2a8d303d442e1d371f5135fb76877074f1e8b8e97b8ebe8a95e36537648e5ca
+  last_verified: '2026-12-31'
+  content_sha256: ca099101f24b6c65b76729e18843d3cef10085ae0254a3e27021c454bb815b67
 policies: []
 coherence: []

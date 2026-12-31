@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-02",
-  "url": "https://web.archive.org/web/20260819063831/https://jamanetwork.com/journals/jama/pages/instructions-for-authors",
+  "attempted": "2026-12-31",
+  "url": "https://jamanetwork.com/journals/jama/pages/instructions-for-authors",
   "method": "archive",
-  "status": "manual_review_due",
-  "detail": "https://jamanetwork.com/journals/jama/pages/instructions-for-authors"
+  "status": "manual",
+  "detail": "On 31 December, 34 of 36 earlier quotations matched the rendered instructions. Removed two occurrences of an archive annotation. The supporting policy sentence remains quoted."
 }

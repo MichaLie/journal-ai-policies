@@ -4,10 +4,10 @@
   "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
   "final_url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "87ffe4af25dddc633b893746ecc1aa3d6c3c4025f52800803fc76034d33aa3bd",
+  "fetched": "2026-12-31",
+  "sha256": "91795654f82d0b12eb2fd60f3fe84cb3330c6a470fccad018d810f5e5febceac",
   "text_sha256": "84a8d89ddc8dd78af90bb6b06f9bcef247dc7a58198bbf5a082209e46835ff3f",
-  "bytes": 21527,
+  "bytes": 21163,
   "adjudicated_sha256": "84a8d89ddc8dd78af90bb6b06f9bcef247dc7a58198bbf5a082209e46835ff3f",
   "history": [
     {

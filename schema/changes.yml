@@ -1,0 +1,173 @@
+# Review dates describe the comparison. Publisher dates are shown separately.
+reviewed: '2026-12-31'
+baseline: '2026-12-02'
+items:
+  - name: PLOS Medicine
+    entity: plos-medicine
+    source: staff-editors
+    label: Conflicting guidance · 2 December 2026
+    other_source: publishing-ethics
+    text: PLOS Medicine’s 2 December Box 1 calls for disclosure even for language help. The journal’s
+      general FAQ exempts ordinary language edits. Follow Box 1. Outline use in the cover letter and report
+      it under AI disclosure in Methods. For non-research articles without Methods, use Acknowledgements.
+      Disclose figure assistance in the legend too.
+  - name: Sage
+    entity: sage
+    source: ai-policy
+    label: Revised policy · undated
+    text: Normally disclose substantial translation, agentic workflows and other material uses on the
+      title page and in the manuscript. Add Methods or figure captions when applicable. Reviewers should
+      report material assistance. Limited help with their own wording can be exempt. Sage may authorise
+      editorial support. Editors retain judgement. A detector score alone is insufficient.
+  - name: JACC Journals
+    entity: jacc
+    source: operating-policy
+    label: Journal family added · December guidance
+    text: JACC Journals exempt writing assistance from disclosure. Report research use reproducibly in
+      Methods and supporting material. Reviewers must protect confidentiality. Editors decide. The October
+      editorial already described the exemption. The December guidance gives practical examples.
+    other_source: practical-guidance
+    other_label: 15 December editorial
+  - name: Elsevier
+    entity: elsevier
+    source: journals-policy
+    label: Revised policy · December 2026
+    text: Elsevier’s December policy allows research details in Methods or another relevant section. The
+      FAQ specifies Methods. Keep a local record of tool, model and purpose. For graphical abstracts,
+      the main policy advises against general-purpose image generators and the FAQ prohibits them. Check
+      publication rights under your illustration plan. Editors must never upload a submission or excerpts
+      to an outside tool, even a private one.
+  - name: Human Frontier Science Program
+    entity: hfsp
+    source: generative-ai
+    label: Preliminary guidance · 14 December 2026
+    text: HFSP’s preliminary guidance, updated 14 December, calls for declarations in applications and
+      review reports. Reviewers may use AI for limited support only with enterprise or local tools that
+      do not train on prompts. Never use AI to assess confidential material. Humans make funding decisions.
+  - name: Science journals
+    entity: science-aaas
+    source: ai-usage
+    label: Task table added · no stated effective date
+    text: For drafting and translation, give the model name and version in Acknowledgments. During revision,
+      enter no manuscript text into AI. Never feed reviews into a tool to generate replies. Help polishing
+      a response requires disclosure and a system that neither retains inputs nor trains on them.
+    other_source: editorial-policies
+    other_label: Editorial policies
+  - name: MDPI
+    entity: mdpi
+    source: ai-policy
+    label: Added wording · undated
+    text: MDPI uses AI to suggest language improvements during production. English editing staff review
+      the suggestions. Academic Editors must not use generative AI to evaluate submissions or make editorial
+      decisions, or upload review material to such tools. Only the Editorial Board can approve AI-generated
+      images outside data visualisation.
+  - name: JAMA
+    entity: jama-network
+    source: author-instructions-december
+    label: Instructions dated 7 December 2026
+    text: JAMA’s instructions dated 7 December restrict AI-created or manipulated audio and video unless
+      part of fully disclosed research design or methods. The August editorial already covered clinical
+      audio and video. The instructions use broader language. The date this wording was introduced is
+      unknown.
+    other_source: editorial-2026-08
+    other_label: Network editorial
+  - name: NEJM AI
+    label: Announced 23 December 2026 · starts in 2027
+    url: https://www.nejm.org/doi/full/10.1056/AIe2601578
+    text: Starting in 2027, original research sent for review at NEJM AI will receive at least one external
+      human review and at least one AI-assisted editorial review. The handling editor first forms an independent
+      assessment, then uses licensed enterprise tools with confidentiality protections. People decide.
+      This announcement concerns NEJM AI only.
+  - name: Cell
+    entity: cell
+    source: ai-policy
+    label: Expanded coverage
+    text: Describe AI-generated code and analyses in Methods or STAR Methods and declare methodological
+      use. Cell recommends FAIR archiving. Its separate code rules cover generated and improved code.
+      Original code must be in a DOI-issuing repository or supplementary information before acceptance.
+  - name: PNAS
+    entity: pnas
+    source: ai-policy
+    label: Expanded coverage
+    text: PNAS permits limited explanatory illustrations with legend details. Do not generate or materially
+      alter visual research evidence. In applicable survey and experimental reports, describe any survey-workflow
+      AI use, human oversight and validation at submission in the text or supplement. The general research
+      disclosure still applies.
+    other_source: reviewer-guidance
+    other_label: Reviewer instructions
+  - name: Frontiers
+    entity: frontiers
+    source: author-guidelines
+    label: Author and reviewer guidance
+    text: Authors should disclose AI use at submission. If generative AI produced or edited written or
+      visual content, acknowledge it in Acknowledgements and also in Methods when applicable. Give the
+      technology’s name, version, model and source. Reviewers and editors should keep a record and check
+      the journal’s requirements.
+    other_source: review-decision-making
+    other_label: Review Playbook
+  - name: Taylor & Francis
+    entity: taylor-francis
+    source: author-task-table
+    label: Author and reviewer instructions
+    text: Do not generate first drafts of manuscripts or sections. Checked plain-language summaries have
+      a narrow exception. Reviewers may improve the language of a completed report, but cannot translate
+      it. Keep the original and tell the editor the tool, version and purpose.
+    other_source: reviewer-guidance
+    other_label: Reviewer instructions
+  - name: Wiley
+    entity: wiley
+    source: editor-faq
+    label: Editor FAQ · November 2026
+    text: Disclose substantial help drafting editorial feedback in the decision letter. Machine-generated
+      text flags can be wrong. Inspect other evidence. Undisclosed AI use alone does not justify retraction.
+      The record also compares five sample publication agreements for model-training rights.
+    other_source: agreement-faq
+    other_label: Agreement samples
+  - name: ICMJE
+    entity: icmje
+    source: responsibilities
+    label: Reviewer guidance · permissions differ
+    text: Section II.C asks for prior journal permission. V.B discusses journal policy and V.C names authors’
+      permission if confidentiality cannot be assured. Keep confidential material out of tools, seek journal
+      permission and do not assume it replaces author consent.
+    other_source: ai-editors
+    other_label: Section V.C
+  - name: EMBO Press
+    entity: embo
+    source: press-guidance
+    label: Current EMBO guidance added
+    text: Label AI-generated synthetic data in the text and figure, then document them in Methods. Do
+      not generate or edit experimental data to misrepresent findings. The earlier Springer-hosted page
+      remains unavailable.
+  - name: bioRxiv and medRxiv
+    entity: openrxiv
+    source: biorxiv-faq
+    label: Server FAQs added
+    text: Both preprint servers ask authors to explain generative assistance in the manuscript. Human
+      authors remain responsible for accuracy and originality.
+    other_source: medrxiv-faq
+    other_label: medRxiv FAQ
+  - name: Bernoulli
+    entity: bernoulli
+    source: ai-guidance
+    label: Date corrected · 26 November 2026
+    text: The page was updated on 26 November. The policy applies to submissions from 8 November. Include
+      an AI statement in Acknowledgments even when no AI was used.
+  - name: DFG
+    entity: dfg
+    source: proposals
+    label: Proposal and assessment guidance
+    text: Declare generative text or images in the proposal. Language checks and translation that preserve
+      content are exempt. Reviewers report support in elan. Human reviewers and decision-makers retain
+      responsibility.
+    other_source: review-faq
+    other_label: Review FAQ
+  - name: UKRI
+    entity: ukri
+    source: joint-statement
+    label: Joint statement · revised June 2026
+    text: The funders allow protected, assessed tools for processing applications. They keep confidential
+      applications out of public tools and do not use generative AI to make funding decisions. The joint
+      statement does not name a deployed system.
+    other_source: ai-policy
+    other_label: UKRI policy

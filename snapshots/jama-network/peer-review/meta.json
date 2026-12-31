@@ -1,0 +1,19 @@
+{
+  "entity": "jama-network",
+  "source": "peer-review",
+  "url": "https://jamanetwork.com/pages/guidance-and-benefits-for-peer-reviewers",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "14c532dc283d8569d4af387282edd313374eb3ce18d0fdb3b8e582ff22975204",
+  "bytes": 457,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "14c532dc283d8569d4af387282edd313374eb3ce18d0fdb3b8e582ff22975204"
+    }
+  ]
+}

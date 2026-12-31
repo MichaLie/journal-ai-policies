@@ -7,12 +7,10 @@ policy_owner: plos
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
 homepage: https://plos.org
-notes: 'PLOS''s policy covers authors, reviewers and editors. Language improvements need no disclosure,
-  disclosure is recommended for translation and required for analysis code and figures, and a cover
-  letter needs none. Editors and reviewers disclose any AI use in the review form or decision letter so
-  that authors can see it, and disclosing AI use does not negatively affect review or editorial
-  decisions. The policy warns that, depending on a tool''s terms, data uploaded to it may be ingested
-  into the tool''s training dataset.'
+notes: This general policy exempts language improvements and preparing a cover letter. It recommends disclosure
+  for translation and requires it for analysis code and figures. For PLOS Medicine, see its journal-specific
+  record. Reviewers report assistance in the review form and editors in the decision letter so that authors
+  can see it. Check training and retention terms before using a tool.
 sources:
 - id: ethical-publishing-practice
   url: https://journals.plos.org/plosone/s/ethical-publishing-practice
@@ -23,8 +21,8 @@ sources:
   fetch_method: http
   date_source: hash
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: 6f878ecf4128454bd387d02b78ba275c7ffda6b02d7ce81309750d33d72f4751
+  last_verified: '2026-12-31'
+  content_sha256: 308a3d016757c47fc65b38aea85e49ebc6db548717b12f0873224c885e1d6315
   adjudicated_sha256: 7a1eecac7d3d753a8e3f62e9fee79b105088fdbeac527161ff0563042adcd7d0
   note: 'The page gives no revision date.'
 policies:
@@ -33,8 +31,7 @@ policies:
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: The exemption covers correcting spelling or grammar and rephrasing content for clarity or
-    conciseness.
+  conditions: The PLOS FAQ exempts spelling, grammar and rephrasing for clarity or conciseness. PLOS Medicine has separate instructions requiring disclosure even for language help.
   evidence:
   - source: ethical-publishing-practice
     quote: We do not require disclosure of AI use for language improvements, such as to correct spelling
@@ -199,14 +196,13 @@ policies:
   disclosure: required
   disclosure_location:
   - review_report
-  - decision_letter
   rationale: confidentiality
   conditions: Editorial board members and reviewers must not upload submissions, submission summaries
     or comments that would reveal unpublished submissions to generative AI tools. AI tools cannot serve
     as peer reviewers or decision-issuing editors and should not be used to summarize or evaluate submission
     content. Other use is allowed only if it does not put manuscript confidentiality at risk or misrepresent
-    the reviewer’s or editor’s own intellectual contribution. Editors and reviewers disclose use in the
-    review form or decision letter, so that authors can see it.
+    the reviewer’s or editor’s own intellectual contribution. PLOS names two channels together. We assign
+    the review form to reviewers and the decision letter to editors. Authors must be able to see the disclosure.
   evidence:
   - source: ethical-publishing-practice
     quote: AI tools cannot serve as peer reviewers or as decision-issuing editors, and should not be used
@@ -237,14 +233,10 @@ policies:
   disclosure_location:
   - decision_letter
   rationale: quality
-  conditions: PLOS uses AI tools for submission checks, screening and integrity investigations, and may
-    integrate them into other publishing processes, communications and author services. It vets these
-    tools against internal standards for efficacy and data security. The source describes the purposes
-    of these tools but not the tools themselves, and does not say that their use on an article is disclosed.
-    AI tools cannot serve as decision-issuing editors, and editors should not use them to summarize or
-    evaluate submission content. Editorial board members must not upload submissions, submission summaries
-    or revealing comments to generative AI tools. Any AI use by an editor must be disclosed in the decision
-    letter.
+  conditions: Editors disclose any AI assistance in the decision letter. Never upload submissions, summaries
+    or revealing comments. AI cannot issue decisions and should not evaluate or summarise submissions.
+    PLOS separately vets tools for efficacy and security and uses them for submission checks, screening
+    and integrity investigations. It describes no separate author notice for each internal tool.
   evidence:
   - source: ethical-publishing-practice
     quote: AI tools cannot serve as peer reviewers or as decision-issuing editors, and should not be used
@@ -256,8 +248,8 @@ policies:
       web platforms, databases, or other services.
     quote_provenance: raw_bytes
   - source: ethical-publishing-practice
-    quote: Any AI use by a reviewer or editor must be disclosed as discussed in the AI use disclosures section
-      of this policy.
+    quote: Any AI use by a reviewer or editor must be disclosed as discussed in the AI use disclosures
+      section of this policy.
     quote_provenance: raw_bytes
   - source: ethical-publishing-practice
     quote: For AI use by editors or reviewers, the disclosure should be in the review form or decision

@@ -1,0 +1,19 @@
+{
+  "entity": "taylor-francis",
+  "source": "ai-overview",
+  "url": "https://taylorandfrancis.com/about/ai/",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "550e049024308305c0dcb7a426514ba1bead71c0917c44b9ab157c3cf7d87606",
+  "bytes": 1162,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "550e049024308305c0dcb7a426514ba1bead71c0917c44b9ab157c3cf7d87606"
+    }
+  ]
+}

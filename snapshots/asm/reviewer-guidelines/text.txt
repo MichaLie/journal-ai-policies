@@ -1,0 +1,7 @@
+Reviewers can use an AI tool to help with the review's language (for example, to improve clarity, tone, translation, or other aspects).
+
+However, to maintain confidentiality of the manuscript, please avoid copying and pasting the manuscript itself into an AI tool.
+
+Reviewers must acknowledge any use of AI tools in the review form. The reviewer is solely responsible for the accuracy, tone, and professionalism of their review.
+
+If you suspect an author has used generative AI, please include that information in the “Confidential Remarks for the Editor” box in the review form.

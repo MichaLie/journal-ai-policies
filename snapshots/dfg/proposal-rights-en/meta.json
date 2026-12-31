@@ -1,0 +1,19 @@
+{
+  "entity": "dfg",
+  "source": "proposal-rights-en",
+  "url": "https://www.dfg.de/resource/blob/392952/4-06-en.pdf",
+  "capture_method": "pdf_excerpt",
+  "capture_scope": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "8441a4039637b17191e0d2b852459c7dd9140aff8f2f3dd66696eac31697e4dc",
+  "bytes": 282,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "8441a4039637b17191e0d2b852459c7dd9140aff8f2f3dd66696eac31697e4dc"
+    }
+  ]
+}

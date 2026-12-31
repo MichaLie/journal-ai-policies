@@ -1,0 +1,19 @@
+{
+  "entity": "horizon-europe",
+  "source": "full-application",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/af/af_he-ria-ia_en.pdf",
+  "capture_method": "pdf_excerpt",
+  "capture_scope": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "6f0a0a7f21f0e290cc246ed16f97a90ebf4092771930f16e54d0c3ccff2b695c",
+  "bytes": 264,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "6f0a0a7f21f0e290cc246ed16f97a90ebf4092771930f16e54d0c3ccff2b695c"
+    }
+  ]
+}

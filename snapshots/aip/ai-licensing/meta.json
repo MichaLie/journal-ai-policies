@@ -1,0 +1,19 @@
+{
+  "entity": "aip",
+  "source": "ai-licensing",
+  "url": "https://publishing.aip.org/resources/commercial-partners/ai-licensing/",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "6db744ef4e141a81a7119ebbc4c1b487c491818b73308a719fa5423a7eb3c0af",
+  "bytes": 255,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "6db744ef4e141a81a7119ebbc4c1b487c491818b73308a719fa5423a7eb3c0af"
+    }
+  ]
+}

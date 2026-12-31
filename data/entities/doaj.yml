@@ -19,16 +19,16 @@ sources:
   authoritative: true
   fetch_method: http
   date_source: none
-  last_verified: '2026-11-20'
-  content_sha256: eedbe0102da182377f03c7e3feaefd8bdf404a22769b0f6de4f5445569613c25
+  last_verified: '2026-12-31'
+  content_sha256: e56d9cc4de5623e5665d96e5645d036478e2bc9c652409bcce4b38e6467c14c3
 policies:
 - axis: language_refinement
   permission: permitted
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: The recommended author disclosure covers generative AI use beyond straightforward language
-    correction, editing and formatting.
+  conditions: The recommended disclosure exempts straightforward language correction, editing and formatting.
+    Authors must verify the output.
   evidence:
   - source: ai-guidance
     quote: Authors should disclose the use of generative AI in preparing the article, beyond straightforward
@@ -36,6 +36,10 @@ policies:
     quote_provenance: raw_bytes
   - source: ai-guidance
     quote: In this guide, “must” means a requirement and “should” means a recommendation.
+    quote_provenance: raw_bytes
+  - source: ai-guidance
+    quote: Authors are responsible for checking the validity of the output of any automated tools used
+      in their research and preparing their manuscript.
     quote_provenance: raw_bytes
 - axis: writing_drafting
   permission: permitted_with_conditions
@@ -94,6 +98,8 @@ policies:
   conditions: DOAJ recommends that reviewers and editors do not use generative AI to create their assessments.
     Editing and rewriting may be acceptable if disclosed. The stated risks include breaches of confidentiality,
     superficial and non-specific feedback, bias, hidden prompts and false information such as fake references.
+    DOAJ uses “should” for recommendations. Journal staff should verify automated flags and suggestions
+    for reviewers.
   evidence:
   - source: ai-guidance
     quote: Peer reviewers and editors should not use generative AI to create their assessments, due to
@@ -106,17 +112,20 @@ policies:
   - source: ai-guidance
     quote: In this guide, “must” means a requirement and “should” means a recommendation.
     quote_provenance: raw_bytes
+  - source: ai-guidance
+    quote: Journals should ensure that an editor or other staff will verify the automated detection of
+      integrity issues such as text similarity, figure manipulation or duplication, or undeclared generative
+      AI use, or automated peer reviewer suggestions.
+    quote_provenance: raw_bytes
 - axis: publisher_own_use
   permission: permitted_with_conditions
   disclosure: encouraged
   disclosure_location:
   - unspecified
   rationale: confidentiality
-  conditions: DOAJ recommends that journals disclose routine use of automated tools, test the tools and
-    keep a human in the loop. It recommends that editors do not use generative AI to create their assessments.
-    Editing and rewriting may be acceptable if disclosed. Stated risks of generative AI in assessments
-    include breaches of confidentiality, superficial and non-specific feedback, bias, hidden prompts and
-    false information such as fake references. The guide does not name or describe specific tools.
+  conditions: DOAJ recommends journal-level disclosure of routine automation, testing and human oversight.
+    Staff should verify integrity flags and automated reviewer suggestions. Editors should avoid generating
+    assessments. Editing or rewriting may be acceptable with disclosure. Protect confidentiality.
   evidence:
   - source: ai-guidance
     quote: Any routine use of automated tools by the journal or publisher should be disclosed.
@@ -134,6 +143,11 @@ policies:
     quote_provenance: raw_bytes
   - source: ai-guidance
     quote: In this guide, “must” means a requirement and “should” means a recommendation.
+    quote_provenance: raw_bytes
+  - source: ai-guidance
+    quote: Journals should ensure that an editor or other staff will verify the automated detection of
+      integrity issues such as text similarity, figure manipulation or duplication, or undeclared generative
+      AI use, or automated peer reviewer suggestions.
     quote_provenance: raw_bytes
 - axis: detection_screening
   permission: permitted_with_conditions
@@ -157,24 +171,26 @@ policies:
     quote: In this guide, “must” means a requirement and “should” means a recommendation.
     quote_provenance: raw_bytes
 - axis: due_process
-  permission: permitted_with_conditions
+  permission: not_addressed
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: 'Trigger: DOAJ recommends that an editor or other staff verify automated detection of undeclared
-    generative AI use. Consequence: none is stated for undeclared generative AI use. Author contact: not
-    stated. Appeal route: the guide''s Appeals section covers journals and publishers appealing DOAJ decisions.
-    It names no appeal route for authors.'
+  conditions: Staff verification of automated flags is a screening safeguard. The guide specifies no AI-specific
+    consequence, author contact or author appeal. The indexing appeals procedure concerns journals and
+    publishers.
   evidence:
   - source: ai-guidance
     quote: Journals should ensure that an editor or other staff will verify the automated detection of
       integrity issues such as text similarity, figure manipulation or duplication, or undeclared generative
       AI use, or automated peer reviewer suggestions.
     quote_provenance: raw_bytes
+    evidence_role: documents_absence
   - source: ai-guidance
     quote: In this guide, “must” means a requirement and “should” means a recommendation.
     quote_provenance: raw_bytes
+    evidence_role: documents_absence
   - source: ai-guidance
     quote: A journal or publisher is eligible to submit an appeal if
     quote_provenance: raw_bytes
+    evidence_role: documents_absence
 coherence: []

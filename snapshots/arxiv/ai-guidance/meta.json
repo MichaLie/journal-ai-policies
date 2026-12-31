@@ -4,16 +4,21 @@
   "url": "https://info.arxiv.org/help/moderation/index.html",
   "final_url": "https://info.arxiv.org/help/moderation/index.html",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "f483423e281516c22676503f1e98439dcb35784070573c6e5f6f00758b0ca13b",
-  "text_sha256": "63ddd0b1c73032af80b7e99679773822f2713404eb305c4b9e3dee663f5d8430",
-  "bytes": 100127,
+  "fetched": "2026-12-31",
+  "sha256": "25e171170333f56c82ed887223f76c965bba8f9ae4f9f12fd1459eca4b4b77cf",
+  "text_sha256": "82f5cbeebc78e1bc9ecee869efab002603b333a3e4c3efce9a5bbc794573a2cc",
+  "bytes": 100173,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "f483423e281516c22676503f1e98439dcb35784070573c6e5f6f00758b0ca13b",
       "text_sha256": "63ddd0b1c73032af80b7e99679773822f2713404eb305c4b9e3dee663f5d8430"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": "25e171170333f56c82ed887223f76c965bba8f9ae4f9f12fd1459eca4b4b77cf",
+      "text_sha256": "82f5cbeebc78e1bc9ecee869efab002603b333a3e4c3efce9a5bbc794573a2cc"
     }
   ]
 }

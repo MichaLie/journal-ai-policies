@@ -4,11 +4,11 @@
   "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
   "final_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "4c86f00e61edc60ebc944bb8167103c6592707cc139a022329f1c56814b9320c",
-  "text_sha256": "089404563935f8e1d25fe5d5a23defa0d68e77d309bc6cd2f60b774d74e0a632",
-  "bytes": 388495,
-  "adjudicated_sha256": "8977f5de13470c625364eca1e5089b9014fa3ea50dfca04e67b1a7746c959e8c",
+  "fetched": "2026-12-31",
+  "sha256": "91a4b5cbf197c22c4d8065e2befdf15e0b6a1831b77b219eef285fb5f12e3982",
+  "text_sha256": "ee241f62744a75c3624af5e8195ad878aa35ead64911dc438d6d5a373bb39f6b",
+  "bytes": 382080,
+  "adjudicated_sha256": "089404563935f8e1d25fe5d5a23defa0d68e77d309bc6cd2f60b774d74e0a632",
   "history": [
     {
       "fetched": "2026-08-21",
@@ -34,6 +34,11 @@
       "fetched": "2026-11-01",
       "sha256": "0de28405078ee73c6382825f8ae6f96455f45de203a58607a47983f5becd0553",
       "text_sha256": "089404563935f8e1d25fe5d5a23defa0d68e77d309bc6cd2f60b774d74e0a632"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": "91a4b5cbf197c22c4d8065e2befdf15e0b6a1831b77b219eef285fb5f12e3982",
+      "text_sha256": "ee241f62744a75c3624af5e8195ad878aa35ead64911dc438d6d5a373bb39f6b"
     }
   ]
 }

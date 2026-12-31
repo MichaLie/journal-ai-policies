@@ -7,11 +7,9 @@ policy_owner: icmje
 delegates_to_journal: false
 policy_architecture: prose
 homepage: https://www.icmje.org
-notes: 'ICMJE''s recommendations have separate pages on AI use by authors, reviewers and editors (Section
-  V, Use of Artificial Intelligence in Publishing). Section II.A.4 says: "Authors should not list AI and
-  AI-assisted technologies as an author or co-author, nor cite AI as an author." Section IV.A on references
-  says: "Referencing AI-generated material as the primary source is not acceptable." The pages give no
-  revision date.'
+notes: The January 2026 edition added Section V on AI use by authors, reviewers and editors. Section II.C
+  also addresses reviewer permission and confidentiality. Read these provisions together. AI cannot be
+  credited as an author or cited as a primary source.
 sources:
 - id: ai-authors
   url: https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html
@@ -22,9 +20,10 @@ sources:
   fetch_method: http
   date_source: hash
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: db5e7c0b0adbb65d1737e539241120952141372097369a3eb18e1c13e9b87be8
+  last_verified: '2026-12-31'
+  content_sha256: 91795654f82d0b12eb2fd60f3fe84cb3330c6a470fccad018d810f5e5febceac
   adjudicated_sha256: 84a8d89ddc8dd78af90bb6b06f9bcef247dc7a58198bbf5a082209e46835ff3f
+  label: V.A · Authors
 - id: ai-editors
   url: https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-editors.html
   role: policy
@@ -34,9 +33,10 @@ sources:
   fetch_method: http
   date_source: hash
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: 080667ee18b9682f0e2cd1bc35285e359aba07753143e7aaa9d132c74b6e58ba
+  last_verified: '2026-12-31'
+  content_sha256: b0225174cc4b606307e1f6e27afbbba47490294b7eede3ea77a0ffacdc2fbbcc
   adjudicated_sha256: 9156241b91cd5c3a9b464387e97de0a37af7ec8ed4c1ca790a8c4d321df1ec58
+  label: V.C · Editors
 - id: preparing-submission
   url: https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html
   role: policy
@@ -46,8 +46,8 @@ sources:
   fetch_method: http
   date_source: hash
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: 9140ff677a5f2c5d1534130082c61fa6fbc8df64d6272607288dab1138f5d0be
+  last_verified: '2026-12-31'
+  content_sha256: f50b253c77b4d6b41009d92d8e07c63b6412162da4395419ac3b66e294bb4c28
   adjudicated_sha256: b4269a64e5ab152eb2c8a494c285763768fb89c90ca0c37e7dfbd8c6d9aa53bd
 - id: authors-contributors
   url: https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
@@ -58,8 +58,8 @@ sources:
   fetch_method: http
   date_source: hash
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: 6c658c79c4ef210b0b82444867bc84ba24dc507ffaf5c4503a2b889e46619ea3
+  last_verified: '2026-12-31'
+  content_sha256: 55855ad3d6ed039136d3276edb59de73a423c9a777bc8f234534d8b6706286d9
   adjudicated_sha256: 06293d267f4ad9fb3088ff23686cd19f2cdf5e8d3f035196ac2539b6a2ab17e2
 - id: ai-reviewers
   url: https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-reviewers.html
@@ -70,20 +70,46 @@ sources:
   fetch_method: http
   date_source: hash
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: c2caf1ad75f87abb89449002e5a82d6d86a7849d8214fa1c5515da3d79ae41e8
+  last_verified: '2026-12-31'
+  content_sha256: 88401a6af71ee210b51c9d087252396bf80ea35c061bbc25bdf52a6e6c05f7e0
+  label: V.B · Reviewers
+- id: responsibilities
+  url: https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html
+  role: guidance
+  audience: reviewers
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Section II.C on responsibilities during submission and peer review. Read alongside V.B and V.C.
+  label: II.C · Responsibilities in peer review
+- id: edition-update
+  url: https://www.icmje.org/news-and-editorials/updated_recommendations_jan2026.html
+  role: announcement
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: stated
+  stated_date: 2026-01
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: The body of this update identifies January 2026 as the edition that added Section V. The browser
+    title displays an earlier year.
+  label: January 2026 announcement
 policies:
 - axis: language_refinement
-  permission: permitted
+  permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - cover_letter
-  rationale: unstated
-  conditions: Spell-checking and grammar correction are generally viewed as acceptable. Journals should
-    require authors to disclose AI use at submission. Authors describe the use in the cover letter and,
-    if applicable, in the appropriate section of the submitted work. In all use cases, authors check the
-    accuracy and validity of their content before submission. AI writing assistance is reported in the acknowledgment
-    section; the guidance does not say whether spell-checking or grammar correction counts as writing assistance.
+  - acknowledgements
+  rationale: accountability
+  conditions: Spelling and grammar checks are generally acceptable with disclosure. Explain use in the
+    cover letter and report writing assistance in Acknowledgments. Authors must check changes and remain
+    responsible for the manuscript.
   evidence:
   - source: ai-editors
     quote: For example, using AI to spell-check and correct grammar is generally viewed as acceptable
@@ -116,10 +142,9 @@ policies:
   - cover_letter
   - acknowledgements
   rationale: accountability
-  conditions: Describe the use in the cover letter and in the submitted work. Writing assistance is described
-    in the acknowledgment section. Content generation is considered in the context of the work, and authors
-    review and edit the output. Humans are responsible for any submitted material that used AI-assisted
-    technologies.
+  conditions: Explain use in the cover letter and report writing assistance in Acknowledgments. Human
+    authors must review and edit output, ensure correct attribution and citations, check for plagiarism
+    and remain responsible for the work.
   evidence:
   - source: ai-authors
     quote: Authors who use such technology should describe, in both the cover letter and the submitted
@@ -140,15 +165,21 @@ policies:
     quote: Therefore, humans are responsible for any submitted material that included the use of AI-assisted
       technologies.
     quote_provenance: raw_bytes
+  - source: ai-authors
+    quote: Authors should be able to assert that there is no plagiarism in their paper, including in text
+      and images produced by the AI. Humans must ensure there is appropriate attribution of all quoted
+      material, including full citations.
+    quote_provenance: raw_bytes
 - axis: illustrative_images
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - cover_letter
   - methods
-  rationale: unstated
-  conditions: AI used for figure generation is described in the methods and in the cover letter. Authors
-    should be able to assert that images produced by AI contain no plagiarism.
+  rationale: accountability
+  conditions: Report AI figure generation in both the cover letter and Methods when applicable. Disclosure
+    alone does not authorise every use. Human authors must check accuracy, attribution and absence of
+    plagiarism.
   evidence:
   - source: authors-contributors
     quote: If AI was used for data collection, analysis, or figure generation, authors should describe
@@ -162,14 +193,24 @@ policies:
     quote: Authors who use such technology should describe, in both the cover letter and the submitted
       work in the appropriate section if applicable, how they used it
     quote_provenance: raw_bytes
+  - source: ai-authors
+    quote: Authors should carefully review and edit the AI-generated content as the output can be incorrect,
+      incomplete, or biased.
+    quote_provenance: raw_bytes
+  - source: authors-contributors
+    quote: Therefore, humans are responsible for any submitted material that included the use of AI-assisted
+      technologies.
+    quote_provenance: raw_bytes
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - cover_letter
   - methods
-  rationale: unstated
-  conditions: AI used for figure generation is described in the methods and in the cover letter.
+  rationale: accountability
+  conditions: Report AI figure generation in both the cover letter and Methods when applicable. Disclosure
+    alone does not authorise every use. Human authors must check accuracy, attribution and absence of
+    plagiarism.
   evidence:
   - source: authors-contributors
     quote: If AI was used for data collection, analysis, or figure generation, authors should describe
@@ -178,6 +219,14 @@ policies:
   - source: ai-authors
     quote: Authors who use such technology should describe, in both the cover letter and the submitted
       work in the appropriate section if applicable, how they used it
+    quote_provenance: raw_bytes
+  - source: ai-authors
+    quote: Authors should carefully review and edit the AI-generated content as the output can be incorrect,
+      incomplete, or biased.
+    quote_provenance: raw_bytes
+  - source: authors-contributors
+    quote: Therefore, humans are responsible for any submitted material that included the use of AI-assisted
+      technologies.
     quote_provenance: raw_bytes
 - axis: research_process_ai
   permission: permitted_with_conditions
@@ -233,7 +282,8 @@ policies:
     with authors' permission. Journals that use AI for copy-editing and other production purposes disclose
     this in their information to authors. Editors are responsible for the accuracy and validity of ancillary
     content the journal produces with AI, such as podcasts, educational questions and patient summaries.
-    The recommendations describe no particular AI systems or tools used by journals.
+    The recommendations describe no particular AI systems or tools used by journals. The journal-level
+    production disclosure does not entail a separate author notice for each screening or editorial task.
   evidence:
   - source: ai-editors
     quote: Editors and reviewers should not upload submitted manuscripts into AI systems where confidentiality
@@ -260,11 +310,9 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: A consequence and contact with the author are stated. Nondisclosure of AI use may require
-    corrective action and may be construed as misconduct in some circumstances, with a reference to Sections
-    III.A and III.B. Editors should query authors about whether and how AI was used, and should be vigilant
-    that authors may not disclose AI use when queried. No threshold for review and no route of appeal are
-    stated. Sections III.A and III.B were not reviewed here.
+  conditions: Editors should ask authors whether and how they used AI. Non-disclosure may require corrective
+    action or, in some circumstances, count as misconduct. Sections III.A and III.B provide general procedures
+    for corrections and misconduct. The AI provisions specify no threshold or guaranteed appeal.
   evidence:
   - source: ai-authors
     quote: "Nondisclosure of AI use may require corrective action and may be construed as misconduct in\
@@ -283,12 +331,11 @@ policies:
   disclosure_location:
   - unspecified
   rationale: confidentiality
-  conditions: Journals should have a policy for AI use in the review process and make editors, reviewers
-    and authors aware of it. Reviewers follow the journal's AI policy or ask the journal's permission
-    first. Keeping the manuscript confidential may prohibit uploading it to AI tools where confidentiality
-    cannot be assured, unless the journal explicitly permits such use. The editors' page says editors
-    and reviewers should not upload submitted manuscripts into such AI systems without the authors' explicit
-    permission. Disclose use to the journal and check the output.
+  conditions: Section II.C requires prior journal permission. V.B says to follow the journal’s policy
+    or ask first. It names explicit journal permission for uploads when confidentiality cannot be assured.
+    V.C requires explicit author permission in that situation. To satisfy all three, seek journal permission
+    before use and withhold the manuscript if confidentiality is uncertain. Journal approval cannot substitute
+    for author consent. Disclose use to the journal and check the output.
   evidence:
   - source: ai-editors
     quote: Journals should have a policy for the use of AI in the review process and should make all editors,
@@ -310,18 +357,29 @@ policies:
       cannot be assured without authors’ explicit permission.
     quote_provenance: raw_bytes
   - source: ai-reviewers
-    quote: Reviewers who use AI in their review should disclose its use to the journal and ensure the content
-      is appropriate and valid
+    quote: Reviewers who use AI in their review should disclose its use to the journal and ensure the
+      content is appropriate and valid
     quote_provenance: raw_bytes
+  - source: responsibilities
+    quote: Reviewers must maintain the confidentiality of the manuscript as outlined above, which may
+      prohibit the uploading of the manuscript to software or other AI technologies where confidentiality
+      cannot be assured (see also Section V).
+    quote_provenance: browser_dom
+  - source: responsibilities
+    quote: Reviewers must request permission from the journal prior to using AI technology to facilitate
+      their review.
+    quote_provenance: browser_dom
+  permission_label: Prior permission · Check consent
+  location_note: Disclose to the journal. No specific location stated
 coherence:
 - axis: reviewer_use
   sources:
+  - responsibilities
   - ai-reviewers
   - ai-editors
-  summary: 'The reviewer page lets the journal authorise uploading a manuscript to AI where confidentiality
-    cannot be assured ("unless such use of AI is explicitly permitted by journals"). The editor page says
-    the same upload "is prohibited except with authors’ permission". The two pages name different parties
-    who can authorise it.'
+  summary: II.C calls for prior journal permission. V.B directs reviewers to follow journal policy or
+    ask first and mentions explicit journal permission for uploads. V.C names authors’ explicit permission
+    when confidentiality cannot be assured. The sections differ on whose permission is sufficient.
 metadata_inconsistency:
 - summary: 'The three Section V pages carry the HTML title tag of Section IV.A: ''ICMJE | Recommendations
     | Preparing a Manuscript for Submission to a Medical Journal''.'

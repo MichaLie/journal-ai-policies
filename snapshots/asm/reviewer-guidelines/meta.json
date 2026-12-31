@@ -1,0 +1,19 @@
+{
+  "entity": "asm",
+  "source": "reviewer-guidelines",
+  "url": "https://journals.asm.org/reviewer-guidelines",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "cb6a17ca154eb3d112e3f0dd8bc6c22de7b44f2e746a5023f4ab2bddaa4c3695",
+  "bytes": 584,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "cb6a17ca154eb3d112e3f0dd8bc6c22de7b44f2e746a5023f4ab2bddaa4c3695"
+    }
+  ]
+}

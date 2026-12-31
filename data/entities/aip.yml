@@ -22,10 +22,23 @@ sources:
   authoritative: true
   fetch_method: browser
   date_source: none
-  last_verified: '2026-12-02'
+  last_verified: '2026-12-31'
   content_sha256: null
   note: Copied from the live page in a browser on 20 November 2026 (full main content of the AI Policy page).
     It is a browser copy and was not downloaded directly.
+- id: ai-licensing
+  url: https://publishing.aip.org/resources/commercial-partners/ai-licensing/
+  role: information
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: AIP Publishing invites enquiries about new and extended AI licences. This page does not settle
+    specific training rights or authors’ choices.
+  label: AI licensing
 policies:
 - axis: language_refinement
   permission: permitted_with_conditions
@@ -91,13 +104,9 @@ policies:
   disclosure: not_required
   disclosure_location: []
   rationale: accountability
-  conditions: Using AI tools to prepare manuscripts or improve the readability of original content created
-    by the authors is permitted and does not require disclosure. The AI principles separately expect material
-    or substantive uses of AI in scholarly work to be appropriately disclosed. Authors must critically
-    analyse any content generated or edited with AI and are responsible for its integrity, accuracy and
-    originality. Using AI-generated references or citations that do not exist in real sources is a breach
-    of publication ethics. Uses that could affect findings or conclusions should be disclosed and described
-    in the Methods section.
+  conditions: Help preparing the authors’ own original work or improving readability requires no disclosure.
+    Check generated material critically. Disclose substantive use. If it could affect the findings or
+    conclusions, describe it in detail in Methods. The exemption does not cover handing over authorship.
   evidence:
   - source: ai-policy
     quote: The use of AI tools to prepare manuscripts or improve the readability of original content created
@@ -144,10 +153,10 @@ policies:
   disclosure: not_addressed
   disclosure_location: []
   rationale: confidentiality
-  conditions: Reviewers and editors may not upload any part of a manuscript or review report into an AI
-    tool that the publisher has not provided or authorized, including local LLMs. If AIPP has reasonable
-    grounds to believe AI was used to generate or perform a review in violation of the policy, it may
-    stop inviting the reviewer and seek a replacement review.
+  conditions: Do not upload manuscripts, reports or excerpts to tools the publisher has not provided or
+    authorised, including local models. This restriction does not authorise delegating the assessment.
+    AIP Publishing may stop inviting a reviewer and seek another review if it has reasonable grounds to
+    suspect a violation.
   evidence:
   - source: ai-policy
     quote: To protect the confidentiality of the manuscript and review process, peer reviewers and editors
@@ -161,17 +170,12 @@ policies:
     quote_provenance: browser_dom
 - axis: publisher_own_use
   permission: permitted_with_conditions
-  disclosure: required
-  disclosure_location:
-  - unspecified
+  disclosure: not_addressed
+  disclosure_location: []
   rationale: confidentiality
-  conditions: Editors may not upload any part of a submitted manuscript or peer review report into an
-    AI tool that the publisher has not provided or authorized, including local LLMs. The page refers to
-    AI tools provided or authorized by the publisher but does not describe the publisher's own systems
-    or tools. AIPP states it will be transparent about how it uses AI; the page does not say how or where.
-    Its principles describe AI as a tool to inform, assist and accelerate human work without replacing
-    human judgment and accountability, and state that AIPP will maintain governance, oversight and accountability
-    for its use of AI.
+  conditions: Editors must not put manuscripts or review reports, even in part, into tools AIP Publishing
+    has not provided or authorised, including local language models. AIP commits to transparency about
+    its use. It specifies neither a required editor statement nor an individual author notification.
   evidence:
   - source: ai-policy
     quote: To protect the confidentiality of the manuscript and review process, peer reviewers and editors

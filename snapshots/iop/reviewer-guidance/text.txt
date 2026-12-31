@@ -1,0 +1,9 @@
+Reviewers may use GenAI tools only to assist with improving the written quality of their peer review reports.
+
+Translating a completed review from the reviewer’s first language into English Reviewers should disclose any use of GenAI tools for language editing and translation.
+
+Reviewers (including co-reviewers) remain fully responsible for the contents of their reviews and for ensuring their accuracy, integrity, and originality.
+
+Reviewers must not: Input any part of a manuscript under review, including text, figures, tables, supplementary files, or associated communications, to GenAI tools
+
+Use Gen AI tools to analyse, summarise, interpret, or evaluate the manuscript or its scientific content Use GenAI tools to generate references or citations Use GenAI tools to write any portion of the review report beyond language refinement

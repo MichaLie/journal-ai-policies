@@ -2,17 +2,23 @@
   "name": "NEJM",
   "url": "https://www.nejm.org/about-nejm/editorial-policies",
   "capture_method": "browser_dom",
-  "capture_scope": "Two AI sections of the rendered NEJM Editorial Policies page, 'Author Use of AI-Assisted Technologies' and 'NEJM Use of AI-Assisted Technologies', from the first heading up to the next heading ('Conflicts of Interest and Financial Disclosures'), captured from the browser DOM on 20 November 2026; whitespace normalised. The other sections of the page are not held. Not a raw HTTP response or full-page capture.",
+  "capture_scope": "Author and journal AI sections from 20 November 2026 rechecked on 31 December. Figure manipulation requirements added from the 31 December browser view. Selected excerpts only.",
   "sha256": null,
-  "text_sha256": "ac1d7c845bbd2e466e3a5395c6183dfe2c6207966e211c9b7b7341ca95529a67",
+  "text_sha256": "67607a0fda64ea719ebb64c9f5b54763e35a4366b1fc45b3d6bc886c215477c5",
   "entity": "nejm",
   "source": "editorial-policies",
-  "fetched": "2026-11-20",
+  "fetched": "2026-12-31",
   "history": [
     {
       "fetched": "2026-11-20",
       "text_sha256": "ac1d7c845bbd2e466e3a5395c6183dfe2c6207966e211c9b7b7341ca95529a67",
       "capture_method": "browser_dom"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "67607a0fda64ea719ebb64c9f5b54763e35a4366b1fc45b3d6bc886c215477c5"
     }
-  ]
+  ],
+  "bytes": 2408
 }

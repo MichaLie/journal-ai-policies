@@ -22,7 +22,7 @@ from common import SNAPSHOTS, load_entities, today
 
 def main() -> int:
     review, unchanged, new, never, orphans, moved = [], 0, 0, [], [], []
-    retrieval, manual = [], []
+    retrieval, manual, unsigned = [], [], []
     stamp = today().isoformat()
     known = set()
 
@@ -60,6 +60,14 @@ def main() -> int:
             adjudicated = s.get("adjudicated_sha256")
             if not adjudicated:
                 new += 1
+                history = m.get("history") or []
+                first = history[0] if history else m
+                unsigned.append({
+                    "source": key, "url": s.get("live_url") or s.get("url"),
+                    "first_surviving_capture": first.get("fetched"), "fetched": m.get("fetched"),
+                    "differs_from_first": bool(first.get("text_sha256") and m.get("text_sha256")
+                                               and first["text_sha256"] != m["text_sha256"]),
+                })
                 continue
             if m.get("text_sha256") == adjudicated:
                 unchanged += 1
@@ -85,7 +93,7 @@ def main() -> int:
 
     out = {"generated": stamp, "review_queue": review, "unchanged": unchanged,
            "never_fetched": never, "awaiting_first_signoff": new,
-           "url_changed": moved, "orphan_snapshots": orphans,
+           "unsigned_sources": unsigned, "url_changed": moved, "orphan_snapshots": orphans,
            "retrieval_failures": retrieval, "live_review_due": manual}
     SNAPSHOTS.mkdir(parents=True, exist_ok=True)
     (SNAPSHOTS / "review-queue.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
@@ -97,6 +105,10 @@ def main() -> int:
         print(f"    {r['url']}")
         print(f"    signed off {r['signed_off']} -> now {r['now']}  (fetched {r['fetched']})")
         print(f"    re-check: {', '.join(r['axes_to_recheck']) or 'no axis cites this source'}")
+    for item in unsigned:
+        if item["differs_from_first"]:
+            print(f"  UNSIGNED CHANGE {item['source']} since earliest retained capture "
+                  f"{item['first_surviving_capture']} (not a signed baseline)\n    {item['url']}")
     for key, was, now in moved:
         print(f"\n  URL CHANGED {key}\n    was {was}\n    now {now}\n"
               f"    Re-fetch, then re-read the quotes: the hash chain has been reset.")

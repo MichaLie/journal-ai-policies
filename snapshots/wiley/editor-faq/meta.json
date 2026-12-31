@@ -1,0 +1,19 @@
+{
+  "entity": "wiley",
+  "source": "editor-faq",
+  "url": "https://www.wiley.com/publishing/article/editors-and-reviewers/resources/editor-faqs-for-ai-researcher-guidelines",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "d23e1c6cdb7de994154193fa4c2a15ad289ae2850c3eab435256b31564880c93",
+  "bytes": 1677,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "d23e1c6cdb7de994154193fa4c2a15ad289ae2850c3eab435256b31564880c93"
+    }
+  ]
+}

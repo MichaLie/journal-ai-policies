@@ -1,0 +1,19 @@
+{
+  "entity": "jacc",
+  "source": "writing-guidance",
+  "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.08.032",
+  "capture_method": "browser_dom",
+  "capture_scope": "Selected passages from the rendered page in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "768cdb646faeac2b2210b3b2634f9fa6610be66ca28f056f50bb546d76fb348f",
+  "bytes": 123,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "768cdb646faeac2b2210b3b2634f9fa6610be66ca28f056f50bb546d76fb348f"
+    }
+  ]
+}

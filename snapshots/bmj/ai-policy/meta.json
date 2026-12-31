@@ -4,10 +4,10 @@
   "url": "https://www.bmj.com/content/ai-use",
   "final_url": "https://www.bmj.com/content/ai-use",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "8dc3a49f1fe7dcb2a11e5c6be368319cfecfbb4c4e9804bca5080f4004463405",
+  "fetched": "2026-12-31",
+  "sha256": "a90d738af4480933cf041d853d03f4a44ec96ae82bfcfc984b754d2df8f89267",
   "text_sha256": "cf13ecd881ea3df0759c12c43a905387812f50ba3f64d7827fac12bf10747931",
-  "bytes": 53229,
+  "bytes": 53023,
   "adjudicated_sha256": null,
   "history": [
     {

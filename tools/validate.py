@@ -98,6 +98,9 @@ def main() -> int:
         owner = rec.get("policy_owner")
         if owner and owner != rec.get("id") and owner not in ids:
             warnings.append(f"{f}: policy_owner '{owner}' is not a recorded entity id")
+        for related in rec.get("related", []):
+            if related == rec.get("id") or related not in ids:
+                errors.append(f"{f}: invalid related record '{related}'")
 
         # Provenance must say how the words were actually obtained. A browser
         # source has no raw HTTP bytes to quote from; an http or archive source
@@ -154,10 +157,12 @@ def main() -> int:
 
             if p["permission"] == "not_addressed" and p["disclosure"] not in ("not_addressed",):
                 warnings.append(f"{f}: axis '{p['axis']}' is silent on permission but "
-                                f"'{p['disclosure']}' on disclosure — renders as a contradiction")
+                                f"'{p['disclosure']}' on disclosure — check the scope of the exemption or duty")
             if p["disclosure"] in ("not_required", "not_addressed") and p.get("disclosure_location"):
                 warnings.append(f"{f}: axis '{p['axis']}' lists a disclosure location "
                                 f"while disclosure is '{p['disclosure']}'")
+            if p.get("location_note") and not p.get("disclosure_location"):
+                errors.append(f"{f}: axis '{p['axis']}' has a location note without a location")
             if p["permission"] != "not_addressed" and not p.get("evidence"):
                 warnings.append(f"{f}: axis '{p['axis']}' asserts '{p['permission']}' with no evidence")
 

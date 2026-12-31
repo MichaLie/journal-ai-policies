@@ -1,0 +1,1 @@
+GenAI is not relied upon for decision-making in NHMRC. Use of GenAI is limited to support functions (such as drafting, editing, summarising, structuring and supporting research analyses) and does not replace human authorship, decision-making or accountability.

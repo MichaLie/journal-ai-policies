@@ -1,0 +1,19 @@
+{
+  "entity": "jmir",
+  "source": "toc-images",
+  "url": "https://support.jmir.org/hc/en-us/articles/115001352988-Where-to-find-and-how-to-generate-a-TOC-image",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "caa7750df38321c7b21dd74306e16d3366b36bd6c50f871cc68a21ad4270431b",
+  "bytes": 284,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "caa7750df38321c7b21dd74306e16d3366b36bd6c50f871cc68a21ad4270431b"
+    }
+  ]
+}

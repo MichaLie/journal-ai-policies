@@ -1,0 +1,19 @@
+{
+  "entity": "science-aaas",
+  "source": "ai-usage",
+  "url": "https://www.science.org/cms/asset/90bfdd0e-1aa3-474a-8421-041efd87cb4e/sept26_science_journals_guidelines_ai_use.pdf",
+  "capture_method": "pdf_excerpt",
+  "capture_scope": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "eabcfbac1351cae1715b69c64780aae0a96834957c39cb24a07a8ec0aeb789ee",
+  "bytes": 2410,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "eabcfbac1351cae1715b69c64780aae0a96834957c39cb24a07a8ec0aeb789ee"
+    }
+  ]
+}

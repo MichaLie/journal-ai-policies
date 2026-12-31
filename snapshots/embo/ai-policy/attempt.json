@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-02",
+  "attempted": "2026-12-31",
   "url": "https://link.springer.com/partners/embo-press/editorial-policies",
   "method": "browser",
-  "status": "manual_review_due",
-  "detail": "https://link.springer.com/partners/embo-press/editorial-policies"
+  "status": "failed",
+  "detail": "Publisher returned Page Unavailable (503) in Chrome. Previous evidence retained."
 }

@@ -1,0 +1,19 @@
+{
+  "entity": "wiley",
+  "source": "sample-cta",
+  "url": "https://authors.wiley.com/asset/Copyright-Transfer-Agreement-Sample.pdf",
+  "capture_method": "pdf_excerpt",
+  "capture_scope": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "5c25fa784090b0762e6787af55694ec3b19aa07074d4f473193e661b8ce88d24",
+  "bytes": 543,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "5c25fa784090b0762e6787af55694ec3b19aa07074d4f473193e661b8ce88d24"
+    }
+  ]
+}

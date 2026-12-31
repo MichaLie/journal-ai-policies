@@ -1,0 +1,3 @@
+As with other computational methodologies, use of these tools should be detailed in manuscripts, and the output must not plagiarize other work or breach copyright.
+
+AI tools and large language models (LLMs) do not meet this requirement and should not be listed as authors on articles.

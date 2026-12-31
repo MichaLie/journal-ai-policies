@@ -7,106 +7,229 @@ policy_owner: embo
 delegates_to_journal: false
 policy_architecture: rule_with_exemptions
 homepage: null
-notes: EMBO Press sets its own AI rules for authors, published on its Springer Nature Link partner page.
-  AI use should be mainly limited to improving the style, accessibility or quality of human-generated
-  text and images, and any use must be disclosed in the published article, naming the parts affected and
-  the tools. AI may be used to collect and analyse data if this is documented in the Methods section.
+notes: EMBO Press sets its own publication rules. The EMBO website was checked on 31 December 2026. The
+  earlier Springer-hosted page was last checked on 2 December. Authors must disclose which parts used
+  AI, name the tools and verify provenance and accuracy. AI cannot be an author. EMBO’s grant and award
+  rules are separate.
 sources:
 - id: ai-policy
   url: https://link.springer.com/partners/embo-press/editorial-policies
   role: policy
   audience: all
   status: current
-  authoritative: true
+  authoritative: false
   fetch_method: browser
   date_source: none
   last_verified: '2026-12-02'
   content_sha256: null
-  note: Copied from the live page in a browser on 11 November 2026 (selected AI policy passages only); this
-    is a browser copy and not a direct download of the full page.
+  note: Copied from the live page in a browser on 11 November 2026 (selected AI policy passages only);
+    this is a browser copy and not a direct download of the full page.
+  label: Springer-hosted EMBO Press policy
+- id: press-guidance
+  url: https://www.embo.org/about-embo/embo-policies/
+  role: policy
+  audience: authors
+  status: current
+  authoritative: true
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: EMBO’s own policies, subsection on text, figures and authorship at EMBO Press. This is separate
+    from its funding guidance and the earlier Springer-hosted page.
+  label: EMBO Press policy on text, figures and authorship
 policies:
 - axis: language_refinement
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
-  rationale: unstated
-  conditions: Use of AI should be primarily restricted to improving the style, accessibility or quality
-    of human-generated text and images. Authors disclose the use in the published article, naming the
-    affected parts and the tools.
+  - main_manuscript
+  rationale: accountability
+  conditions: Use AI primarily to improve style, accessibility or quality of human-created text. Verify
+    content and provenance. Name the tools and affected parts in the published article. Authors retain
+    full responsibility.
   evidence:
-  - source: ai-policy
-    quote: Use of AI programs should be primarily restricted to improve the style, accessibility or quality
-      of human generated text and images, including schemata and data figures.
-    quote_provenance: browser_dom
-  - source: ai-policy
+  - source: press-guidance
+    quote: Use of AI programmes should be primarily restricted to improve the style, accessibility or
+      quality of human generated text and images, including schemata and data figures.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Any part of an article assembled with the use of an AI-based programme must be thoroughly checked
+      and verified by the authors, including deriving an understanding of the provenance of new information
+      and ideas.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: The authors bear full responsibility for all text and images published in a paper, including
+      factual accuracy, completeness, as well as accurate, comprehensive literature citation (including
+      preprints and datasets, where appropriate).
+    quote_provenance: raw_bytes
+  - source: press-guidance
     quote: Authors must disclose their use in the published article, including details on which parts
-      of the article were assembled with the assistance of AI programs and details on the tools employed.
-    quote_provenance: browser_dom
+      of the article were assembled with the assistance of AI programmes and details on the tools employed.
+    quote_provenance: raw_bytes
 - axis: writing_drafting
   permission: discouraged
   disclosure: required
   disclosure_location:
-  - unspecified
-  rationale: unstated
-  conditions: AI use should be primarily restricted to improving human-generated text. Any use is disclosed
-    in the published article, naming the affected parts and the tools.
+  - main_manuscript
+  rationale: accountability
+  conditions: EMBO Press favours improving human-created work and discourages going beyond that role.
+    Verify content and provenance. Name the tools and affected parts in the published article. Authors
+    retain full responsibility.
   evidence:
-  - source: ai-policy
-    quote: Use of AI programs should be primarily restricted to improve the style, accessibility or quality
-      of human generated text and images, including schemata and data figures.
-    quote_provenance: browser_dom
-  - source: ai-policy
+  - source: press-guidance
+    quote: Use of AI programmes should be primarily restricted to improve the style, accessibility or
+      quality of human generated text and images, including schemata and data figures.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Any part of an article assembled with the use of an AI-based programme must be thoroughly checked
+      and verified by the authors, including deriving an understanding of the provenance of new information
+      and ideas.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: The authors bear full responsibility for all text and images published in a paper, including
+      factual accuracy, completeness, as well as accurate, comprehensive literature citation (including
+      preprints and datasets, where appropriate).
+    quote_provenance: raw_bytes
+  - source: press-guidance
     quote: Authors must disclose their use in the published article, including details on which parts
-      of the article were assembled with the assistance of AI programs and details on the tools employed.
-    quote_provenance: browser_dom
+      of the article were assembled with the assistance of AI programmes and details on the tools employed.
+    quote_provenance: raw_bytes
 - axis: illustrative_images
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
-  rationale: unstated
-  conditions: AI use on images, including schemata, should be primarily restricted to improving
-    human-generated images. AI may be used for illustrative purposes if declared, with attribution
-    where appropriate.
+  - main_manuscript
+  rationale: accountability
+  conditions: AI may help with illustrations when declared and attributed where appropriate. Data figures
+    and schematics must be original or cite the illustrative source. Verify content and provenance. Name
+    the tools and affected parts in the published article. Authors retain full responsibility.
   evidence:
-  - source: ai-policy
-    quote: Use of AI programs should be primarily restricted to improve the style, accessibility or quality
-      of human generated text and images, including schemata and data figures.
-    quote_provenance: browser_dom
-  - source: ai-policy
-    quote: AI programs may be used to display data or for illustrative purposes, as long as that is declared
+  - source: press-guidance
+    quote: Use of AI programmes should be primarily restricted to improve the style, accessibility or
+      quality of human generated text and images, including schemata and data figures.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Any part of an article assembled with the use of an AI-based programme must be thoroughly checked
+      and verified by the authors, including deriving an understanding of the provenance of new information
+      and ideas.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: The authors bear full responsibility for all text and images published in a paper, including
+      factual accuracy, completeness, as well as accurate, comprehensive literature citation (including
+      preprints and datasets, where appropriate).
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Authors must disclose their use in the published article, including details on which parts
+      of the article were assembled with the assistance of AI programmes and details on the tools employed.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Data figures and schemata presented in papers must be original, or, if presented for illustrative
+      purposes, accurately cite the source.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: AI programmes may be used to display data or for illustrative purposes, if that is declared
       and attribution is provided, where appropriate.
-    quote_provenance: browser_dom
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: AI must not be used to synthesize or edit experimental data in a manner that misrepresents
+      the findings.
+    quote_provenance: raw_bytes
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
-  - unspecified
-  rationale: unstated
-  conditions: AI use on data figures should be primarily restricted to improving human-generated
-    figures. AI may be used to display data if declared, with attribution where appropriate.
+  - main_manuscript
+  rationale: accountability
+  conditions: AI may help display data if declared and attributed where appropriate. Use original data
+    figures or cite the illustrative source. Never alter experimental results in a misleading way. Verify
+    content and provenance. Name the tools and affected parts in the published article. Authors retain
+    full responsibility.
   evidence:
-  - source: ai-policy
-    quote: Use of AI programs should be primarily restricted to improve the style, accessibility or quality
-      of human generated text and images, including schemata and data figures.
-    quote_provenance: browser_dom
-  - source: ai-policy
-    quote: AI programs may be used to display data or for illustrative purposes, as long as that is declared
+  - source: press-guidance
+    quote: Use of AI programmes should be primarily restricted to improve the style, accessibility or
+      quality of human generated text and images, including schemata and data figures.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Any part of an article assembled with the use of an AI-based programme must be thoroughly checked
+      and verified by the authors, including deriving an understanding of the provenance of new information
+      and ideas.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: The authors bear full responsibility for all text and images published in a paper, including
+      factual accuracy, completeness, as well as accurate, comprehensive literature citation (including
+      preprints and datasets, where appropriate).
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Authors must disclose their use in the published article, including details on which parts
+      of the article were assembled with the assistance of AI programmes and details on the tools employed.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Data figures and schemata presented in papers must be original, or, if presented for illustrative
+      purposes, accurately cite the source.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: AI programmes may be used to display data or for illustrative purposes, if that is declared
       and attribution is provided, where appropriate.
-    quote_provenance: browser_dom
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: AI must not be used to synthesize or edit experimental data in a manner that misrepresents
+      the findings.
+    quote_provenance: raw_bytes
 - axis: research_process_ai
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - methods
-  rationale: unstated
-  conditions: For data from original experimentation or meta-analysis of the literature, AI may be used
-    in data collection and analysis if this is documented in the Methods section.
+  - main_manuscript
+  - figure_caption
+  rationale: accountability
+  conditions: For original experiments or literature meta-analysis, document AI-assisted data collection
+    and analysis in Methods. Label AI-generated synthetic data in the main text and figure and describe
+    them in Methods. Never generate or alter experimental data to misrepresent findings. Identify affected
+    parts and tools and verify the work.
   evidence:
-  - source: ai-policy
-    quote: For data based on original experimentation or meta-analysis of the literature, AI programs
+  - source: press-guidance
+    quote: For data based on original experimentation or meta-analysis of the literature, AI programmes
       can be used in the collection and analysis of data if this is documented in the Methods section
       of the paper.
-    quote_provenance: browser_dom
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: If AI is used to generate synthetic data, this must be clearly labelled in the main text and
+      figure, and it must also be documented in the Methods section.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: AI must not be used to synthesize or edit experimental data in a manner that misrepresents
+      the findings.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Any part of an article assembled with the use of an AI-based programme must be thoroughly checked
+      and verified by the authors, including deriving an understanding of the provenance of new information
+      and ideas.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: The authors bear full responsibility for all text and images published in a paper, including
+      factual accuracy, completeness, as well as accurate, comprehensive literature citation (including
+      preprints and datasets, where appropriate).
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: Authors must disclose their use in the published article, including details on which parts
+      of the article were assembled with the assistance of AI programmes and details on the tools employed.
+    quote_provenance: raw_bytes
+- axis: passing_off
+  permission: prohibited
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: unstated
+  conditions: Never use AI to synthesise or edit experimental data in a way that misrepresents findings.
+    For legitimate synthetic data, label the main text and figure and document use in Methods.
+  evidence:
+  - source: press-guidance
+    quote: AI must not be used to synthesize or edit experimental data in a manner that misrepresents
+      the findings.
+    quote_provenance: raw_bytes
+  - source: press-guidance
+    quote: If AI is used to generate synthetic data, this must be clearly labelled in the main text and
+      figure, and it must also be documented in the Methods section.
+    quote_provenance: raw_bytes
 coherence: []

@@ -1,10 +1,19 @@
 {
-  "name": "Sage",
-  "url": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy",
-  "final_url": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy",
-  "sha256": "756f1101abb0153481f63f17c5c88b7e552768ca4225cb61ec0b2d63396d42f6",
-  "text_sha256": "0ec7580560cc1ebfe7fbfb3b8ed97cd712083a6e5d9a86777084aa1e7a29cdde",
   "entity": "sage",
   "source": "ai-policy",
-  "fetched": "2026-11-11"
+  "url": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy",
+  "capture_method": "browser_dom",
+  "capture_scope": "Browser text captured on 31 December 2026. Policy heading, introduction and all four expanded sections, combined in page order. Navigation and footer omitted. Whitespace normalised. No raw HTTP response is claimed.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "c279ccaed1768f608719355d004b764688d875c8eb7d449b1a998f68bdc537d2",
+  "bytes": 12545,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "c279ccaed1768f608719355d004b764688d875c8eb7d449b1a998f68bdc537d2"
+    }
+  ]
 }

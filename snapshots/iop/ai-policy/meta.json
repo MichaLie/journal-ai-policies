@@ -4,16 +4,21 @@
   "url": "https://publishingsupport.iopscience.iop.org/ethical-policy-journals/",
   "final_url": "https://publishingsupport.iopscience.iop.org/ethical-policy-journals/",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "f620da6c017b7105d6ba002cc5c0852db7a00573eeed83b5faf1a1123ace9f67",
-  "text_sha256": "a9c1bbd498f8ccfa981f3c92bc536b6ba239c8adc98431fa7fd2d8d0034a09ba",
-  "bytes": 137380,
+  "fetched": "2026-12-31",
+  "sha256": "57cede9ae7df0c5ce9d97a6066714c8a80e1daa9ebfb218aa9b9188d03917f1b",
+  "text_sha256": "bcf1eaea6824192a55fb209646fc9e1bb217dffdf905dbbf884ac89ebd6d288e",
+  "bytes": 137435,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "c5db211526b86e53ca7e5399f59b457de6dd37c15ce17b7f71dd85a6ba4f0c80",
       "text_sha256": "a9c1bbd498f8ccfa981f3c92bc536b6ba239c8adc98431fa7fd2d8d0034a09ba"
+    },
+    {
+      "fetched": "2026-12-31",
+      "sha256": "57cede9ae7df0c5ce9d97a6066714c8a80e1daa9ebfb218aa9b9188d03917f1b",
+      "text_sha256": "bcf1eaea6824192a55fb209646fc9e1bb217dffdf905dbbf884ac89ebd6d288e"
     }
   ]
 }

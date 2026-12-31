@@ -4,10 +4,10 @@
   "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-reviewers.html",
   "final_url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-reviewers.html",
   "http_status": "200",
-  "fetched": "2026-12-02",
-  "sha256": "5f76c10b889d7fada40d08e41e5cbbd56ddd757299fe49498dd4aa48fdca4662",
+  "fetched": "2026-12-31",
+  "sha256": "88401a6af71ee210b51c9d087252396bf80ea35c061bbc25bdf52a6e6c05f7e0",
   "text_sha256": "372c1a56c8c6e7f6a80f8488210c7ad3b47df4924c86dc4852f6a35aa85b0e34",
-  "bytes": 20839,
+  "bytes": 20475,
   "adjudicated_sha256": null,
   "history": [
     {

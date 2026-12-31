@@ -4,17 +4,15 @@ type: publisher
 parent: null
 platform: onlinelibrary.wiley.com
 policy_owner: wiley
-delegates_to_journal: true
+delegates_to_journal: false
 policy_architecture: per_task_matrix
 homepage: https://www.wiley.com
-notes: 'Wiley''s AI guidelines cover research-process use, agentic search and disclosure; AI tools must
-  not be listed as authors. The ethics guidelines leave the decision to each journal: "The final decision
-  on whether using AI Technology is appropriate or permissible for a submitted manuscript or a published
-  article belongs to the journal’s editor or other party responsible for the publication’s editorial policy."
-  The AI guidelines add: "Check the specific requirements of your target journal, as policies vary across
-  publishers and titles". Authors must make sure an AI tool''s provider gains no rights over their content,
-  including the right to train on it, and should check the tool''s terms for clauses on ownership, data
-  reuse, training or opt-out.'
+notes: Wiley expects consistent implementation across its journals. Check the target journal’s requirements.
+  Editors decide whether a particular use is appropriate. This case-by-case discretion does not establish
+  a right to set a different AI policy. Authors must protect their rights when using external tools, including
+  rights over training. The separate publication agreement may grant model-training rights. Check the
+  actual agreement. The samples also cover reporting of AI-generated material in Methods, acknowledgements
+  or an equivalent section, with a limited editing exemption.
 sources:
 - id: ai-guidelines
   url: https://www.wiley.com/publishing/article/ai-guidelines
@@ -25,8 +23,8 @@ sources:
   fetch_method: http
   date_source: none
   stated_date: null
-  last_verified: '2026-11-20'
-  content_sha256: 99ce5280137b1f0a369b071e624ce3a8f7f05e5fe77511c4ab8c028478b3f874
+  last_verified: '2026-12-31'
+  content_sha256: de741730b770216a6f59b1293a78dbfb8bb4554b79900fe59f95fe4cc2cd4b37
   adjudicated_sha256: 4d54ac1ab8c64738ffb4d716115caa2f427dc8965b27f9ca3c4c6d27a1971c44
   note: Formerly at https://www.wiley.com/en-us/publish/article/ai-guidelines/.
 - id: ethics-guidelines
@@ -38,20 +36,117 @@ sources:
   fetch_method: http
   date_source: stated
   stated_date: 2026-07
-  last_verified: '2026-11-20'
+  last_verified: '2026-12-31'
   content_sha256: b49390a3a9e00094ffb380a7567b836a0a650e8bb79a201d799d066739cf68e0
   adjudicated_sha256: af1a2dc56c0557b5b5a56a00a8c9ed05054170fc1aaf10d863383db572852979
   note: Formerly at https://authorservices.wiley.com/ethics-guidelines/index.html.
+- id: editor-faq
+  url: https://www.wiley.com/publishing/article/editors-and-reviewers/resources/editor-faqs-for-ai-researcher-guidelines
+  role: guidance
+  audience: editors
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: stated
+  stated_date: 2026-11
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Editor FAQ, updated November 2026. Covers consistency across journals, screening, possible action
+    and editor disclosure.
+  label: Editor FAQs, November 2026
+- id: licensing
+  url: https://www.wiley.com/en-us/research-intelligence/ai-solutions/licensing
+  role: information
+  audience: all
+  status: current
+  authoritative: false
+  fetch_method: browser
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Wiley describes licensing content for model training and fine-tuning.
+  label: AI licensing
+- id: agreement-faq
+  url: https://authors.wiley.com/author-resources/Journal-Authors/licensing/licensing-info-faqs.html
+  role: guidance
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Author licensing FAQ. The applicable agreement is supplied after acceptance.
+  label: Author licensing FAQ
+- id: sample-cta
+  url: https://authors.wiley.com/asset/Copyright-Transfer-Agreement-Sample.pdf
+  role: information
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Copyright transfer sample agreement. Individual contracts can differ. No adoption date inferred.
+  label: Sample agreement, copyright transfer
+- id: sample-ela
+  url: https://authors.wiley.com/asset/Exclusive-License-Agreement-Sample.pdf
+  role: information
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: Exclusive licence sample agreement. Individual contracts can differ. No adoption date inferred.
+  label: Sample agreement, exclusive licence
+- id: sample-ccbync
+  url: https://authors.wiley.com/asset/Open-Access-Agreement-Sample-CC-BY-NC.pdf
+  role: information
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: CC BY-NC sample agreement. Individual contracts can differ. No adoption date inferred.
+  label: Sample agreement, CC BY-NC
+- id: sample-ccbyncnd
+  url: https://authors.wiley.com/asset/Open-Access-Agreement-Sample-CC-BY-NC-ND.pdf
+  role: information
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: CC BY-NC-ND sample agreement. Individual contracts can differ. No adoption date inferred.
+  label: Sample agreement, CC BY-NC-ND
+- id: sample-ccby
+  url: https://authors.wiley.com/asset/Open-Access-Agreement-Sample-CC-BY.pdf
+  role: information
+  audience: authors
+  status: current
+  authoritative: false
+  fetch_method: manual
+  date_source: none
+  last_verified: '2026-12-31'
+  content_sha256: null
+  note: CC BY sample agreement. Individual contracts can differ. No adoption date inferred.
+  label: Sample agreement, CC BY
 policies:
 - axis: language_refinement
   permission: permitted
   disclosure: not_required
   disclosure_location: []
   rationale: unstated
-  conditions: Simple grammar correction, formatting and word-choice suggestions typically need no disclosure.
-    The ethics guidelines exclude tools used solely for spelling, grammar and general editing. AI that
-    improves the readability and flow of paragraphs, assists with transitions or substantially edits the
-    text is listed as requiring disclosure, in the Acknowledgements.
+  conditions: Simple grammar, formatting and word-choice help typically needs no disclosure. Disclose
+    substantial edits to structure, flow or transitions in Acknowledgements. Check the output and make
+    sure the provider gains no rights to use the work for training.
   evidence:
   - source: ai-guidelines
     quote: Simple grammar correction, formatting, and word choice suggestions typically do not require
@@ -73,6 +168,13 @@ policies:
     quote: In your Acknowledgments when AI assists with manuscript drafting, editing, translation, or
       formatting.
     quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: This includes ensuring that the AI Technology used and the provider of that AI Technology does
+      not gain any rights over the author’s underlying content, including the right to ingest or “train”
+      their AI Technology on the content, besides the limited right to access and use the Material to
+      perform the service.
+    quote_provenance: raw_bytes
+  disclosure_label: Simple edits exempt · Substantive edits reportable
 - axis: writing_drafting
   permission: permitted_with_conditions
   disclosure: required
@@ -136,10 +238,10 @@ policies:
   disclosure_location:
   - figure_caption
   rationale: unstated
-  conditions: Authors must disclose AI use in the figure caption and verify the accuracy of the submitted
-    image. Authors must ensure generated illustrations comply with any licensing requirements. Exploring
-    illustration ideas that do not end up in the manuscript, or that are fully recreated in established
-    software, is listed as not requiring disclosure.
+  conditions: Verify illustrations and licensing. Exploring unused ideas or fully recreating them in established
+    software needs no disclosure. For published AI-generated or edited visuals, give tool and version,
+    date or year, its role and your own direction, review or editing in the caption. Do not generate or
+    alter factual or evidential images. Explain research uses separately in Methods.
   evidence:
   - source: ai-guidelines
     quote: Yes. Wiley supports the use of AI for creating research figures and illustrations.
@@ -160,15 +262,28 @@ policies:
     quote: 'Research illustration exploration: AI supports exploration of illustrations that do not end
       up in the manuscript or are fully recreated in established software'
     quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: AI Technology name and version Date/year of use The AI Technology's role in your work The author’s
+      role in directing, reviewing, or editing the AI-generated output
+    quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: AI Technologies must not be used to generate, modify, or enhance these images, as they require
+      verifiable accuracy.
+    quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: These uses must be disclosed in the methods section including the software used for transparency
+      and reproducibility.
+    quote_provenance: raw_bytes
 - axis: data_visualisation
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - figure_caption
   rationale: unstated
-  conditions: Authors must disclose AI use in the figure caption and verify the accuracy of the submitted
-    image. Exploring visualisation ideas that do not end up in the manuscript is listed as not requiring
-    disclosure.
+  conditions: Verify visualisations against the underlying data. Exploring visualisation ideas that never
+    appear in the manuscript needs no disclosure. For published AI-generated or edited visuals, give tool
+    and version, date or year, its role and your own direction, review or editing in the caption. Do not
+    generate or alter factual or evidential images. Explain research uses separately in Methods.
   evidence:
   - source: ai-guidelines
     quote: Yes. Wiley supports the use of AI for creating data visualizations.
@@ -184,6 +299,18 @@ policies:
   - source: ai-guidelines
     quote: 'Data visualization exploration: AI supports exploration of data visualization or diagram ideas
       that do not end up in the manuscript'
+    quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: AI Technology name and version Date/year of use The AI Technology's role in your work The author’s
+      role in directing, reviewing, or editing the AI-generated output
+    quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: AI Technologies must not be used to generate, modify, or enhance these images, as they require
+      verifiable accuracy.
+    quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: These uses must be disclosed in the methods section including the software used for transparency
+      and reproducibility.
     quote_provenance: raw_bytes
 - axis: code_presentation
   permission: permitted
@@ -338,11 +465,10 @@ policies:
   disclosure_location:
   - review_report
   rationale: confidentiality
-  conditions: Reviewers may use AI to organise their thoughts, improve clarity and tone, or translate
-    their review. Manuscripts must not be uploaded to AI tools in full or in part. Drafting assistance
-    must be disclosed; the ethics guidelines say to the handling editor when the review is submitted.
-    Responsibility for the content of a review report rests with the reviewer and must not be delegated
-    to AI. Editors may disregard reviewer reports that show signs of inappropriate AI use.
+  conditions: Reviewers may organise thoughts, improve clarity and tone, translate their own review and
+    ask general methods or statistics questions without manuscript details. Never upload a submission
+    or any part. Disclose drafting help in the report to the handling editor on submission. Reviewers
+    retain responsibility. Editors may disregard reports showing signs of inappropriate use.
   evidence:
   - source: ai-guidelines
     quote: Use AI to organize your thoughts and prioritize feedback Use AI to improve review clarity and
@@ -370,16 +496,21 @@ policies:
     quote: Editors have the right to disregard peer reviewer reports that show signs of inappropriate
       AI use.
     quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: Ask AI general questions about research methods or statistical approaches without referencing
+      manuscript specifics
+    quote_provenance: raw_bytes
 - axis: publisher_own_use
   permission: permitted_with_conditions
-  disclosure: not_addressed
-  disclosure_location: []
+  disclosure: required
+  disclosure_location:
+  - decision_letter
   rationale: confidentiality
-  conditions: Wiley states that its Research Exchange platform uses AI for reviewer matching and integrity
-    screening. It does not say whether authors are told which tools ran on their submission. Editors may
-    use AI to improve the clarity or quality of written feedback in a peer review report. Beyond this,
-    editors must not upload manuscripts or any part of them, including figures and tables, into AI tools,
-    because submitted manuscripts are confidential to the peer review process.
+  conditions: Editors who use AI to draft or substantially develop editorial feedback should disclose
+    it in the manuscript decision letter. Give tool and version, date or year, use and confirmation of
+    human review and approval. Keep submissions and confidential information out of third-party AI tools.
+    Editors make the final decision. Wiley separately uses Research Exchange for reviewer matching and
+    integrity screening. The letter requirement concerns editorial feedback.
   evidence:
   - source: ai-guidelines
     quote: Wiley’s Research Exchange platform uses AI to support editors with reviewer matching and integrity
@@ -401,14 +532,32 @@ policies:
     quote: 'If you are reviewing a manuscript as a peer reviewer or journal editor: Do not upload any
       portion of submitted manuscripts, as these are confidential to the peer review process'
     quote_provenance: raw_bytes
+  - source: editor-faq
+    quote: If you use AI to help draft or substantially develop your editorial feedback, you should disclose
+      that use.
+    quote_provenance: browser_dom
+  - source: editor-faq
+    quote: 'Your disclosure should identify: the AI tool and version you used; the date or year you used
+      it; how the tool supported you; that you reviewed and approved the resulting content. Include the
+      disclosure in your manuscript decision letter.'
+    quote_provenance: browser_dom
+  - source: editor-faq
+    quote: You MUST NOT Upload a manuscript under review, in full or in part, to a third-party AI tool.
+      Share confidential manuscript content with a third-party AI tool.
+    quote_provenance: browser_dom
+  permission_label: Support only
+  disclosure_label: Disclose help drafting editorial feedback
+  location_note: Manuscript decision letter
 - axis: detection_screening
   permission: permitted
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: AI tools screen for plagiarism, image manipulation and other integrity issues and flag them
-    to editors. Duplicate-text screening uses tools such as Crossref Similarity Check. The sources do
-    not mention AI-text detection or say whether authors are notified.
+  conditions: Where Research Exchange Screening is used, Wiley describes separate machine-generated text
+    indicators for the title and abstract together and for the main text. False positives are possible.
+    A flag needs other evidence. Editors must not upload manuscripts under review or reviewer reports
+    to AI detectors. Wiley also checks overlap and image integrity. The FAQ promises no individual author
+    notification or score.
   evidence:
   - source: ai-guidelines
     quote: 'Integrity screening: AI Technologies are being used to detect plagiarism, image manipulation,
@@ -422,25 +571,32 @@ policies:
     quote: Wiley routinely screens submitted manuscripts for duplicated text using tools such as Crossref
       Similarity Check
     quote_provenance: raw_bytes
+  - source: editor-faq
+    quote: 'The Machine-Generated Content Detection tool in Research Exchange generates two different
+      outputs for each manuscript: detection for the title+abstract and output for the main body of text.'
+    quote_provenance: browser_dom
+  - source: editor-faq
+    quote: These outputs will either read “Low probability of machine-generated content” or “High probability
+      of machine-generated content.”
+    quote_provenance: browser_dom
+  - source: editor-faq
+    quote: Generative AI detection tools should not be used as a primary decision-making tool given they
+      have statistically significant chances to produce false positives.
+    quote_provenance: browser_dom
+  - source: editor-faq
+    quote: You must not upload peer reviewer reports or manuscripts under review to AI detection tools.
+    quote_provenance: browser_dom
+  permission_label: Screening with human review
 - axis: due_process
   permission: permitted_with_conditions
   disclosure: not_addressed
   disclosure_location: []
   rationale: unstated
-  conditions: 'Stated AI-specific elements: a trigger (listed issues that warrant editorial review), a
-    consequence (evidence such as fabricated citations may warrant rejection; AI use that does not align
-    with a journal’s policy may lead to a request to revise the manuscript) and contact with the author.
-    The appeal route given is general and not tied to AI. AI use in manuscript development is not grounds
-    for rejection. If AI use does not align with a journal’s policy, authors may be asked to remove or
-    rewrite AI-assisted sections. A disclosure not provided at submission may be requested during peer
-    review or after publication. Editors are told to raise concerns with the author directly, whether or not AI is suspected,
-    and may consult Wiley’s Integrity Assurance and Case Resolution team. The guidelines list issues that
-    warrant editorial review, such as citations that do not adequately support claims, and evidence of
-    integrity concerns that may warrant rejection, such as fabricated citations or references. The ethics
-    guidelines say Wiley’s Integrity Assurance & Case Resolution team investigates where specific and
-    detailed evidence of questionable research practices has been provided. Appeals of editorial decisions
-    go to the relevant journal and need new evidence or information. The journal’s editor, or another
-    party responsible for the publication’s editorial policy, decides whether AI use is appropriate.'
+  conditions: A detector flag alone cannot justify a decision. Editors raise specific concerns with authors
+    and may request disclosure, revisions or integrity review. Fabricated citations or data can warrant
+    rejection. Undisclosed AI use alone does not warrant retraction. Investigate actual errors and their
+    effect. Correction may suffice if conclusions stand. Errors invalidating conclusions can warrant retraction.
+    The general appeals route creates no separate appeal against a score.
   evidence:
   - source: ai-guidelines
     quote: At Wiley, AI use in manuscript development is not grounds for rejection.
@@ -484,15 +640,33 @@ policies:
       manuscript or a published article belongs to the journal’s editor or other party responsible for
       the publication’s editorial policy.
     quote_provenance: raw_bytes
+  - source: editor-faq
+    quote: Generative AI detection tools should not be used as a primary decision-making tool given they
+      have statistically significant chances to produce false positives.
+    quote_provenance: browser_dom
+  - source: editor-faq
+    quote: COPE (Committee on Publication Ethics) retraction guidelines and Wiley policies do not consider
+      undisclosed AI use to be a sole criterion for retraction.
+    quote_provenance: browser_dom
+  - source: editor-faq
+    quote: Retractions may however be necessary if there are major errors introduced by AI which compromise
+      or invalidate the conclusions of an article.
+    quote_provenance: browser_dom
+  - source: editor-faq
+    quote: Corrections may be more suitable for errors introduced through AI use that do not affect the
+      conclusions of an article.
+    quote_provenance: browser_dom
 - axis: audit_trail
   permission: permitted_with_conditions
   disclosure: required
   disclosure_location:
   - methods
+  - figure_caption
   rationale: reproducibility
-  conditions: Authors should keep records of all AI use, including its purpose and how outputs were checked;
-    the journal may request them. Methods disclosures must give the tool name, version and date of use.
-    Prompts, settings and a code repository may be requested where AI contributed substantially.
+  conditions: Keep records of purpose and checks. For research methods, give tool, version and date in
+    Methods. For published AI-generated or edited visuals, give name, version, date or year, use and human
+    oversight in the caption. Retain supporting records such as prompts, settings, code and original images
+    for possible requests. These are separate from routine published disclosures.
   evidence:
   - source: ai-guidelines
     quote: Authors should maintain documentation of all AI Technology used, including its purpose, whether
@@ -510,5 +684,81 @@ policies:
     quote: 'If AI contributed substantially to your analysis or methodology, you may be asked to provide
       supplemental documentation to support reproducibility and transparency, such as: Prompts or parameters
       used AI settings or configurations Code repository'
+    quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: AI Technology name and version Date/year of use The AI Technology's role in your work The author’s
+      role in directing, reviewing, or editing the AI-generated output
+    quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: In your figure captions when AI generates or edits any visual content that appears in your
+      manuscript.
+    quote_provenance: raw_bytes
+  - source: ai-guidelines
+    quote: Original images may be requested upon submission
+    quote_provenance: raw_bytes
+  location_note: Methods for research. Caption for visuals. Other records on request
+- axis: content_licensing
+  permission: permitted_with_conditions
+  disclosure: not_addressed
+  disclosure_location: []
+  rationale: licensing
+  conditions: Wiley licenses content for model training. Its copyright transfer, exclusive licence, CC
+    BY-NC and CC BY-NC-ND samples grant rights for training, fine-tuning and sublicensing. The CC BY sample
+    lacks that express clause. Its absence does not establish a ban. The samples show no separate training
+    opt-out. Authority to sign for co-authors concerns the agreement as a whole. Check the contract provided
+    for your article.
+  evidence:
+  - source: licensing
+    quote: Wiley works with AI developers and technology organizations to provide licensed content for
+      foundation model training and fine-tuning.
+    quote_provenance: browser_dom
+  - source: agreement-faq
+    quote: For society-owned journals, the societies for whom we publish decide which versions of the
+      forms they require.
+    quote_provenance: raw_bytes
+  - source: agreement-faq
+    quote: Please do not use any of the agreements listed as an “Example” below because you will be presented
+      with the applicable license after your article is accepted for publication.
+    quote_provenance: raw_bytes
+  - source: agreement-faq
+    quote: For contributions where there are multiple copyright owners, one author or authorized representative
+      can sign on behalf of co-authors in the same category.
+    quote_provenance: raw_bytes
+  - source: sample-cta
+    quote: for the development, training, and/or fine-tuning of each Model, including, as part of an inference
+      and/or retrieval augmented generation process
+    quote_provenance: raw_bytes
+  - source: sample-cta
+    quote: to license, sublicense, or otherwise authorize or grant permission to others to exercise, the
+      rights set forth in (i) and (ii)
+    quote_provenance: raw_bytes
+  - source: sample-ela
+    quote: for the development, training, and/or fine-tuning of each Model, including, as part of an inference
+      and/or retrieval augmented generation process
+    quote_provenance: raw_bytes
+  - source: sample-ela
+    quote: to license, sublicense, or otherwise authorize or grant permission to others to exercise, the
+      rights set forth in (i) and (ii)
+    quote_provenance: raw_bytes
+  - source: sample-ccbync
+    quote: for the development, training, and/or fine-tuning of each Model, including, as part of an inference
+      and/or retrieval augmented generation process
+    quote_provenance: raw_bytes
+  - source: sample-ccbync
+    quote: to license, sublicense, or otherwise authorize or grant permission to others to exercise, the
+      rights set forth in (i) and (ii)
+    quote_provenance: raw_bytes
+  - source: sample-ccbyncnd
+    quote: for the development, training, and/or fine-tuning of each Model, including, as part of an inference
+      and/or retrieval augmented generation process
+    quote_provenance: raw_bytes
+  - source: sample-ccbyncnd
+    quote: to license, sublicense, or otherwise authorize or grant permission to others to exercise, the
+      rights set forth in (i) and (ii)
+    quote_provenance: raw_bytes
+  - source: sample-ccby
+    quote: The Contribution will be made Open Access under the terms of the Creative Commons Attribution
+      License (https://creativecommons.org/licenses/by/4.0) which permits use, distribution and reproduction
+      in any medium, provided that the Contribution is properly cited.
     quote_provenance: raw_bytes
 coherence: []

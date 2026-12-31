@@ -1,0 +1,19 @@
+An Artificial Intelligence (AI) or Large Language Model (LLM) programme cannot be listed as an author of an article.
+
+Use of AI programmes should be primarily restricted to improve the style, accessibility or quality of human generated text and images, including schemata and data figures.
+
+Any part of an article assembled with the use of an AI-based programme must be thoroughly checked and verified by the authors, including deriving an understanding of the provenance of new information and ideas.
+
+The authors bear full responsibility for all text and images published in a paper, including factual accuracy, completeness, as well as accurate, comprehensive literature citation (including preprints and datasets, where appropriate).
+
+Authors must disclose their use in the published article, including details on which parts of the article were assembled with the assistance of AI programmes and details on the tools employed.
+
+Data figures and schemata presented in papers must be original, or, if presented for illustrative purposes, accurately cite the source.
+
+For data based on original experimentation or meta-analysis of the literature, AI programmes can be used in the collection and analysis of data if this is documented in the Methods section of the paper.
+
+If AI is used to generate synthetic data, this must be clearly labelled in the main text and figure, and it must also be documented in the Methods section.
+
+AI must not be used to synthesize or edit experimental data in a manner that misrepresents the findings.
+
+AI programmes may be used to display data or for illustrative purposes, if that is declared and attribution is provided, where appropriate.

@@ -1,0 +1,19 @@
+{
+  "entity": "dfg",
+  "source": "proposals",
+  "url": "https://www.dfg.de/en/basics-topics/digital-topics/ai/proposals",
+  "capture_method": "html_excerpt",
+  "capture_scope": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only.",
+  "fetched": "2026-12-31",
+  "sha256": null,
+  "text_sha256": "0236a3502972f6f07129bbaa2be0fdef0586207f7760fa0f6047b01d81a70af5",
+  "bytes": 1315,
+  "adjudicated_sha256": null,
+  "history": [
+    {
+      "fetched": "2026-12-31",
+      "sha256": null,
+      "text_sha256": "0236a3502972f6f07129bbaa2be0fdef0586207f7760fa0f6047b01d81a70af5"
+    }
+  ]
+}
