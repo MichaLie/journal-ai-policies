@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "review_queue": [
+    {
+      "entity": "cambridge",
+      "entity_name": "Cambridge University Press",
+      "source": "ai-policy",
+      "url": "https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals",
+      "signed_off": "0c55f8682822",
+      "now": "ce86c4c845b7",
+      "fetched": "2027-01-01",
+      "axes_to_recheck": [
+        "research_process_ai",
+        "writing_drafting"
+      ]
+    },
     {
       "entity": "elsevier",
       "entity_name": "Elsevier",
@@ -8,7 +21,7 @@
       "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
       "signed_off": "089404563935",
       "now": "ee241f62744a",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "axes_to_recheck": [
         "audit_trail",
         "code_presentation",
@@ -33,7 +46,7 @@
       "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics-books/generative-ai-policies",
       "signed_off": "62a2906f7f73",
       "now": "670d00c97193",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "axes_to_recheck": [
         "detection_screening"
       ]
@@ -44,9 +57,97 @@
       "source": "announcement-2026-08",
       "url": "https://www.elsevier.com/connect/updated-generative-ai-policies-for-journals-supporting-responsible-use-while-protecting-trust",
       "signed_off": "49adea7c30f0",
-      "now": "dd4ef17422ce",
-      "fetched": "2026-12-31",
+      "now": "68f2710c9668",
+      "fetched": "2027-01-01",
       "axes_to_recheck": []
+    },
+    {
+      "entity": "frontiers",
+      "entity_name": "Frontiers",
+      "source": "ai-policy",
+      "url": "https://www.frontiersin.org/guidelines/policies-and-publication-ethics",
+      "signed_off": "74bbdd1b1cc1",
+      "now": "1e027d808444",
+      "fetched": "2027-01-01",
+      "axes_to_recheck": [
+        "audit_trail",
+        "code_presentation",
+        "data_presentation",
+        "data_visualisation",
+        "detection_screening",
+        "due_process",
+        "illustrative_images",
+        "language_refinement",
+        "passing_off",
+        "publisher_own_use",
+        "reference_gathering",
+        "research_process_ai",
+        "reviewer_use",
+        "translation",
+        "writing_drafting"
+      ]
+    },
+    {
+      "entity": "icmje",
+      "entity_name": "ICMJE",
+      "source": "ai-authors",
+      "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+      "signed_off": "84a8d89ddc8d",
+      "now": "7c18b8713e25",
+      "fetched": "2027-01-01",
+      "axes_to_recheck": [
+        "data_visualisation",
+        "due_process",
+        "illustrative_images",
+        "language_refinement",
+        "research_process_ai",
+        "writing_drafting"
+      ]
+    },
+    {
+      "entity": "icmje",
+      "entity_name": "ICMJE",
+      "source": "ai-editors",
+      "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-editors.html",
+      "signed_off": "9156241b91cd",
+      "now": "36a703b34000",
+      "fetched": "2027-01-01",
+      "axes_to_recheck": [
+        "due_process",
+        "language_refinement",
+        "publisher_own_use",
+        "reviewer_use",
+        "writing_drafting"
+      ]
+    },
+    {
+      "entity": "icmje",
+      "entity_name": "ICMJE",
+      "source": "preparing-submission",
+      "url": "https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html",
+      "signed_off": "b4269a64e5ab",
+      "now": "8e15f695632d",
+      "fetched": "2027-01-01",
+      "axes_to_recheck": [
+        "audit_trail",
+        "research_process_ai"
+      ]
+    },
+    {
+      "entity": "icmje",
+      "entity_name": "ICMJE",
+      "source": "authors-contributors",
+      "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+      "signed_off": "06293d267f4a",
+      "now": "5bfac1a0ddf2",
+      "fetched": "2027-01-01",
+      "axes_to_recheck": [
+        "data_visualisation",
+        "illustrative_images",
+        "language_refinement",
+        "research_process_ai",
+        "writing_drafting"
+      ]
     },
     {
       "entity": "wiley",
@@ -55,7 +156,7 @@
       "url": "https://www.wiley.com/publishing/article/ai-guidelines",
       "signed_off": "4d54ac1ab8c6",
       "now": "5f0bdc2ba818",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "axes_to_recheck": [
         "audit_trail",
         "code_presentation",
@@ -74,7 +175,7 @@
       ]
     }
   ],
-  "unchanged": 21,
+  "unchanged": 15,
   "never_fetched": [],
   "awaiting_first_signoff": 108,
   "unsigned_sources": [
@@ -82,7 +183,7 @@
       "source": "acs/ai-policy",
       "url": "https://researcher-resources.acs.org/publish/aipolicy",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
@@ -110,7 +211,7 @@
       "source": "arxiv/ai-guidance",
       "url": "https://info.arxiv.org/help/moderation/index.html",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
@@ -145,7 +246,7 @@
       "source": "bernoulli/ai-guidance",
       "url": "https://bernoullisociety.org/publications/bernoulli-journal/policy-on-ai-3",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
@@ -194,14 +295,14 @@
       "source": "china-national/official-information",
       "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=5F6B9C9E6B66C75BE06397BE0A0A6C0B",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
       "source": "dfg/ai-guidance",
       "url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-18",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
@@ -250,14 +351,14 @@
       "source": "doaj/ai-guidance",
       "url": "https://doaj.org/apply/guide/",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
-      "differs_from_first": false
+      "fetched": "2027-01-01",
+      "differs_from_first": true
     },
     {
       "source": "elife/author-instructions",
       "url": "https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
@@ -278,14 +379,14 @@
       "source": "era/ai-guidance",
       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
       "source": "erc/ai-guidance",
       "url": "https://erc.europa.eu/news-events/news/erc-clarifies-limits-ai-use-grant-evaluation",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
@@ -306,29 +407,29 @@
       "source": "frontiers/be-wise-framework",
       "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework",
       "first_surviving_capture": "2026-12-31",
-      "fetched": "2026-12-31",
-      "differs_from_first": false
+      "fetched": "2027-01-01",
+      "differs_from_first": true
     },
     {
       "source": "frontiers/ai-playbook",
       "url": "https://www.frontiersin.org/ai-playbook/home",
       "first_surviving_capture": "2026-12-31",
-      "fetched": "2026-12-31",
-      "differs_from_first": false
+      "fetched": "2027-01-01",
+      "differs_from_first": true
     },
     {
       "source": "frontiers/work-with-right-tools",
       "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/work-with-right-tools",
       "first_surviving_capture": "2026-12-31",
-      "fetched": "2026-12-31",
-      "differs_from_first": false
+      "fetched": "2027-01-01",
+      "differs_from_first": true
     },
     {
       "source": "frontiers/review-decision-making",
       "url": "https://www.frontiersin.org/ai-playbook/research-stages/review-decision-making",
       "first_surviving_capture": "2026-12-31",
-      "fetched": "2026-12-31",
-      "differs_from_first": false
+      "fetched": "2027-01-01",
+      "differs_from_first": true
     },
     {
       "source": "frontiers/author-guidelines",
@@ -362,14 +463,14 @@
       "source": "horizon-europe/evaluator-briefing",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/experts/standard-briefing-slides-for-experts_he_en.pdf",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
       "source": "horizon-europe/application-template",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/af/af_he-ria-ia-stage-1_en.pdf",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
@@ -390,8 +491,8 @@
       "source": "icmje/ai-reviewers",
       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-reviewers.html",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
-      "differs_from_first": false
+      "fetched": "2027-01-01",
+      "differs_from_first": true
     },
     {
       "source": "icmje/responsibilities",
@@ -411,14 +512,14 @@
       "source": "iop/ai-policy",
       "url": "https://publishingsupport.iopscience.iop.org/ethical-policy-journals/",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
       "source": "iop/tdm-ai",
       "url": "https://ioppublishing.org/legal/textanddataminingpolicy/",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
@@ -530,7 +631,7 @@
       "source": "mdpi/ai-policy",
       "url": "https://www.mdpi.com/ethics",
       "first_surviving_capture": "2026-11-11",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
@@ -586,21 +687,21 @@
       "source": "nsf/ai-guidance",
       "url": "https://www.nsf.gov/policies/ai/merit-review",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
       "source": "openrxiv/biorxiv-approach-to-ai",
       "url": "https://connect.biorxiv.org/news/2026/10/20/approach_to_ai",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
       "source": "openrxiv/medrxiv-approach-to-ai",
       "url": "https://connect.medrxiv.org/news/2026/10/20/approach_to_ai",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
@@ -628,14 +729,14 @@
       "source": "plos-medicine/staff-editors",
       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005305",
       "first_surviving_capture": "2026-12-31",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
       "source": "plos-medicine/publishing-ethics",
       "url": "https://journals.plos.org/plosmedicine/s/ethical-publishing-practice",
       "first_surviving_capture": "2026-12-31",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
@@ -740,15 +841,15 @@
       "source": "ukri/ai-policy",
       "url": "https://www.ukri.org/publications/generative-artificial-intelligence-in-application-and-assessment-policy/use-of-generative-artificial-intelligence-in-application-preparation-and-assessment/",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": true
     },
     {
       "source": "ukri/landing-page",
       "url": "https://www.ukri.org/publications/generative-artificial-intelligence-in-application-and-assessment-policy/",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
-      "differs_from_first": false
+      "fetched": "2027-01-01",
+      "differs_from_first": true
     },
     {
       "source": "ukri/joint-statement",
@@ -761,14 +862,14 @@
       "source": "wame/ai-guidance",
       "url": "https://wame.org/pdf/Chatbots-Generative-AI-and-Scholarly-Manuscripts.pdf",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
       "source": "wellcome/ai-guidance",
       "url": "https://wellcome.org/research-funding/guidance/policies-grant-conditions/use-of-generative-ai",
       "first_surviving_capture": "2026-11-20",
-      "fetched": "2026-12-31",
+      "fetched": "2027-01-01",
       "differs_from_first": false
     },
     {
@@ -839,59 +940,437 @@
   "orphan_snapshots": [],
   "retrieval_failures": [
     {
-      "source": "embo/ai-policy",
-      "attempted": "2026-12-31",
-      "url": "https://link.springer.com/partners/embo-press/editorial-policies",
-      "method": "browser",
+      "source": "bmj/ai-policy",
+      "attempted": "2027-01-01",
+      "url": "https://www.bmj.com/content/ai-use",
+      "method": "http",
       "status": "failed",
-      "detail": "Publisher returned Page Unavailable (503) in Chrome. Previous evidence retained."
+      "detail": "HTTP 403"
+    },
+    {
+      "source": "hfsp/generative-ai",
+      "attempted": "2027-01-01",
+      "url": "https://www.hfsp.org/preliminary-guidance-responsible-use-generative-ai",
+      "method": "http",
+      "status": "failed",
+      "detail": "URLError"
+    },
+    {
+      "source": "isc/official-information",
+      "attempted": "2027-01-01",
+      "url": "https://council.science/our-work/ai-disclosure-in-research/",
+      "method": "http",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "source": "jmir/ai-policy",
+      "attempted": "2027-01-01",
+      "url": "https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation",
+      "method": "http",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "source": "lancet/info-for-authors",
+      "attempted": "2027-01-01",
+      "url": "https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors-1787150940677.pdf",
+      "method": "http",
+      "status": "failed",
+      "detail": "HTTP 403"
     },
     {
       "source": "springer-nature/announcement-2026-09",
-      "attempted": "2026-12-31",
+      "attempted": "2027-01-01",
       "url": "https://group.springernature.com/de/group/media/press-releases/sn-policy-responsible-ai-use/53209516",
       "method": "http",
       "status": "failed",
-      "detail": "Publisher returned Application Unavailable (404) in Chrome. Previous evidence retained."
-    },
-    {
-      "source": "springer-nature/peer-review-ai",
-      "attempted": "2026-12-31",
-      "url": "https://www.springernature.com/de/policies/editorial-policies/using-ai-in-peer-review",
-      "method": "browser",
-      "status": "failed",
-      "detail": "Publisher returned Application Unavailable (404) in Chrome. Previous evidence retained."
-    },
-    {
-      "source": "springer-nature/manuscript-preparation",
-      "attempted": "2026-12-31",
-      "url": "https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation",
-      "method": "browser",
-      "status": "failed",
-      "detail": "Publisher returned Application Unavailable (404) in Chrome. Previous evidence retained."
-    },
-    {
-      "source": "springer-nature/research-use",
-      "attempted": "2026-12-31",
-      "url": "https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research",
-      "method": "browser",
-      "status": "failed",
-      "detail": "Publisher returned Application Unavailable (404) in Chrome. Previous evidence retained."
-    },
-    {
-      "source": "springer-nature/editor-guidance",
-      "attempted": "2026-12-31",
-      "url": "https://www.springernature.com/gp/policies/editorial-policies/ai-editor-guidance",
-      "method": "browser",
-      "status": "failed",
-      "detail": "Publisher returned Application Unavailable (404) in Chrome. Previous evidence retained."
+      "detail": "HTTP 404"
     }
   ],
   "live_review_due": [
     {
+      "source": "acs/summarisation-licence",
+      "url": "https://solutions.acs.org/data-as-a-service-offerings/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "aip/ai-policy",
+      "url": "https://publishing.aip.org/resources/researchers/policies-and-ethics/ai-policy/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "aip/ai-licensing",
+      "url": "https://publishing.aip.org/resources/commercial-partners/ai-licensing/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "arxiv/rate-limits",
+      "url": "https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "arxiv/cs-moderation",
+      "url": "https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-position-papers-in-arxiv-cs-category/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "asm/generative-ai",
+      "url": "https://journals.asm.org/generative-ai",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "asm/reviewer-guidelines",
+      "url": "https://journals.asm.org/reviewer-guidelines",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "bmj/author-hub",
+      "url": "https://authors.bmj.com/policies/ai-use/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "bmj/contributorship",
+      "url": "https://authors.bmj.com/policies/bmj-policy-on-authorship/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "cambridge/peer-review",
+      "url": "https://www.cambridge.org/core/services/publishing-ethics/core-editorial-policies-journals",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "cell/ai-policy",
+      "url": "https://www.cell.com/cell/information-for-authors/journal-policies",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "cell/reviewer-guidance",
+      "url": "https://www.cell.com/reviewers",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "cope/position-authorship-ai",
+      "url": "https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "dfg/proposals",
+      "url": "https://www.dfg.de/en/basics-topics/digital-topics/ai/proposals",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "dfg/review-faq",
+      "url": "https://www.dfg.de/en/basics-topics/digital-topics/ai/review",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "dfg/review-en",
+      "url": "https://www.dfg.de/resource/blob/390262/4-04-en.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "dfg/review-de",
+      "url": "https://www.dfg.de/resource/blob/387664/4-04-de.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "dfg/proposal-rights-en",
+      "url": "https://www.dfg.de/resource/blob/392952/4-06-en.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "dfg/proposal-rights-de",
+      "url": "https://www.dfg.de/resource/blob/387670/4-06-de.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
       "source": "embo/ai-policy",
       "url": "https://link.springer.com/partners/embo-press/editorial-policies",
       "last_live_verified": "2026-12-02",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "embo/press-guidance",
+      "url": "https://www.embo.org/about-embo/embo-policies/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "erc/review-questions",
+      "url": "https://erc.europa.eu/system/files/2026-03/Use-AI-grant-proposal-evaluation.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "erc/proposal-position",
+      "url": "https://erc.europa.eu/news-events/news/current-position-erc-scientific-council-ai",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "frontiers/author-guidelines",
+      "url": "https://www.frontiersin.org/guidelines/author-guidelines",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "frontiers/checking-citations",
+      "url": "https://www.frontiersin.org/ai-playbook/research-stages/reporting-figures-citations",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "frontiers/review-process",
+      "url": "https://www.frontiersin.org/guidelines/reviewer-guidelines",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "horizon-europe/full-application",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/af/af_he-ria-ia_en.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "horizon-europe/expert-guidance",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/experts/guidance-note-instructions-for-use-of-AI-tools-by-experts_en.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "icmje/responsibilities",
+      "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "icmje/edition-update",
+      "url": "https://www.icmje.org/news-and-editorials/updated_recommendations_jan2026.html",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "iop/reviewer-guidance",
+      "url": "https://publishingsupport.iopscience.iop.org/ethics-for-reviewers/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jacc/operating-policy",
+      "url": "https://www.jacc.org/policies/editorial-operating-policies",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jacc/writing-guidance",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.08.032",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jacc/practical-guidance",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.11.116",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jama-network/instructions-for-authors",
+      "url": "https://jamanetwork.com/journals/jama/pages/instructions-for-authors",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jama-network/editorial-2026-08",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2852772",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jama-network/author-instructions-december",
+      "url": "https://jamanetwork.com/journals/jama/pages/instructions-for-authors",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jama-network/peer-review",
+      "url": "https://jamanetwork.com/pages/guidance-and-benefits-for-peer-reviewers",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jmir/figures",
+      "url": "https://support.jmir.org/hc/en-us/articles/115002199367",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jmir/toc-images",
+      "url": "https://support.jmir.org/hc/en-us/articles/115001352988-Where-to-find-and-how-to-generate-a-TOC-image",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jmir/review-form",
+      "url": "https://support.jmir.org/hc/en-us/articles/115001364048-What-does-the-review-form-look-like-for-JMIR-Publications-journals",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "jmir/review-guidance",
+      "url": "https://support.jmir.org/hc/en-us/articles/16470162812827-How-to-write-a-high-quality-peer-review",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "lancet/editorial-policies",
+      "url": "https://www.thelancet.com/editorial-policies",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "lancet/peer-review",
+      "url": "https://www.thelancet.com/peer-review",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "nejm/editorial-policies",
+      "url": "https://www.nejm.org/about-nejm/editorial-policies",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "nhmrc/genai-policy",
+      "url": "https://www.nhmrc.gov.au/about-us/resources/policy-use-generative-artificial-intelligence",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "nhmrc/agency-statement",
+      "url": "https://www.nhmrc.gov.au/about-us/accountability-and-reporting/artificial-intelligence-ai-transparency-statement",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "nih/applications-ai",
+      "url": "https://www.grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "nih/peer-review-ai",
+      "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "nih/controlled-data",
+      "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-081.html",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "nih/peer-review-integrity",
+      "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-22-044.html",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "openrxiv/biorxiv-faq",
+      "url": "https://www.biorxiv.org/about/FAQ",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "openrxiv/medrxiv-faq",
+      "url": "https://www.medrxiv.org/about/FAQ",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "oup/ai-use-disclosure",
+      "url": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "pnas/ai-policy",
+      "url": "https://www.pnas.org/author-center/editorial-and-journal-policies",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "pnas/reviewer-guidance",
+      "url": "https://www.pnas.org/reviewer",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "rsc/ai-policy",
+      "url": "https://www.rsc.org/publishing/journals/processes-and-policies/author-responsibilities",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "rsc/peer-review",
+      "url": "https://www.rsc.org/publishing/journals/processes-and-policies/reviewer-responsibilities",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "rsc/licences",
+      "url": "https://www.rsc.org/publishing/product-information/product-catalogue/text-and-data-mining",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "sage/ai-policy",
+      "url": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "sage/tdm-ai",
+      "url": "https://www.sagepub.com/tdm-ai-policy",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "science-aaas/editorial-policies",
+      "url": "https://www.science.org/content/page/science-journals-editorial-policies",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "science-aaas/ai-usage",
+      "url": "https://www.science.org/cms/asset/90bfdd0e-1aa3-474a-8421-041efd87cb4e/sept26_science_journals_guidelines_ai_use.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "springer-nature/nature-portfolio-ai",
+      "url": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
+      "last_live_verified": "2026-12-31",
       "reason": "A current live read is required; stored evidence is historical."
     },
     {
@@ -916,6 +1395,84 @@
       "source": "springer-nature/editor-guidance",
       "url": "https://www.springernature.com/gp/policies/editorial-policies/ai-editor-guidance",
       "last_live_verified": "2026-12-02",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "taylor-francis/author-task-table",
+      "url": "https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "taylor-francis/reviewer-guidance",
+      "url": "https://editorresources.taylorandfrancis.com/reviewer-guidelines/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "taylor-francis/ai-overview",
+      "url": "https://taylorandfrancis.com/about/ai/",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "ukri/joint-statement",
+      "url": "https://wellcome.org/about-us/positions-and-statements/joint-statement-generative-ai",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wiley/editor-faq",
+      "url": "https://www.wiley.com/publishing/article/editors-and-reviewers/resources/editor-faqs-for-ai-researcher-guidelines",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wiley/licensing",
+      "url": "https://www.wiley.com/en-us/research-intelligence/ai-solutions/licensing",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wiley/agreement-faq",
+      "url": "https://authors.wiley.com/author-resources/Journal-Authors/licensing/licensing-info-faqs.html",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wiley/sample-cta",
+      "url": "https://authors.wiley.com/asset/Copyright-Transfer-Agreement-Sample.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wiley/sample-ela",
+      "url": "https://authors.wiley.com/asset/Exclusive-License-Agreement-Sample.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wiley/sample-ccbync",
+      "url": "https://authors.wiley.com/asset/Open-Access-Agreement-Sample-CC-BY-NC.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wiley/sample-ccbyncnd",
+      "url": "https://authors.wiley.com/asset/Open-Access-Agreement-Sample-CC-BY-NC-ND.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wiley/sample-ccby",
+      "url": "https://authors.wiley.com/asset/Open-Access-Agreement-Sample-CC-BY.pdf",
+      "last_live_verified": "2026-12-31",
+      "reason": "A current live read is required; stored evidence is historical."
+    },
+    {
+      "source": "wolters-kluwer-health/ethical-best-practices",
+      "url": "https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing",
+      "last_live_verified": "2026-12-31",
       "reason": "A current live read is required; stored evidence is historical."
     }
   ]

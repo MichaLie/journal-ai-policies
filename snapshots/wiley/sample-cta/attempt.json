@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "url": "https://authors.wiley.com/asset/Copyright-Transfer-Agreement-Sample.pdf",
   "method": "manual",
-  "status": "manual",
-  "detail": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only."
+  "status": "manual_review_due",
+  "detail": "https://authors.wiley.com/asset/Copyright-Transfer-Agreement-Sample.pdf"
 }

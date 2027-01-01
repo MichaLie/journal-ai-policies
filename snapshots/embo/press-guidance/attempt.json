@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "url": "https://www.embo.org/about-embo/embo-policies/",
   "method": "manual",
-  "status": "manual",
-  "detail": "Selected passages from the publisher HTML in source order. Whitespace normalised. The checksum covers this extract only."
+  "status": "manual_review_due",
+  "detail": "https://www.embo.org/about-embo/embo-policies/"
 }

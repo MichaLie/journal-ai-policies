@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "url": "https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research",
   "method": "browser",
-  "status": "failed",
-  "detail": "Publisher returned Application Unavailable (404) in Chrome. Previous evidence retained."
+  "status": "manual_review_due",
+  "detail": "https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research"
 }

@@ -4,16 +4,21 @@
   "url": "https://www.ukri.org/publications/generative-artificial-intelligence-in-application-and-assessment-policy/",
   "final_url": "https://www.ukri.org/publications/generative-artificial-intelligence-in-application-and-assessment-policy/",
   "http_status": "200",
-  "fetched": "2026-12-31",
-  "sha256": "4d1b0b583878b0119ee548b25b0bb4e17841bc940db00ed16b5e2a874787de41",
-  "text_sha256": "ca7ee2589f8b11f0b40a446ae19f4010fbba329585f8768102d49e907feeb765",
-  "bytes": 67887,
+  "fetched": "2027-01-01",
+  "sha256": "bc044b92c4fd1aae9dde22fefa2d8613ac15624d3a90f5acc160c12f496659ff",
+  "text_sha256": "57b483a48da1306d3a77b1f10aeef93957be2ea70a18b21a3ae07c09e2a00df2",
+  "bytes": 67885,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-11-20",
       "sha256": "c3b421f2da10ae6c927f2066cf0ce3457f1755cd65d7621b49683c9a689c7f16",
       "text_sha256": "ca7ee2589f8b11f0b40a446ae19f4010fbba329585f8768102d49e907feeb765"
+    },
+    {
+      "fetched": "2027-01-01",
+      "sha256": "bc044b92c4fd1aae9dde22fefa2d8613ac15624d3a90f5acc160c12f496659ff",
+      "text_sha256": "57b483a48da1306d3a77b1f10aeef93957be2ea70a18b21a3ae07c09e2a00df2"
     }
   ]
 }

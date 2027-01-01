@@ -4,16 +4,21 @@
   "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
   "final_url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
   "http_status": "200",
-  "fetched": "2026-12-31",
-  "sha256": "91795654f82d0b12eb2fd60f3fe84cb3330c6a470fccad018d810f5e5febceac",
-  "text_sha256": "84a8d89ddc8dd78af90bb6b06f9bcef247dc7a58198bbf5a082209e46835ff3f",
-  "bytes": 21163,
+  "fetched": "2027-01-01",
+  "sha256": "2acbb63ae1b12b3df372a9e2d065cad188e1a9359e5d537ed49f67d6ae2ac32b",
+  "text_sha256": "7c18b8713e25aa4aacebfc2d1f6cced85d454c38d725e31994db014d55019ff5",
+  "bytes": 21530,
   "adjudicated_sha256": "84a8d89ddc8dd78af90bb6b06f9bcef247dc7a58198bbf5a082209e46835ff3f",
   "history": [
     {
       "fetched": "2026-08-21",
       "sha256": "9860a74b5dba3963d40f16a108f80e77b67d21aa6f03ef3c8b52ed131023157d",
       "text_sha256": "84a8d89ddc8dd78af90bb6b06f9bcef247dc7a58198bbf5a082209e46835ff3f"
+    },
+    {
+      "fetched": "2027-01-01",
+      "sha256": "2acbb63ae1b12b3df372a9e2d065cad188e1a9359e5d537ed49f67d6ae2ac32b",
+      "text_sha256": "7c18b8713e25aa4aacebfc2d1f6cced85d454c38d725e31994db014d55019ff5"
     }
   ]
 }

@@ -4,9 +4,9 @@
   "url": "https://doaj.org/apply/guide/",
   "final_url": "https://doaj.org/apply/guide/",
   "http_status": "200",
-  "fetched": "2026-12-31",
-  "sha256": "e56d9cc4de5623e5665d96e5645d036478e2bc9c652409bcce4b38e6467c14c3",
-  "text_sha256": "a4060c93d2783815599bf296829440b77db2d2f2ab6e932ef942a2e31e9f39e4",
+  "fetched": "2027-01-01",
+  "sha256": "5cc4ae2c665a03bb68309a9db11e8a7c9c997a2aa050d0eca7ffc4c3b26f8553",
+  "text_sha256": "d1286035405e3ac4c69721c66df260124cf37e30289c46b66350665d205daa46",
   "bytes": 93725,
   "adjudicated_sha256": null,
   "history": [
@@ -14,6 +14,11 @@
       "fetched": "2026-11-20",
       "sha256": "eedbe0102da182377f03c7e3feaefd8bdf404a22769b0f6de4f5445569613c25",
       "text_sha256": "a4060c93d2783815599bf296829440b77db2d2f2ab6e932ef942a2e31e9f39e4"
+    },
+    {
+      "fetched": "2027-01-01",
+      "sha256": "5cc4ae2c665a03bb68309a9db11e8a7c9c997a2aa050d0eca7ffc4c3b26f8553",
+      "text_sha256": "d1286035405e3ac4c69721c66df260124cf37e30289c46b66350665d205daa46"
     }
   ]
 }

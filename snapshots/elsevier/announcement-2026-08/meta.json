@@ -4,9 +4,9 @@
   "url": "https://www.elsevier.com/connect/updated-generative-ai-policies-for-journals-supporting-responsible-use-while-protecting-trust",
   "final_url": "https://www.elsevier.com/connect/updated-generative-ai-policies-for-journals-supporting-responsible-use-while-protecting-trust",
   "http_status": "200",
-  "fetched": "2026-12-31",
-  "sha256": "e5199df853ca00805f034302514b60ab2ccf114d742a0f0807f9f9aa073ba79f",
-  "text_sha256": "dd4ef17422ce4e328fb0ecca89244071ed6fd9a5f78801d421ab15a15fc722df",
+  "fetched": "2027-01-01",
+  "sha256": "61b3ed59f5db0f2b60a4fb0b220a66f80dc60be4d04c85e911cafd599ddedc75",
+  "text_sha256": "68f2710c9668f0951b68bde3e526db1a6d38791c1ee6b448b8a6fc8215391c11",
   "bytes": 216087,
   "adjudicated_sha256": "49adea7c30f0e22d698c75f921a827032dac4a2c6cc5d12134216a1583be3f7a",
   "history": [
@@ -39,6 +39,11 @@
       "fetched": "2026-12-31",
       "sha256": "e5199df853ca00805f034302514b60ab2ccf114d742a0f0807f9f9aa073ba79f",
       "text_sha256": "dd4ef17422ce4e328fb0ecca89244071ed6fd9a5f78801d421ab15a15fc722df"
+    },
+    {
+      "fetched": "2027-01-01",
+      "sha256": "61b3ed59f5db0f2b60a4fb0b220a66f80dc60be4d04c85e911cafd599ddedc75",
+      "text_sha256": "68f2710c9668f0951b68bde3e526db1a6d38791c1ee6b448b8a6fc8215391c11"
     }
   ]
 }

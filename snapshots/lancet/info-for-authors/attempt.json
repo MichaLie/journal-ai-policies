@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "url": "https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors-1787150940677.pdf",
   "method": "http",
-  "status": "fetched",
-  "detail": "200"
+  "status": "failed",
+  "detail": "HTTP 403"
 }

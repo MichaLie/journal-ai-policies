@@ -4,10 +4,10 @@
   "url": "https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals",
   "final_url": "https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals",
   "http_status": "200",
-  "fetched": "2026-12-31",
-  "sha256": "0d6206598b5d552413737b81a1691821cde5555ebd0e2e1d373cf83d72743682",
-  "text_sha256": "0c55f8682822670bb10d9a0f60b5175adf415709c08636d13c84e53f6a33a960",
-  "bytes": 777703,
+  "fetched": "2027-01-01",
+  "sha256": "3db7c25a82e1643c2b8e23d1f061da743ca93c016aa2950d4128b776d9469728",
+  "text_sha256": "ce86c4c845b7ebe33c641d46f08ce6b5e9ee3dd776c2ed6cb4fa9827cbfee90e",
+  "bytes": 777700,
   "adjudicated_sha256": "0c55f8682822670bb10d9a0f60b5175adf415709c08636d13c84e53f6a33a960",
   "history": [
     {
@@ -19,6 +19,11 @@
       "fetched": "2026-12-02",
       "sha256": "93f96ad7220372b5783d74311f15caf61a7f7d58f254fc714533f28a5eff33f9",
       "text_sha256": "0c55f8682822670bb10d9a0f60b5175adf415709c08636d13c84e53f6a33a960"
+    },
+    {
+      "fetched": "2027-01-01",
+      "sha256": "3db7c25a82e1643c2b8e23d1f061da743ca93c016aa2950d4128b776d9469728",
+      "text_sha256": "ce86c4c845b7ebe33c641d46f08ce6b5e9ee3dd776c2ed6cb4fa9827cbfee90e"
     }
   ]
 }

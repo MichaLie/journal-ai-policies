@@ -4,9 +4,9 @@
   "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework",
   "final_url": "https://www.frontiersin.org/ai-playbook/be-wise-framework",
   "http_status": "200",
-  "fetched": "2026-12-31",
-  "sha256": "7258c0ff3c4caddd93ac4143aed0dac575668381ff502f7090eeea562ca00390",
-  "text_sha256": "52f12a4d02de9f102b6049058b50dc78fae024005deb544f9c95f98d30306567",
+  "fetched": "2027-01-01",
+  "sha256": "ce90ed54bdde486591bba3709b9b2f8dc51b160fa91b7e16e17ff0c3b9eaacb7",
+  "text_sha256": "bf8036b930789809484fb83abeea8e89b07a688689cc00bb4c7eba882dfb378b",
   "bytes": 174297,
   "adjudicated_sha256": null,
   "history": [
@@ -14,6 +14,11 @@
       "fetched": "2026-12-31",
       "sha256": "7258c0ff3c4caddd93ac4143aed0dac575668381ff502f7090eeea562ca00390",
       "text_sha256": "52f12a4d02de9f102b6049058b50dc78fae024005deb544f9c95f98d30306567"
+    },
+    {
+      "fetched": "2027-01-01",
+      "sha256": "ce90ed54bdde486591bba3709b9b2f8dc51b160fa91b7e16e17ff0c3b9eaacb7",
+      "text_sha256": "bf8036b930789809484fb83abeea8e89b07a688689cc00bb4c7eba882dfb378b"
     }
   ]
 }

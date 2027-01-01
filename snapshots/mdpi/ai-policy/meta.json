@@ -4,10 +4,10 @@
   "url": "https://www.mdpi.com/ethics",
   "final_url": "https://www.mdpi.com/ethics",
   "http_status": "200",
-  "fetched": "2026-12-31",
-  "sha256": "1fe9b76c320170e94640dea36b8bb7cc77c8eb545f86019bf2e12ba260dad48f",
-  "text_sha256": "7fdff241c9ec7e1fe0eb6706ea49373def88cdb6c9c7efd9101cd92f8886da0b",
-  "bytes": 251071,
+  "fetched": "2027-01-01",
+  "sha256": "e105e47350e2786cc2ec905d471c2189ece4af9d073a73bfe25839227f1b87b5",
+  "text_sha256": "35942245715796f25cd6c4d883779d946546189fdc1814c5b813ba0b135c917d",
+  "bytes": 251072,
   "adjudicated_sha256": null,
   "history": [
     {
@@ -24,6 +24,11 @@
       "fetched": "2026-12-31",
       "sha256": "1fe9b76c320170e94640dea36b8bb7cc77c8eb545f86019bf2e12ba260dad48f",
       "text_sha256": "7fdff241c9ec7e1fe0eb6706ea49373def88cdb6c9c7efd9101cd92f8886da0b"
+    },
+    {
+      "fetched": "2027-01-01",
+      "sha256": "e105e47350e2786cc2ec905d471c2189ece4af9d073a73bfe25839227f1b87b5",
+      "text_sha256": "35942245715796f25cd6c4d883779d946546189fdc1814c5b813ba0b135c917d"
     }
   ]
 }

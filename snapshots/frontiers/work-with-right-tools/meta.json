@@ -4,16 +4,21 @@
   "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/work-with-right-tools",
   "final_url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/work-with-right-tools",
   "http_status": "200",
-  "fetched": "2026-12-31",
-  "sha256": "60bd73824c30791b7cf6b9e8ed6305e94cf93e916896e626af7d8974fbeb3e3b",
-  "text_sha256": "9632ef5d123761f97e84c41e3ae9912293c3a520e3f14502fb962e842a875254",
-  "bytes": 187146,
+  "fetched": "2027-01-01",
+  "sha256": "f421cb34a8cb1970e415a9a6fd42a5c2cc1a628aeeb85d7707e1de0acd16b46a",
+  "text_sha256": "cd84c1a26f37795fd55baacec9a356a1e5aa88e2b7e1cd905b54486e680bea48",
+  "bytes": 187148,
   "adjudicated_sha256": null,
   "history": [
     {
       "fetched": "2026-12-31",
       "sha256": "60bd73824c30791b7cf6b9e8ed6305e94cf93e916896e626af7d8974fbeb3e3b",
       "text_sha256": "9632ef5d123761f97e84c41e3ae9912293c3a520e3f14502fb962e842a875254"
+    },
+    {
+      "fetched": "2027-01-01",
+      "sha256": "f421cb34a8cb1970e415a9a6fd42a5c2cc1a628aeeb85d7707e1de0acd16b46a",
+      "text_sha256": "cd84c1a26f37795fd55baacec9a356a1e5aa88e2b7e1cd905b54486e680bea48"
     }
   ]
 }

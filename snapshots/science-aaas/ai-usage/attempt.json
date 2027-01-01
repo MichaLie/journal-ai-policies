@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "url": "https://www.science.org/cms/asset/90bfdd0e-1aa3-474a-8421-041efd87cb4e/sept26_science_journals_guidelines_ai_use.pdf",
   "method": "manual",
-  "status": "manual",
-  "detail": "Selected passages from the publisher PDF in source order. Whitespace normalised. The checksum covers this extract only."
+  "status": "manual_review_due",
+  "detail": "https://www.science.org/cms/asset/90bfdd0e-1aa3-474a-8421-041efd87cb4e/sept26_science_journals_guidelines_ai_use.pdf"
 }
